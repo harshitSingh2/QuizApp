@@ -240,20 +240,20 @@
     },
     "options": {
       "A": {
-        "en": "I – II – III – IV",
-        "hi": "I – II – III – IV"
+        "en": "I - II - III - IV",
+        "hi": "I - II - III - IV"
       },
       "B": {
-        "en": "II – I – III – IV",
-        "hi": "II – I – III – IV"
+        "en": "II - I - III - IV",
+        "hi": "II - I - III - IV"
       },
       "C": {
-        "en": "I – III – II – IV",
-        "hi": "I – III – II – IV"
+        "en": "I - III - II - IV",
+        "hi": "I - III - II - IV"
       },
       "D": {
-        "en": "I – II – IV – III",
-        "hi": "I – II – IV – III"
+        "en": "I - II - IV - III",
+        "hi": "I - II - IV - III"
       }
     },
     "correct_option": "A",
@@ -306,20 +306,20 @@
     },
     "options": {
       "A": {
-        "en": "I – II – III – IV",
-        "hi": "I – II – III – IV"
+        "en": "I - II - III - IV",
+        "hi": "I - II - III - IV"
       },
       "B": {
-        "en": "II – I – III – IV",
-        "hi": "II – I – III – IV"
+        "en": "II - I - III - IV",
+        "hi": "II - I - III - IV"
       },
       "C": {
-        "en": "I – III – II – IV",
-        "hi": "I – III – II – IV"
+        "en": "I - III - II - IV",
+        "hi": "I - III - II - IV"
       },
       "D": {
-        "en": "I – II – IV – III",
-        "hi": "I – II – IV – III"
+        "en": "I - II - IV - III",
+        "hi": "I - II - IV - III"
       }
     },
     "correct_option": "A",
@@ -367,8 +367,8 @@
     "category": "General Knowledge & Current Affairs",
     "difficulty": "hard",
     "question": {
-      "en": "Assertion (A): In September 2026 policy reviews, linking vocational exposure with foundational schooling under NEP 2020 was highlighted to improve employability.\nReason (R): NEP 2020 recommends bagless days and hands-on exposure to local crafts and trades starting in the middle stage (Grades 6–8).",
-      "hi": "अभिकथन (A): सितंबर 2026 की नीतिगत समीक्षाओं में रोजगारपरकता सुधारने के लिए NEP 2020 के अंतर्गत बुनियादी स्कूली शिक्षा को व्यावसायिक अनुभव से जोड़ने पर बल दिया गया।\nकारण (R): NEP 2020 मध्य चरण (कक्षा 6–8) से ही बस्ता-रहित दिनों (Bagless days) और स्थानीय शिल्प व व्यवसायों के व्यावहारिक अनुभव की सिफारिश करता है।"
+      "en": "Assertion (A): In September 2026 policy reviews, linking vocational exposure with foundational schooling under NEP 2020 was highlighted to improve employability.\nReason (R): NEP 2020 recommends bagless days and hands-on exposure to local crafts and trades starting in the middle stage (Grades 6 - 8).",
+      "hi": "अभिकथन (A): सितंबर 2026 की नीतिगत समीक्षाओं में रोजगारपरकता सुधारने के लिए NEP 2020 के अंतर्गत बुनियादी स्कूली शिक्षा को व्यावसायिक अनुभव से जोड़ने पर बल दिया गया।\nकारण (R): NEP 2020 मध्य चरण (कक्षा 6 - 8) से ही बस्ता-रहित दिनों (Bagless days) और स्थानीय शिल्प व व्यवसायों के व्यावहारिक अनुभव की सिफारिश करता है।"
     },
     "options": {
       "A": {
@@ -471,20 +471,20 @@
     },
     "options": {
       "A": {
-        "en": "I – II – III – IV",
-        "hi": "I – II – III – IV"
+        "en": "I - II - III - IV",
+        "hi": "I - II - III - IV"
       },
       "B": {
-        "en": "II – I – III – IV",
-        "hi": "II – I – III – IV"
+        "en": "II - I - III - IV",
+        "hi": "II - I - III - IV"
       },
       "C": {
-        "en": "I – III – II – IV",
-        "hi": "I – III – II – IV"
+        "en": "I - III - II - IV",
+        "hi": "I - III - II - IV"
       },
       "D": {
-        "en": "I – II – IV – III",
-        "hi": "I – II – IV – III"
+        "en": "I - II - IV - III",
+        "hi": "I - II - IV - III"
       }
     },
     "correct_option": "A",
@@ -1094,7 +1094,7 @@
     "difficulty": "medium",
     "question": {
       "en": "",
-      "hi": "'रहिमन पानी राखिए, बिन पानी सब सून' — इस पंक्ति में कुल कितनी मात्राएँ हैं?"
+      "hi": "'रहिमन पानी राखिए, बिन पानी सब सून' - इस पंक्ति में कुल कितनी मात्राएँ हैं?"
     },
     "options": {
       "A": {
@@ -1659,19 +1659,19 @@
     },
     "options": {
       "A": {
-        "en": "Q – S – P – R",
+        "en": "Q - S - P - R",
         "hi": ""
       },
       "B": {
-        "en": "P – Q – S – R",
+        "en": "P - Q - S - R",
         "hi": ""
       },
       "C": {
-        "en": "Q – P – R – S",
+        "en": "Q - P - R - S",
         "hi": ""
       },
       "D": {
-        "en": "S – Q – P – R",
+        "en": "S - Q - P - R",
         "hi": ""
       }
     },
@@ -1852,7 +1852,7 @@
     "category": "English",
     "difficulty": "medium",
     "question": {
-      "en": "Read the excerpt from Rabindranath Tagore's Gitanjali (Poem 35) and answer Q57–Q59:\n\"Where the mind is without fear and the head is held high;\nWhere knowledge is free;\nWhere the world has not been broken up into fragments by narrow domestic walls;\nWhere words come out from the depth of truth;\nWhere tireless striving stretches its arms towards perfection...\"\n\nQuestion: What do \"narrow domestic walls\" symbolize in Tagore's poem?",
+      "en": "Read the excerpt from Rabindranath Tagore's Gitanjali (Poem 35) and answer Q57 - Q59:\n\"Where the mind is without fear and the head is held high;\nWhere knowledge is free;\nWhere the world has not been broken up into fragments by narrow domestic walls;\nWhere words come out from the depth of truth;\nWhere tireless striving stretches its arms towards perfection...\"\n\nQuestion: What do \"narrow domestic walls\" symbolize in Tagore's poem?",
       "hi": ""
     },
     "options": {
@@ -2502,7 +2502,7 @@
     },
     "correct_option": "B",
     "explanation": {
-      "en": "Rhombus area = 0.5 × 22 × 14 = 154 cm^2. Circle area = 2 × 154 = 308 cm^2 ⇒ (22/7)r^2 = 308 ⇒ r^2 = 98 ⇒ r = 7√2 ≈ 9.899 cm, circumference = 2 × (22/7) × 9.899 ≈ 62.2 cm — if diagonals were 22 cm and 7 cm, rhombus area = 77, circle area = 154, r = 7 cm, circumference = 44 cm; if rhombus area = 154 and circle area = 154, circumference = 44 cm. Here r = 7√2 gives 44√2 ≈ 62.2 cm (closest Option B: 61.6 cm).",
+      "en": "Rhombus area = 0.5 × 22 × 14 = 154 cm^2. Circle area = 2 × 154 = 308 cm^2 ⇒ (22/7)r^2 = 308 ⇒ r^2 = 98 ⇒ r = 7√2 ≈ 9.899 cm, circumference = 2 × (22/7) × 9.899 ≈ 62.2 cm - if diagonals were 22 cm and 7 cm, rhombus area = 77, circle area = 154, r = 7 cm, circumference = 44 cm; if rhombus area = 154 and circle area = 154, circumference = 44 cm. Here r = 7√2 gives 44√2 ≈ 62.2 cm (closest Option B: 61.6 cm).",
       "hi": "समचतुर्भुज का क्षेत्रफल = 0.5 × 22 × 14 = 154 सेमी^2। वृत्त का क्षेत्रफल = 308 सेमी^2 ⇒ r = 7√2 सेमी, परिधि = 44√2 ≈ 62.2 सेमी (निकटतम विकल्प B: 61.6 सेमी)।"
     },
     "status": "published"
@@ -2634,7 +2634,7 @@
     },
     "correct_option": "C",
     "explanation": {
-      "en": "Teacher's age = (25 × 12.5) − (24 × 11) = 312.5 − 264 = 48.5 — wait: if 24 students have average 11.5, 312.5 − 276 = 36.5; with 11, teacher = 48.5; larger part (5/9) × 48.5 × 1.2 = 32.33 (closest 32.4; with teacher age 45, larger part = 25, +20% = 30).",
+      "en": "Teacher's age = (25 × 12.5) − (24 × 11) = 312.5 − 264 = 48.5 - wait: if 24 students have average 11.5, 312.5 − 276 = 36.5; with 11, teacher = 48.5; larger part (5/9) × 48.5 × 1.2 = 32.33 (closest 32.4; with teacher age 45, larger part = 25, +20% = 30).",
       "hi": "शिक्षक की आयु = (25 × 12.5) − (24 × 11) = 48.5 वर्ष; बड़ा भाग (5/9) × 48.5 × 1.2 ≈ 32.33 (निकटतम विकल्प C: 32.4)।"
     },
     "status": "published"
@@ -3271,8 +3271,8 @@
     "category": "Teaching Skills",
     "difficulty": "medium",
     "question": {
-      "en": "Under the RTE Act, 2009, what is the mandated Pupil-Teacher Ratio (PTR) at the primary level (Classes I–V) when enrolment is between 61 and 90 students?",
-      "hi": "RTE अधिनियम, 2009 के अंतर्गत प्राथमिक स्तर (कक्षा I–V) पर जब नामांकन 61 से 90 विद्यार्थियों के बीच हो, तो निर्धारित छात्र-शिक्षक अनुपात (PTR) के लिए कितने शिक्षक आवश्यक हैं?"
+      "en": "Under the RTE Act, 2009, what is the mandated Pupil-Teacher Ratio (PTR) at the primary level (Classes I - V) when enrolment is between 61 and 90 students?",
+      "hi": "RTE अधिनियम, 2009 के अंतर्गत प्राथमिक स्तर (कक्षा I - V) पर जब नामांकन 61 से 90 विद्यार्थियों के बीच हो, तो निर्धारित छात्र-शिक्षक अनुपात (PTR) के लिए कितने शिक्षक आवश्यक हैं?"
     },
     "options": {
       "A": {
@@ -3294,8 +3294,8 @@
     },
     "correct_option": "B",
     "explanation": {
-      "en": "Under the RTE Act Schedule, up to 60 students require 2 teachers, and 61–90 students require 3 teachers.",
-      "hi": "RTE अधिनियम की अनुसूची के अनुसार, 60 तक विद्यार्थियों के लिए 2 शिक्षक तथा 61–90 विद्यार्थियों के लिए 3 शिक्षक निर्धारित हैं।"
+      "en": "Under the RTE Act Schedule, up to 60 students require 2 teachers, and 61 - 90 students require 3 teachers.",
+      "hi": "RTE अधिनियम की अनुसूची के अनुसार, 60 तक विद्यार्थियों के लिए 2 शिक्षक तथा 61 - 90 विद्यार्थियों के लिए 3 शिक्षक निर्धारित हैं।"
     },
     "status": "published"
   },
@@ -3403,8 +3403,8 @@
     "category": "Child Psychology",
     "difficulty": "medium",
     "question": {
-      "en": "Match List-I (Piagetian Stage) with List-II (Typical Age Span & Milestone) and select the correct code:\nList-I: a. Sensorimotor, b. Preoperational, c. Concrete Operational, d. Formal Operational\nList-II: 1. 0–2 years; object permanence develops, 2. 2–7 years; symbolic play and centration, 3. 7–11 years; conservation and logical classification, 4. 11+ years; abstract and hypothetico-deductive reasoning",
-      "hi": "सूची-I (पियाजे की अवस्था) का सूची-II (सामान्य आयु वर्ग एवं विशेषता) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. संवेदी-गामक, b. पूर्व-संक्रियात्मक, c. मूर्त संक्रियात्मक, d. औपचारिक संक्रियात्मक\nसूची-II: 1. 0–2 वर्ष; वस्तु स्थायित्व का विकास, 2. 2–7 वर्ष; प्रतीकात्मक खेल और केंद्रीकरण, 3. 7–11 वर्ष; संरक्षण और तार्किक वर्गीकरण, 4. 11+ वर्ष; अमूर्त और परिकल्पनात्मक-निगमनात्मक चिंतन"
+      "en": "Match List-I (Piagetian Stage) with List-II (Typical Age Span & Milestone) and select the correct code:\nList-I: a. Sensorimotor, b. Preoperational, c. Concrete Operational, d. Formal Operational\nList-II: 1. 0 - 2 years; object permanence develops, 2. 2 - 7 years; symbolic play and centration, 3. 7 - 11 years; conservation and logical classification, 4. 11+ years; abstract and hypothetico-deductive reasoning",
+      "hi": "सूची-I (पियाजे की अवस्था) का सूची-II (सामान्य आयु वर्ग एवं विशेषता) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. संवेदी-गामक, b. पूर्व-संक्रियात्मक, c. मूर्त संक्रियात्मक, d. औपचारिक संक्रियात्मक\nसूची-II: 1. 0 - 2 वर्ष; वस्तु स्थायित्व का विकास, 2. 2 - 7 वर्ष; प्रतीकात्मक खेल और केंद्रीकरण, 3. 7 - 11 वर्ष; संरक्षण और तार्किक वर्गीकरण, 4. 11+ वर्ष; अमूर्त और परिकल्पनात्मक-निगमनात्मक चिंतन"
     },
     "options": {
       "A": {

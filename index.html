@@ -3,96 +3,228 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#2563eb" />
-  <title>All in One Quiz Portal</title>
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>All in One Quiz Hub</title>
   <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand">
-      <span class="logo-dot"></span>
-      <h1>All in One Mock Hub</h1>
-    </div>
-    <div class="top-actions">
-      <button id="langToggle" class="btn-outline" title="Switch Language">EN / हिंदी</button>
-      <button id="installBtn" class="btn-install hidden">📲 Install App</button>
+  <header class="navbar">
+    <div class="nav-inner">
+      <button id="brandHomeBtn" class="brand-btn" type="button">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong id="portalTitle">All in One Quiz Hub</strong>
+          <small id="portalSubtitle">All in One Mock Portal</small>
+        </span>
+      </button>
+
+      <nav class="nav-actions" aria-label="Primary actions">
+        <div class="lang-switcher" role="group" aria-label="Language mode">
+          <button type="button" class="lang-pill active" data-lang="both">EN + हिंदी</button>
+          <button type="button" class="lang-pill" data-lang="en">EN</button>
+          <button type="button" class="lang-pill" data-lang="hi">हिंदी</button>
+        </div>
+
+        <button id="navbarInstallBtn" class="install-nav-btn" type="button" title="Install App on Phone">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span id="installBtnLabel">Install App</span>
+        </button>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
-    <!-- HOME: QUIZ LIST -->
-    <section id="homeScreen">
-      <div class="hero-card">
-        <h2>Select a Mock Test</h2>
-        <p>120 Questions • 120 Minutes • +3 / -1 Marking Scheme</p>
+  <main class="page-shell">
+    <!-- HOME VIEW -->
+    <section id="homeView" class="view">
+      <div class="hero-banner">
+        <div class="hero-copy">
+          <span class="pill-tag" id="heroTag">UNLIMITED ATTEMPTS</span>
+          <h2 id="heroHeading">Practice Every Quiz Pack at Your Own Pace</h2>
+          <p id="heroDesc">Drop quiz1.json, quiz2.json, and more into the quizzes folder. Attempt any test as many times as you want with instant analytics.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="mini-stat">
+            <span id="totalPacksCount">0</span>
+            <small id="packsLabel">Quiz Packs</small>
+          </div>
+          <div class="mini-stat">
+            <span id="totalAttemptsCount">0</span>
+            <small id="attemptsLabel">Total Attempts</small>
+          </div>
+        </div>
       </div>
-      <div id="quizGrid" class="quiz-grid">
-        <p class="loading">Scanning available quizzes...</p>
+
+      <div class="section-head">
+        <h3 id="availableTitle">Available Quizzes</h3>
+        <button id="refreshQuizzesBtn" class="btn-soft" type="button">Reload JSONs</button>
+      </div>
+
+      <div id="quizCatalog" class="catalog-grid">
+        <div class="skeleton-card">Loading quizzes...</div>
       </div>
     </section>
 
-    <!-- QUIZ EXAM INTERFACE -->
-    <section id="examScreen" class="hidden">
-      <div class="exam-header">
-        <div class="exam-meta">
-          <span id="qCounter" class="badge">Q 1 / 120</span>
-          <span id="qCategory" class="badge badge-soft">Category</span>
-          <span id="qDifficulty" class="badge badge-diff">Medium</span>
+    <!-- EXAM VIEW -->
+    <section id="examView" class="view hidden">
+      <div class="exam-topbar">
+        <div class="exam-left">
+          <button id="exitExamBtn" class="btn-soft" type="button">← Quizzes</button>
+          <span id="activeQuizBadge" class="quiz-chip">Quiz #1</span>
         </div>
-        <div class="timer-box">⏱ <span id="timer">120:00</span></div>
+        <div class="exam-right">
+          <span id="attemptPill" class="attempt-chip">Attempt #1</span>
+          <div class="timer-pill" id="timerBox">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="12" cy="13" r="8"/>
+              <polyline points="12 9 12 13 15 15"/>
+              <line x1="9" y1="3" x2="15" y2="3"/>
+            </svg>
+            <span id="timerDisplay">120:00</span>
+          </div>
+        </div>
       </div>
 
-      <div class="question-card">
-        <div id="questionText" class="q-text"></div>
-        <div id="optionsList" class="options-list"></div>
-        <div id="explanationBox" class="explanation hidden"></div>
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill"></div>
       </div>
 
-      <div class="exam-controls">
-        <button id="prevBtn" class="btn-secondary">← Previous</button>
-        <button id="clearBtn" class="btn-ghost">Clear</button>
-        <button id="paletteBtn" class="btn-secondary">Grid</button>
-        <button id="nextBtn" class="btn-primary">Next →</button>
+      <article class="question-surface">
+        <div class="q-meta-row">
+          <span id="qNumBadge" class="meta-badge accent">Q 1 / 120</span>
+          <span id="qCatBadge" class="meta-badge neutral">Category</span>
+          <span id="qDiffBadge" class="meta-badge warn">medium</span>
+          <span id="qStatusBadge" class="meta-badge muted">Unanswered</span>
+        </div>
+
+        <div id="questionBody" class="question-body"></div>
+
+        <div id="optionsContainer" class="options-stack"></div>
+
+        <div id="reviewExplanation" class="review-box hidden"></div>
+      </article>
+
+      <div class="action-bar">
+        <button id="prevQBtn" class="btn-soft" type="button">← Prev</button>
+        <button id="clearAnsBtn" class="btn-ghost" type="button">Clear</button>
+        <button id="openGridBtn" class="btn-soft" type="button">Question Grid</button>
+        <button id="nextQBtn" class="btn-primary" type="button">Next →</button>
       </div>
 
-      <div class="submit-bar">
-        <button id="submitQuizBtn" class="btn-danger">Submit Test</button>
+      <div class="finish-row">
+        <button id="finishTestBtn" class="btn-submit" type="button">Submit & View Scorecard</button>
       </div>
     </section>
 
-    <!-- QUESTION PALETTE MODAL -->
-    <div id="paletteModal" class="modal hidden">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h3>Question Palette</h3>
-          <button id="closePalette" class="btn-ghost">✕</button>
+    <!-- RESULT & ANALYTICS VIEW -->
+    <section id="resultView" class="view hidden">
+      <div class="scorecard-hero">
+        <span class="pill-tag light" id="resultAttemptTag">ATTEMPT COMPLETED</span>
+        <h2 id="resultQuizTitle">Scorecard</h2>
+        <div class="score-ring-wrap">
+          <div class="score-ring">
+            <strong id="scoreValue">0</strong>
+            <span id="scoreMaxLabel">Total Score</span>
+          </div>
+          <div class="score-summary-side">
+            <div class="summary-line">
+              <span id="pctLabel">Percentage</span>
+              <strong id="scorePct">0%</strong>
+            </div>
+            <div class="summary-line">
+              <span id="accLabel">Accuracy</span>
+              <strong id="scoreAcc">0%</strong>
+            </div>
+            <div class="summary-line">
+              <span id="bestLabel">Best Attempt</span>
+              <strong id="bestScoreVal">0</strong>
+            </div>
+          </div>
         </div>
-        <div id="paletteGrid" class="palette-grid"></div>
-      </div>
-    </div>
 
-    <!-- RESULT SCORECARD -->
-    <section id="resultScreen" class="hidden">
-      <div class="result-card">
-        <h2>Test Scorecard</h2>
-        <div class="score-circle">
-          <span id="finalScore">0</span>
-          <small>/ 360 Marks</small>
+        <div class="metrics-grid">
+          <div class="metric-card success">
+            <strong id="resCorrect">0</strong>
+            <span id="lblCorrect">Correct (+3)</span>
+          </div>
+          <div class="metric-card danger">
+            <strong id="resWrong">0</strong>
+            <span id="lblWrong">Incorrect (-1)</span>
+          </div>
+          <div class="metric-card neutral">
+            <strong id="resSkipped">0</strong>
+            <span id="lblSkipped">Unattempted (0)</span>
+          </div>
+          <div class="metric-card info">
+            <strong id="resAttempted">0</strong>
+            <span id="lblAttempted">Attempted</span>
+          </div>
         </div>
-        <div class="stats-grid">
-          <div class="stat-box green"><strong id="statCorrect">0</strong><span>Correct (+3)</span></div>
-          <div class="stat-box red"><strong id="statWrong">0</strong><span>Wrong (-1)</span></div>
-          <div class="stat-box gray"><strong id="statSkipped">0</strong><span>Skipped (0)</span></div>
-          <div class="stat-box blue"><strong id="statAccuracy">0%</strong><span>Accuracy</span></div>
+
+        <div class="scorecard-actions">
+          <button id="reviewAnswersBtn" class="btn-primary" type="button">Review All Explanations</button>
+          <button id="retakeQuizBtn" class="btn-accent" type="button">Attempt Again (Unlimited)</button>
+          <button id="backHomeBtn" class="btn-soft" type="button">All Quizzes</button>
         </div>
-        <div class="result-actions">
-          <button id="reviewBtn" class="btn-primary">Review Solutions</button>
-          <button id="homeBtn" class="btn-secondary">All Quizzes</button>
-        </div>
+      </div>
+
+      <div class="breakdown-panel">
+        <h3 id="breakdownHeading">Subject & Topic Breakdown</h3>
+        <div id="categoryBreakdown" class="breakdown-list"></div>
+      </div>
+
+      <div class="history-panel">
+        <h3 id="historyHeading">Attempt History for This Quiz</h3>
+        <div id="attemptHistoryList" class="history-list"></div>
       </div>
     </section>
   </main>
+
+  <!-- QUESTION PALETTE MODAL -->
+  <div id="gridModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="gridModalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <h3 id="gridModalTitle">Question Navigator</h3>
+        <button id="closeGridBtn" class="btn-ghost" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="legend-strip">
+        <span><i class="dot answered"></i> Answered</span>
+        <span><i class="dot current"></i> Current</span>
+        <span><i class="dot empty"></i> Pending</span>
+      </div>
+      <div id="navigatorGrid" class="navigator-grid"></div>
+    </div>
+  </div>
+
+  <!-- INSTALL GUIDE MODAL (FOR IOS / BROWSERS WITHOUT AUTOMATIC PROMPT) -->
+  <div id="installModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <h3 id="installModalTitle">Install All in One Quiz Hub</h3>
+        <button id="closeInstallModalBtn" class="btn-ghost" type="button" aria-label="Close">✕</button>
+      </div>
+      <div id="installGuideBody" class="install-steps">
+        <p><strong>Android (Chrome / Edge):</strong> Tap the browser menu (three dots) and choose <strong>Install app</strong> or <strong>Add to Home screen</strong>.</p>
+        <p><strong>iPhone / iPad (Safari):</strong> Tap the <strong>Share</strong> icon (square with arrow) and select <strong>Add to Home Screen</strong>.</p>
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>

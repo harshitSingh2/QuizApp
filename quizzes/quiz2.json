@@ -75,20 +75,20 @@
     },
     "options": {
       "A": {
-        "en": "I – II – III – IV",
-        "hi": "I – II – III – IV"
+        "en": "I - II - III - IV",
+        "hi": "I - II - III - IV"
       },
       "B": {
-        "en": "I – III – II – IV",
-        "hi": "I – III – II – IV"
+        "en": "I - III - II - IV",
+        "hi": "I - III - II - IV"
       },
       "C": {
-        "en": "II – I – III – IV",
-        "hi": "II – I – III – IV"
+        "en": "II - I - III - IV",
+        "hi": "II - I - III - IV"
       },
       "D": {
-        "en": "I – II – IV – III",
-        "hi": "I – II – IV – III"
+        "en": "I - II - IV - III",
+        "hi": "I - II - IV - III"
       }
     },
     "correct_option": "A",
@@ -169,8 +169,8 @@
     "category": "General Knowledge & Current Affairs",
     "difficulty": "hard",
     "question": {
-      "en": "Which of the following pairs of Geographical Indication (GI) tagged items from Uttar Pradesh and their primary district/cluster association is/are correctly matched?\nI. Banarasi Brocade and Sarees — Varanasi\nII. Chunar Glaze Pottery — Mirzapur\nIII. Agra Durrie — Agra",
-      "hi": "उत्तर प्रदेश की भौगोलिक संकेत (GI) टैग प्राप्त वस्तुओं और उनके प्रमुख ज़िले/क्लस्टर संबद्धता के निम्नलिखित युग्मों में से कौन-सा/से सही सुमेलित है/हैं?\nI. बनारसी ब्रोकेड और साड़ियाँ — वाराणसी\nII. चुनार ग्लेज़ पॉटरी — मिर्ज़ापुर\nIII. आगरा दरी — आगरा"
+      "en": "Which of the following pairs of Geographical Indication (GI) tagged items from Uttar Pradesh and their primary district/cluster association is/are correctly matched?\nI. Banarasi Brocade and Sarees - Varanasi\nII. Chunar Glaze Pottery - Mirzapur\nIII. Agra Durrie - Agra",
+      "hi": "उत्तर प्रदेश की भौगोलिक संकेत (GI) टैग प्राप्त वस्तुओं और उनके प्रमुख ज़िले/क्लस्टर संबद्धता के निम्नलिखित युग्मों में से कौन-सा/से सही सुमेलित है/हैं?\nI. बनारसी ब्रोकेड और साड़ियाँ - वाराणसी\nII. चुनार ग्लेज़ पॉटरी - मिर्ज़ापुर\nIII. आगरा दरी - आगरा"
     },
     "options": {
       "A": {
@@ -192,8 +192,8 @@
     },
     "correct_option": "D",
     "explanation": {
-      "en": "All three GI-tagged crafts from Uttar Pradesh—Banarasi Brocade & Sarees (Varanasi), Chunar Glaze Pottery (Mirzapur), and Agra Durrie (Agra)—are correctly matched.",
-      "hi": "उत्तर प्रदेश के तीनों GI-टैग उत्पाद—बनारसी ब्रोकेड और साड़ियाँ (वाराणसी), चुनार ग्लेज़ पॉटरी (मिर्ज़ापुर) और आगरा दरी (आगरा)—सही सुमेलित हैं।"
+      "en": "All three GI-tagged crafts from Uttar Pradesh - Banarasi Brocade & Sarees (Varanasi), Chunar Glaze Pottery (Mirzapur), and Agra Durrie (Agra) - are correctly matched.",
+      "hi": "उत्तर प्रदेश के तीनों GI-टैग उत्पाद - बनारसी ब्रोकेड और साड़ियाँ (वाराणसी), चुनार ग्लेज़ पॉटरी (मिर्ज़ापुर) और आगरा दरी (आगरा) - सही सुमेलित हैं।"
     },
     "status": "published"
   },
@@ -268,8 +268,8 @@
     "category": "General Knowledge & Current Affairs",
     "difficulty": "medium",
     "question": {
-      "en": "Consider the following statements regarding major summits and international sports events during the May–November 2026 window:\nI. Multilateral summits in 2026 increasingly link digital public infrastructure, green energy transition, and resilient supply chains in joint declarations.\nII. Major international multi-sport events in 2026 include medal tables and anti-doping compliance frameworks overseen by international federations.\nWhich of the statements given above is/are correct?",
-      "hi": "मई–नवंबर 2026 की अवधि के दौरान प्रमुख शिखर सम्मेलनों और अंतर्राष्ट्रीय खेल आयोजनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. 2026 के बहुपक्षीय शिखर सम्मेलन संयुक्त घोषणाओं में डिजिटल पब्लिक इंफ्रास्ट्रक्चर, हरित ऊर्जा संक्रमण और लचीली आपूर्ति श्रृंखलाओं को तेजी से जोड़ रहे हैं।\nII. 2026 के प्रमुख अंतर्राष्ट्रीय बहु-खेल आयोजनों में पदक तालिकाएँ और डोपिंग-रोधी अनुपालन ढाँचे अंतर्राष्ट्रीय महासंघों की देखरेख में होते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+      "en": "Consider the following statements regarding major summits and international sports events during the May - November 2026 window:\nI. Multilateral summits in 2026 increasingly link digital public infrastructure, green energy transition, and resilient supply chains in joint declarations.\nII. Major international multi-sport events in 2026 include medal tables and anti-doping compliance frameworks overseen by international federations.\nWhich of the statements given above is/are correct?",
+      "hi": "मई - नवंबर 2026 की अवधि के दौरान प्रमुख शिखर सम्मेलनों और अंतर्राष्ट्रीय खेल आयोजनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. 2026 के बहुपक्षीय शिखर सम्मेलन संयुक्त घोषणाओं में डिजिटल पब्लिक इंफ्रास्ट्रक्चर, हरित ऊर्जा संक्रमण और लचीली आपूर्ति श्रृंखलाओं को तेजी से जोड़ रहे हैं।\nII. 2026 के प्रमुख अंतर्राष्ट्रीय बहु-खेल आयोजनों में पदक तालिकाएँ और डोपिंग-रोधी अनुपालन ढाँचे अंतर्राष्ट्रीय महासंघों की देखरेख में होते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
     },
     "options": {
       "A": {
@@ -306,20 +306,20 @@
     },
     "options": {
       "A": {
-        "en": "I – II – III – IV",
-        "hi": "I – II – III – IV"
+        "en": "I - II - III - IV",
+        "hi": "I - II - III - IV"
       },
       "B": {
-        "en": "II – I – III – IV",
-        "hi": "II – I – III – IV"
+        "en": "II - I - III - IV",
+        "hi": "II - I - III - IV"
       },
       "C": {
-        "en": "I – III – II – IV",
-        "hi": "I – III – II – IV"
+        "en": "I - III - II - IV",
+        "hi": "I - III - II - IV"
       },
       "D": {
-        "en": "I – II – IV – III",
-        "hi": "I – II – IV – III"
+        "en": "I - II - IV - III",
+        "hi": "I - II - IV - III"
       }
     },
     "correct_option": "A",
@@ -471,20 +471,20 @@
     },
     "options": {
       "A": {
-        "en": "I – III – II – IV",
-        "hi": "I – III – II – IV"
+        "en": "I - III - II - IV",
+        "hi": "I - III - II - IV"
       },
       "B": {
-        "en": "I – II – III – IV",
-        "hi": "I – II – III – IV"
+        "en": "I - II - III - IV",
+        "hi": "I - II - III - IV"
       },
       "C": {
-        "en": "III – I – II – IV",
-        "hi": "III – I – II – IV"
+        "en": "III - I - II - IV",
+        "hi": "III - I - II - IV"
       },
       "D": {
-        "en": "I – III – IV – II",
-        "hi": "I – III – IV – II"
+        "en": "I - III - IV - II",
+        "hi": "I - III - IV - II"
       }
     },
     "correct_option": "A",
@@ -702,20 +702,20 @@
     },
     "options": {
       "A": {
-        "en": "I – II – III – IV",
-        "hi": "I – II – III – IV"
+        "en": "I - II - III - IV",
+        "hi": "I - II - III - IV"
       },
       "B": {
-        "en": "II – I – III – IV",
-        "hi": "II – I – III – IV"
+        "en": "II - I - III - IV",
+        "hi": "II - I - III - IV"
       },
       "C": {
-        "en": "I – III – II – IV",
-        "hi": "I – III – II – IV"
+        "en": "I - III - II - IV",
+        "hi": "I - III - II - IV"
       },
       "D": {
-        "en": "I – II – IV – III",
-        "hi": "I – II – IV – III"
+        "en": "I - II - IV - III",
+        "hi": "I - II - IV - III"
       }
     },
     "correct_option": "A",
@@ -1000,19 +1000,19 @@
     "options": {
       "A": {
         "en": "",
-        "hi": "हिम + आलय — दीर्घ स्वर संधि"
+        "hi": "हिम + आलय - दीर्घ स्वर संधि"
       },
       "B": {
         "en": "",
-        "hi": "हिम + आलय — गुण स्वर संधि"
+        "hi": "हिम + आलय - गुण स्वर संधि"
       },
       "C": {
         "en": "",
-        "hi": "हिम + अलय — दीर्घ स्वर संधि"
+        "hi": "हिम + अलय - दीर्घ स्वर संधि"
       },
       "D": {
         "en": "",
-        "hi": "हिम + आलय — यण स्वर संधि"
+        "hi": "हिम + आलय - यण स्वर संधि"
       }
     },
     "correct_option": "A",
@@ -1226,7 +1226,7 @@
     "difficulty": "medium",
     "question": {
       "en": "",
-      "hi": "'अध्यापक ने छात्रों को पुस्तक पढ़ाई।' — इस वाक्य में 'छात्रों को' पद में कौन-सा कारक है?"
+      "hi": "'अध्यापक ने छात्रों को पुस्तक पढ़ाई।' - इस वाक्य में 'छात्रों को' पद में कौन-सा कारक है?"
     },
     "options": {
       "A": {
@@ -1556,7 +1556,7 @@
     "difficulty": "medium",
     "question": {
       "en": "",
-      "hi": "'वृक्षात् पत्राणि पतन्ति' — अत्र पञ्चमी विभक्तेः कारणं किम्?"
+      "hi": "'वृक्षात् पत्राणि पतन्ति' - अत्र पञ्चमी विभक्तेः कारणं किम्?"
     },
     "options": {
       "A": {
@@ -1622,7 +1622,7 @@
     "difficulty": "medium",
     "question": {
       "en": "",
-      "hi": "'अहं पुस्तकं पठामि' — अत्र 'पठामि' इति क्रियापदं कस्य पुरुषस्य कस्य च वचनस्य?"
+      "hi": "'अहं पुस्तकं पठामि' - अत्र 'पठामि' इति क्रियापदं कस्य पुरुषस्य कस्य च वचनस्य?"
     },
     "options": {
       "A": {
@@ -1852,7 +1852,7 @@
     "category": "English",
     "difficulty": "medium",
     "question": {
-      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena—such as why shadows lengthen in the late afternoon or how seeds sprout—teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: According to the passage, why are children's questions about everyday phenomena valuable to teachers?",
+      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena - such as why shadows lengthen in the late afternoon or how seeds sprout - teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: According to the passage, why are children's questions about everyday phenomena valuable to teachers?",
       "hi": ""
     },
     "options": {
@@ -1885,7 +1885,7 @@
     "category": "English",
     "difficulty": "medium",
     "question": {
-      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena—such as why shadows lengthen in the late afternoon or how seeds sprout—teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: How does the passage suggest teachers should view learners' initial mistakes?",
+      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena - such as why shadows lengthen in the late afternoon or how seeds sprout - teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: How does the passage suggest teachers should view learners' initial mistakes?",
       "hi": ""
     },
     "options": {
@@ -1918,7 +1918,7 @@
     "category": "English",
     "difficulty": "medium",
     "question": {
-      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena—such as why shadows lengthen in the late afternoon or how seeds sprout—teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: Which quality does the passage associate with effective primary education?",
+      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena - such as why shadows lengthen in the late afternoon or how seeds sprout - teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: Which quality does the passage associate with effective primary education?",
       "hi": ""
     },
     "options": {
@@ -1951,7 +1951,7 @@
     "category": "English",
     "difficulty": "hard",
     "question": {
-      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena—such as why shadows lengthen in the late afternoon or how seeds sprout—teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: Which word in the passage is closest in meaning to \"encouraging\"?",
+      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena - such as why shadows lengthen in the late afternoon or how seeds sprout - teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: Which word in the passage is closest in meaning to \"encouraging\"?",
       "hi": ""
     },
     "options": {
@@ -2182,8 +2182,8 @@
     "category": "Science",
     "difficulty": "medium",
     "question": {
-      "en": "Which of the following pairs of balanced diet components and primary functions is/are correctly matched?\nI. Carbohydrates and fats — Primary energy-yielding macronutrients\nII. Proteins — Growth and repair of body tissues\nIII. Dietary fibre (roughage) — Helps smooth bowel movement without being digested as an energy source\nWhich of the statements given above is/are correct?",
-      "hi": "संतुलित आहार घटकों और मुख्य कार्यों के निम्नलिखित युग्मों में से कौन-सा/से सही सुमेलित है/हैं?\nI. कार्बोहाइड्रेट और वसा — मुख्य ऊर्जा प्रदान करने वाले वृहत् पोषक तत्व\nII. प्रोटीन — शरीर के ऊतकों की वृद्धि और मरम्मत\nIII. आहार रेशा (रूक्षांश) — ऊर्जा स्रोत के रूप में पचे बिना सहज मल त्याग में सहायक\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+      "en": "Which of the following pairs of balanced diet components and primary functions is/are correctly matched?\nI. Carbohydrates and fats - Primary energy-yielding macronutrients\nII. Proteins - Growth and repair of body tissues\nIII. Dietary fibre (roughage) - Helps smooth bowel movement without being digested as an energy source\nWhich of the statements given above is/are correct?",
+      "hi": "संतुलित आहार घटकों और मुख्य कार्यों के निम्नलिखित युग्मों में से कौन-सा/से सही सुमेलित है/हैं?\nI. कार्बोहाइड्रेट और वसा - मुख्य ऊर्जा प्रदान करने वाले वृहत् पोषक तत्व\nII. प्रोटीन - शरीर के ऊतकों की वृद्धि और मरम्मत\nIII. आहार रेशा (रूक्षांश) - ऊर्जा स्रोत के रूप में पचे बिना सहज मल त्याग में सहायक\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
     },
     "options": {
       "A": {
@@ -2799,8 +2799,8 @@
     },
     "correct_option": "C",
     "explanation": {
-      "en": "Both statements are geographically accurate descriptions of the Ganga and Narmada–Tapi river systems.",
-      "hi": "दोनों कथन गंगा और नर्मदा–तापी नदी तंत्रों का भौगोलिक रूप से सही वर्णन करते हैं।"
+      "en": "Both statements are geographically accurate descriptions of the Ganga and Narmada - Tapi river systems.",
+      "hi": "दोनों कथन गंगा और नर्मदा - तापी नदी तंत्रों का भौगोलिक रूप से सही वर्णन करते हैं।"
     },
     "status": "published"
   },
@@ -3012,20 +3012,20 @@
     },
     "options": {
       "A": {
-        "en": "Jim Corbett National Park — Rajasthan",
-        "hi": "जिम कॉर्बेट राष्ट्रीय उद्यान — राजस्थान"
+        "en": "Jim Corbett National Park - Rajasthan",
+        "hi": "जिम कॉर्बेट राष्ट्रीय उद्यान - राजस्थान"
       },
       "B": {
-        "en": "Kaziranga National Park — Assam",
-        "hi": "काजीरंगा राष्ट्रीय उद्यान — असम"
+        "en": "Kaziranga National Park - Assam",
+        "hi": "काजीरंगा राष्ट्रीय उद्यान - असम"
       },
       "C": {
-        "en": "Gir National Park — Madhya Pradesh",
-        "hi": "गिर राष्ट्रीय उद्यान — मध्य प्रदेश"
+        "en": "Gir National Park - Madhya Pradesh",
+        "hi": "गिर राष्ट्रीय उद्यान - मध्य प्रदेश"
       },
       "D": {
-        "en": "Sundarbans National Park — Gujarat",
-        "hi": "सुंदरबन राष्ट्रीय उद्यान — गुजरात"
+        "en": "Sundarbans National Park - Gujarat",
+        "hi": "सुंदरबन राष्ट्रीय उद्यान - गुजरात"
       }
     },
     "correct_option": "B",
@@ -3261,8 +3261,8 @@
     },
     "correct_option": "A",
     "explanation": {
-      "en": "Concrete–Pictorial–Abstract (CPA) progression moves from physical manipulation to visual models and finally abstract symbols.",
-      "hi": "मूर्त–चित्रात्मक–अमूर्त (CPA) क्रम भौतिक गतिविधि से दृश्य मॉडल और अंत में अमूर्त प्रतीकों की ओर बढ़ता है।"
+      "en": "Concrete - Pictorial - Abstract (CPA) progression moves from physical manipulation to visual models and finally abstract symbols.",
+      "hi": "मूर्त - चित्रात्मक - अमूर्त (CPA) क्रम भौतिक गतिविधि से दृश्य मॉडल और अंत में अमूर्त प्रतीकों की ओर बढ़ता है।"
     },
     "status": "published"
   },
@@ -3558,7 +3558,7 @@
     },
     "correct_option": "A",
     "explanation": {
-      "en": "Emotion coaching—validating and naming emotions while modeling constructive regulation—builds emotional competence.",
+      "en": "Emotion coaching - validating and naming emotions while modeling constructive regulation - builds emotional competence.",
       "hi": "संवेगों को शांत भाव से नाम देना और उन्हें रचनात्मक रूप से व्यक्त करना सिखाना स्वस्थ संवेगात्मक विकास को बढ़ावा देता है।"
     },
     "status": "published"
