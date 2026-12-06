@@ -180,28 +180,65 @@ function escapeHtml(str) {
 
 async function loadAllQuizzes() {
   const catalogEl = document.getElementById('quizCatalog');
-  catalogEl.innerHTML = `<div class="skeleton-card">Scanning quiz1.json, quiz2.json...</div>`;
+  catalogEl.innerHTML = `<div class="skeleton-card">Loading quizzes...</div>`;
   quizPacks = [];
 
-  let idx = 1;
-  while (idx <= 50) {
-    const filePath = `quizzes/quiz${idx}.json`;
-    try {
-      const response = await fetch(filePath, { cache: 'no-store' });
-      if (!response.ok) break;
-      const items = await response.json();
-      if (Array.isArray(items) && items.length > 0) {
-        quizPacks.push({
-          key: `quiz${idx}`,
-          number: idx,
-          fileName: `quiz${idx}.json`,
-          title: `Quiz ${idx} Pack`,
-          questions: items
-        });
+  let fileNames = [];
+  try {
+    const listRes = await fetch('quizzes/list.json', { cache: 'no-store' });
+    if (listRes.ok) {
+      const listData = await listRes.json();
+      if (Array.isArray(listData.quizzes)) {
+        fileNames = listData.quizzes;
       }
-      idx++;
-    } catch {
-      break;
+    }
+  } catch {
+    // Fallback below if list.json is missing
+  }
+
+  if (fileNames.length > 0) {
+    for (let i = 0; i < fileNames.length; i++) {
+      const fname = fileNames[i];
+      try {
+        const res = await fetch(`quizzes/${fname}`, { cache: 'no-store' });
+        if (!res.ok) continue;
+        const items = await res.json();
+        if (Array.isArray(items) && items.length > 0) {
+          const numMatch = fname.match(/(\d+)/);
+          const num = numMatch ? Number(numMatch[1]) : i + 1;
+          quizPacks.push({
+            key: fname.replace('.json', ''),
+            number: num,
+            fileName: fname,
+            title: `Quiz ${num} Pack`,
+            questions: items
+          });
+        }
+      } catch {
+        // Skip invalid JSON entry
+      }
+    }
+  } else {
+    let idx = 1;
+    while (idx <= 50) {
+      const fname = `quiz${idx}.json`;
+      try {
+        const response = await fetch(`quizzes/${fname}`, { cache: 'no-store' });
+        if (!response.ok) break;
+        const items = await response.json();
+        if (Array.isArray(items) && items.length > 0) {
+          quizPacks.push({
+            key: `quiz${idx}`,
+            number: idx,
+            fileName: fname,
+            title: `Quiz ${idx} Pack`,
+            questions: items
+          });
+        }
+        idx++;
+      } catch {
+        break;
+      }
     }
   }
 
