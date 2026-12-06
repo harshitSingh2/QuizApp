@@ -1,0 +1,3962 @@
+[
+  {
+    "question_id": "UPTET-2026-S2-001",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Consider the following statements regarding the Election Commission of India (ECI):\nI. It is a multi-member body consisting of the Chief Election Commissioner and such number of other Election Commissioners as the President may fix from time to time.\nII. The tenure and conditions of service of Election Commissioners are governed by the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023.\nIII. The ECI conducts elections to the offices of the President, Vice-President, Parliament, State Legislatures, and Panchayati Raj institutions.\nWhich of the statements given above is/are correct?",
+      "hi": "भारत के निर्वाचन आयोग (ECI) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. यह एक बहु-सदस्यीय निकाय है जिसमें मुख्य निर्वाचन आयुक्त तथा उतने अन्य निर्वाचन आयुक्त शामिल होते हैं जितने राष्ट्रपति समय-समय पर निर्धारित करें।\nII. निर्वाचन आयुक्तों का कार्यकाल और सेवा शर्तें मुख्य निर्वाचन आयुक्त और अन्य निर्वाचन आयुक्त (नियुक्ति, सेवा शर्तें और पदावधि) अधिनियम, 2023 द्वारा शासित होती हैं।\nIII. ECI राष्ट्रपति, उपराष्ट्रपति, संसद, राज्य विधानमंडलों और पंचायती राज संस्थाओं के चुनाव कराता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Statements I and II are correct. Statement III is incorrect because elections to Panchayati Raj institutions and Municipalities are conducted by State Election Commissions, not the ECI.",
+      "hi": "कथन I और II सही हैं। कथन III गलत है क्योंकि पंचायती राज संस्थाओं और नगर पालिकाओं के चुनाव राज्य निर्वाचन आयोगों द्वारा कराए जाते हैं, न कि ECI द्वारा।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-002",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "medium",
+    "question": {
+      "en": "Match List-I (Indian Classical Dance / Performing Art) with List-II (Associated Region / Tradition) and select the correct code:\nList-I: a. Sattriya, b. Mohiniyattam, c. Odissi, d. Thang-Ta\nList-II: 1. Kerala, 2. Assam, 3. Manipur, 4. Odisha",
+      "hi": "सूची-I (भारतीय शास्त्रीय नृत्य / प्रदर्शन कला) का सूची-II (संबंधित क्षेत्र / परंपरा) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. सत्रिया, b. मोहिनीअट्टम, c. ओडिसी, d. थांग-ता\nसूची-II: 1. केरल, 2. असम, 3. मणिपुर, 4. ओडिशा"
+    },
+    "options": {
+      "A": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "B": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "C": {
+        "en": "a-2, b-4, c-1, d-3",
+        "hi": "a-2, b-4, c-1, d-3"
+      },
+      "D": {
+        "en": "a-3, b-1, c-4, d-2",
+        "hi": "a-3, b-1, c-4, d-2"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Sattriya belongs to Assam, Mohiniyattam to Kerala, Odissi to Odisha, and Thang-Ta to Manipur.",
+      "hi": "सत्रिया असम से, मोहिनीअट्टम केरल से, ओडिसी ओडिशा से तथा थांग-ता मणिपुर से संबंधित है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-003",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Arrange the following events of the Indian National Movement in chronological order (from earliest to latest):\nI. Champaran Satyagraha\nII. Non-Cooperation Movement launch\nIII. Civil Disobedience Movement (Dandi March)\nIV. Quit India Resolution",
+      "hi": "भारतीय राष्ट्रीय आंदोलन की निम्नलिखित घटनाओं को कालानुक्रमिक क्रम (सबसे पहले से सबसे बाद तक) में व्यवस्थित कीजिए:\nI. चंपारण सत्याग्रह\nII. असहयोग आंदोलन का प्रारंभ\nIII. सविनय अवज्ञा आंदोलन (दांडी मार्च)\nIV. भारत छोड़ो प्रस्ताव"
+    },
+    "options": {
+      "A": {
+        "en": "I – II – III – IV",
+        "hi": "I – II – III – IV"
+      },
+      "B": {
+        "en": "I – III – II – IV",
+        "hi": "I – III – II – IV"
+      },
+      "C": {
+        "en": "II – I – III – IV",
+        "hi": "II – I – III – IV"
+      },
+      "D": {
+        "en": "I – II – IV – III",
+        "hi": "I – II – IV – III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Champaran Satyagraha (1917) → Non-Cooperation Movement (1920) → Civil Disobedience Movement / Dandi March (1930) → Quit India Resolution (1942).",
+      "hi": "चंपारण सत्याग्रह (1917) → असहयोग आंदोलन (1920) → सविनय अवज्ञा आंदोलन / दांडी मार्च (1930) → भारत छोड़ो प्रस्ताव (1942)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-004",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "medium",
+    "question": {
+      "en": "Assertion (A): UNESCO World Heritage recognition requires demonstrating Outstanding Universal Value (OUV) and meeting established authenticity and integrity criteria.\nReason (R): Once inscribed on the UNESCO World Heritage List, a site automatically receives unrestricted sovereign control transfer to UNESCO.",
+      "hi": "अभिकथन (A): UNESCO विश्व धरोहर मान्यता के लिए उत्कृष्ट सार्वभौमिक मूल्य (OUV) प्रदर्शित करना तथा निर्धारित प्रामाणिकता और अखंडता मानदंडों को पूरा करना आवश्यक है।\nकारण (R): UNESCO विश्व धरोहर सूची में शामिल होने के बाद किसी स्थल का असीमित संप्रभु नियंत्रण स्वतः UNESCO को हस्तांतरित हो जाता है।"
+    },
+    "options": {
+      "A": {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, और (R), (A) की सही व्याख्या है"
+      },
+      "B": {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      "C": {
+        "en": "(A) is true, but (R) is false",
+        "hi": "(A) सत्य है, परंतु (R) असत्य है"
+      },
+      "D": {
+        "en": "(A) is false, but (R) is true",
+        "hi": "(A) असत्य है, परंतु (R) सत्य है"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "(A) is true because OUV, authenticity, and integrity are core inscription requirements. (R) is false because sovereign jurisdiction over a World Heritage site always remains with the host State.",
+      "hi": "(A) सत्य है क्योंकि OUV, प्रामाणिकता और अखंडता मुख्य मानदंड हैं। (R) असत्य है क्योंकि विश्व धरोहर स्थल पर संप्रभु अधिकार हमेशा संबंधित देश के पास ही रहता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-005",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "With reference to joint military exercises involving India in 2026, match List-I with List-II:\nList-I: a. Yudh Abhyas, b. Shakti, c. Maitree, d. Nomadic Elephant\nList-II: 1. France, 2. United States, 3. Mongolia, 4. Thailand",
+      "hi": "2026 में भारत से जुड़े संयुक्त सैन्य अभ्यासों के संदर्भ में सूची-I का सूची-II से मिलान कीजिए:\nसूची-I: a. युद्ध अभ्यास, b. शक्ति, c. मैत्री, d. नोमेडिक एलीफेंट\nसूची-II: 1. फ्रांस, 2. संयुक्त राज्य अमेरिका, 3. मंगोलिया, 4. थाईलैंड"
+    },
+    "options": {
+      "A": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "B": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "C": {
+        "en": "a-2, b-4, c-1, d-3",
+        "hi": "a-2, b-4, c-1, d-3"
+      },
+      "D": {
+        "en": "a-4, b-1, c-2, d-3",
+        "hi": "a-4, b-1, c-2, d-3"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Yudh Abhyas is conducted with the USA, Shakti with France, Maitree with Thailand, and Nomadic Elephant with Mongolia.",
+      "hi": "युद्ध अभ्यास अमेरिका के साथ, शक्ति फ्रांस के साथ, मैत्री थाईलैंड के साथ तथा नोमेडिक एलीफेंट मंगोलिया के साथ आयोजित होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-006",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following pairs of Geographical Indication (GI) tagged items from Uttar Pradesh and their primary district/cluster association is/are correctly matched?\nI. Banarasi Brocade and Sarees — Varanasi\nII. Chunar Glaze Pottery — Mirzapur\nIII. Agra Durrie — Agra",
+      "hi": "उत्तर प्रदेश की भौगोलिक संकेत (GI) टैग प्राप्त वस्तुओं और उनके प्रमुख ज़िले/क्लस्टर संबद्धता के निम्नलिखित युग्मों में से कौन-सा/से सही सुमेलित है/हैं?\nI. बनारसी ब्रोकेड और साड़ियाँ — वाराणसी\nII. चुनार ग्लेज़ पॉटरी — मिर्ज़ापुर\nIII. आगरा दरी — आगरा"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "All three GI-tagged crafts from Uttar Pradesh—Banarasi Brocade & Sarees (Varanasi), Chunar Glaze Pottery (Mirzapur), and Agra Durrie (Agra)—are correctly matched.",
+      "hi": "उत्तर प्रदेश के तीनों GI-टैग उत्पाद—बनारसी ब्रोकेड और साड़ियाँ (वाराणसी), चुनार ग्लेज़ पॉटरी (मिर्ज़ापुर) और आगरा दरी (आगरा)—सही सुमेलित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-007",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "In international trade agreements and economic diplomacy in 2026, what does a Free Trade Agreement (FTA) primarily aim to achieve between partner economies compared to a Customs Union?",
+      "hi": "2026 के अंतर्राष्ट्रीय व्यापार समझौतों और आर्थिक कूटनीति में, सीमा शुल्क संघ (Customs Union) की तुलना में मुक्त व्यापार समझौता (FTA) साझेदार अर्थव्यवस्थाओं के बीच मुख्यतः क्या प्राप्त करने का लक्ष्य रखता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Elimination or reduction of tariffs on substantially all trade between members while each member sets its own external tariffs on non-members",
+        "hi": "सदस्यों के बीच अधिकांश व्यापार पर प्रशुल्क समाप्त करना या घटाना, जबकि प्रत्येक सदस्य गैर-सदस्यों पर अपने स्वयं के बाहरी प्रशुल्क तय करे"
+      },
+      "B": {
+        "en": "Adoption of a single common currency and unified central bank across all signatory nations",
+        "hi": "सभी हस्ताक्षरकर्ता राष्ट्रों में एकल साझा मुद्रा और एकीकृत केंद्रीय बैंक अपनाना"
+      },
+      "C": {
+        "en": "Complete abolition of all domestic indirect taxes and labour laws across participating countries",
+        "hi": "भाग लेने वाले देशों में सभी घरेलू अप्रत्यक्ष करों और श्रम कानूनों को पूरी तरह समाप्त करना"
+      },
+      "D": {
+        "en": "Mandatory equal trade surplus for every member state in every calendar year",
+        "hi": "प्रत्येक कैलेंडर वर्ष में प्रत्येक सदस्य राज्य के लिए अनिवार्य समान व्यापार अधिशेष"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Unlike a Customs Union (which adopts a Common External Tariff), an FTA removes internal tariffs among members while allowing each member to maintain independent external tariffs toward non-members.",
+      "hi": "सीमा शुल्क संघ (जिसमें साझा बाहरी प्रशुल्क होता है) के विपरीत, FTA सदस्यों के बीच आंतरिक प्रशुल्क हटाता है जबकि प्रत्येक सदस्य को गैर-सदस्यों के प्रति स्वतंत्र बाहरी प्रशुल्क रखने की अनुमति देता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-008",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Constitutional Article / Provision) with List-II (Subject Matter) and choose the correct code:\nList-I: a. Article 148, b. Article 280, c. Article 315, d. Article 338\nList-II: 1. Finance Commission, 2. Comptroller and Auditor General of India, 3. National Commission for Scheduled Castes, 4. Public Service Commissions for Union and States",
+      "hi": "सूची-I (संवैधानिक अनुच्छेद / प्रावधान) का सूची-II (विषय-वस्तु) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. अनुच्छेद 148, b. अनुच्छेद 280, c. अनुच्छेद 315, d. अनुच्छेद 338\nसूची-II: 1. वित्त आयोग, 2. भारत के नियंत्रक एवं महालेखा परीक्षक, 3. राष्ट्रीय अनुसूचित जाति आयोग, 4. संघ और राज्यों के लिए लोक सेवा आयोग"
+    },
+    "options": {
+      "A": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "B": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "C": {
+        "en": "a-2, b-4, c-1, d-3",
+        "hi": "a-2, b-4, c-1, d-3"
+      },
+      "D": {
+        "en": "a-3, b-1, c-4, d-2",
+        "hi": "a-3, b-1, c-4, d-2"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Article 148 deals with CAG, Article 280 with Finance Commission, Article 315 with Union/State Public Service Commissions, and Article 338 with NCSC.",
+      "hi": "अनुच्छेद 148 भारत के CAG से, अनुच्छेद 280 वित्त आयोग से, अनुच्छेद 315 लोक सेवा आयोगों से तथा अनुच्छेद 338 राष्ट्रीय अनुसूचित जाति आयोग से संबंधित है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-009",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements regarding major summits and international sports events during the May–November 2026 window:\nI. Multilateral summits in 2026 increasingly link digital public infrastructure, green energy transition, and resilient supply chains in joint declarations.\nII. Major international multi-sport events in 2026 include medal tables and anti-doping compliance frameworks overseen by international federations.\nWhich of the statements given above is/are correct?",
+      "hi": "मई–नवंबर 2026 की अवधि के दौरान प्रमुख शिखर सम्मेलनों और अंतर्राष्ट्रीय खेल आयोजनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. 2026 के बहुपक्षीय शिखर सम्मेलन संयुक्त घोषणाओं में डिजिटल पब्लिक इंफ्रास्ट्रक्चर, हरित ऊर्जा संक्रमण और लचीली आपूर्ति श्रृंखलाओं को तेजी से जोड़ रहे हैं।\nII. 2026 के प्रमुख अंतर्राष्ट्रीय बहु-खेल आयोजनों में पदक तालिकाएँ और डोपिंग-रोधी अनुपालन ढाँचे अंतर्राष्ट्रीय महासंघों की देखरेख में होते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements accurately describe multilateral summit themes and governance of international multi-sport events in 2026.",
+      "hi": "दोनों कथन 2026 के बहुपक्षीय शिखर सम्मेलनों के प्रमुख विषयों और अंतर्राष्ट्रीय बहु-खेल आयोजनों की व्यवस्था को सही रूप से दर्शाते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-010",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Arrange the following historical milestones in chronological order (earliest to latest):\nI. Establishment of the Asiatic Society of Bengal\nII. Wood's Despatch on Education\nIII. Hunter Education Commission\nIV. Sadler Commission (Calcutta University Commission)",
+      "hi": "निम्नलिखित ऐतिहासिक मील के पत्थरों को कालानुक्रमिक क्रम (सबसे पहले से सबसे बाद तक) में व्यवस्थित कीजिए:\nI. एशियाटिक सोसाइटी ऑफ बंगाल की स्थापना\nII. शिक्षा पर वुड का डिस्पैच\nIII. हंटर शिक्षा आयोग\nIV. सैडलर आयोग (कलकत्ता विश्वविद्यालय आयोग)"
+    },
+    "options": {
+      "A": {
+        "en": "I – II – III – IV",
+        "hi": "I – II – III – IV"
+      },
+      "B": {
+        "en": "II – I – III – IV",
+        "hi": "II – I – III – IV"
+      },
+      "C": {
+        "en": "I – III – II – IV",
+        "hi": "I – III – II – IV"
+      },
+      "D": {
+        "en": "I – II – IV – III",
+        "hi": "I – II – IV – III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Asiatic Society of Bengal (1784) → Wood's Despatch (1854) → Hunter Commission (1882) → Sadler Commission (1917).",
+      "hi": "एशियाटिक सोसाइटी ऑफ बंगाल (1784) → वुड का डिस्पैच (1854) → हंटर शिक्षा आयोग (1882) → सैडलर आयोग (1917)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-011",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "medium",
+    "question": {
+      "en": "With reference to Uttar Pradesh state welfare and development schemes in 2026, which of the following statements is/are accurate?\nI. State flagship schemes in Uttar Pradesh emphasize digital governance, women and youth empowerment, and rural/urban infrastructure linkages.\nII. Beneficiary verification and Direct Benefit Transfer (DBT) mechanisms are used to reduce leakage in welfare delivery.\nWhich of the statements given above is/are correct?",
+      "hi": "2026 में उत्तर प्रदेश की राज्य कल्याण एवं विकास योजनाओं के संदर्भ में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?\nI. उत्तर प्रदेश की प्रमुख राज्य योजनाएँ डिजिटल शासन, महिला व युवा सशक्तिकरण तथा ग्रामीण/शहरी अवसंरचना संपर्कों पर बल देती हैं।\nII. कल्याणकारी वितरण में रिसाव कम करने के लिए लाभार्थी सत्यापन और प्रत्यक्ष लाभ अंतरण (DBT) तंत्रों का उपयोग किया जाता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements accurately capture the administrative design of Uttar Pradesh state development and welfare schemes.",
+      "hi": "दोनों कथन उत्तर प्रदेश की राज्य विकास एवं कल्याण योजनाओं की प्रशासनिक संरचना को सटीक रूप से दर्शाते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-012",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (National / International Award Category) with List-II (Primary Recognition Focus) and select the correct code:\nList-I: a. Padma Vibhushan, b. Ramon Magsaysay Award, c. Booker Prize, d. Nobel Peace Prize\nList-II: 1. Highest civilian award order after Bharat Ratna for exceptional and distinguished service, 2. Public service and community leadership in Asia, 3. Novel written in English and published in the UK or Ireland, 4. Efforts toward fraternity among nations and peace promotion",
+      "hi": "सूची-I (राष्ट्रीय / अंतर्राष्ट्रीय पुरस्कार श्रेणी) का सूची-II (मुख्य मान्यता क्षेत्र) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. पद्म विभूषण, b. रेमन मैग्सेसे पुरस्कार, c. बुकर पुरस्कार, d. नोबेल शांति पुरस्कार\nसूची-II: 1. भारत रत्न के बाद असाधारण और विशिष्ट सेवा के लिए सर्वोच्च नागरिक सम्मान क्रम, 2. एशिया में जन सेवा और सामुदायिक नेतृत्व, 3. यूके या आयरलैंड में प्रकाशित अंग्रेज़ी उपन्यास, 4. राष्ट्रों के बीच बंधुत्व और शांति संवर्धन के प्रयास"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Padma Vibhushan (second-highest Indian civilian award), Ramon Magsaysay Award (Asian public service/leadership), Booker Prize (English fiction in UK/Ireland), and Nobel Peace Prize (international peace/fraternity) are matched in order.",
+      "hi": "पद्म विभूषण (भारत रत्न के बाद सर्वोच्च नागरिक सम्मान), रेमन मैग्सेसे पुरस्कार (एशिया में जन सेवा/नेतृत्व), बुकर पुरस्कार (यूके/आयरलैंड में प्रकाशित अंग्रेज़ी उपन्यास) तथा नोबेल शांति पुरस्कार (अंतर्राष्ट्रीय शांति/बंधुत्व) क्रमशः सुमेलित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-013",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Consider the following statements regarding the Indian Parliament and legislative procedure:\nI. A Money Bill can be introduced only in the Lok Sabha on the prior recommendation of the President.\nII. The Rajya Sabha cannot reject or amend a Money Bill; it must return it within 14 days with or without recommendations.\nIII. A joint sitting of both Houses can be convened to resolve a deadlock on a Constitutional Amendment Bill under Article 368.\nWhich of the statements given above is/are correct?",
+      "hi": "भारतीय संसद और विधायी प्रक्रिया के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. धन विधेयक केवल राष्ट्रपति की पूर्व सिफारिश पर लोकसभा में ही पुरःस्थापित किया जा सकता है।\nII. राज्यसभा धन विधेयक को अस्वीकार या संशोधित नहीं कर सकती; उसे 14 दिनों के भीतर सिफारिशों सहित या बिना सिफारिशों के लौटाना होता है।\nIII. अनुच्छेद 368 के अंतर्गत संविधान संशोधन विधेयक पर गतिरोध दूर करने के लिए दोनों सदनों की संयुक्त बैठक बुलाई जा सकती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Statements I and II are constitutionally valid. Statement III is incorrect because Article 108 joint sittings apply only to ordinary/financial bills, never to Money Bills or Constitutional Amendment Bills.",
+      "hi": "कथन I और II संवैधानिक रूप से सही हैं। कथन III गलत है क्योंकि अनुच्छेद 108 की संयुक्त बैठक केवल साधारण/वित्तीय विधेयकों पर लागू होती है, धन विधेयक या संविधान संशोधन विधेयक पर नहीं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-014",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Assertion (A): A bilateral or plurilateral trade agreement can lower customs duties among members while still allowing rules of origin checks.\nReason (R): Rules of origin prevent third-country goods from routing through a low-tariff member to bypass duties in another partner country.",
+      "hi": "अभिकथन (A): कोई द्विपक्षीय या बहुपक्षीय व्यापार समझौता सदस्यों के बीच सीमा शुल्क घटा सकता है, जबकि फिर भी मूल देश के नियमों (Rules of Origin) की जाँच की अनुमति देता है।\nकारण (R): मूल देश के नियम तीसरे देश के उत्पादों को कम प्रशुल्क वाले सदस्य के माध्यम से भेजकर अन्य साझेदार देश में शुल्क से बचने से रोकते हैं।"
+    },
+    "options": {
+      "A": {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, और (R), (A) की सही व्याख्या है"
+      },
+      "B": {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      "C": {
+        "en": "(A) is true, but (R) is false",
+        "hi": "(A) सत्य है, परंतु (R) असत्य है"
+      },
+      "D": {
+        "en": "(A) is false, but (R) is true",
+        "hi": "(A) असत्य है, परंतु (R) सत्य है"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Both (A) and (R) are true, and (R) directly explains why preferential trade agreements enforce Rules of Origin to prevent trade deflection.",
+      "hi": "(A) और (R) दोनों सत्य हैं, और (R) सीधे व्याख्या करता है कि व्यापार विचलन रोकने के लिए अधिमान्य व्यापार समझौतों में मूल देश के नियम क्यों लागू किए जाते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-015",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Arrange the following events in chronological order (earliest to latest):\nI. Cripps Mission arrival in India\nII. Cabinet Mission Plan announcement\nIII. Wavell Plan / Shimla Conference\nIV. Mountbatten Plan announcement",
+      "hi": "निम्नलिखित घटनाओं को कालानुक्रमिक क्रम (सबसे पहले से सबसे बाद तक) में व्यवस्थित कीजिए:\nI. भारत में क्रिप्स मिशन का आगमन\nII. कैबिनेट मिशन योजना की घोषणा\nIII. वेवेल योजना / शिमला सम्मेलन\nIV. माउंटबेटन योजना की घोषणा"
+    },
+    "options": {
+      "A": {
+        "en": "I – III – II – IV",
+        "hi": "I – III – II – IV"
+      },
+      "B": {
+        "en": "I – II – III – IV",
+        "hi": "I – II – III – IV"
+      },
+      "C": {
+        "en": "III – I – II – IV",
+        "hi": "III – I – II – IV"
+      },
+      "D": {
+        "en": "I – III – IV – II",
+        "hi": "I – III – IV – II"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Cripps Mission (March 1942) → Wavell Plan / Shimla Conference (June 1945) → Cabinet Mission Plan (May 1946) → Mountbatten Plan (June 1947).",
+      "hi": "क्रिप्स मिशन (मार्च 1942) → वेवेल योजना / शिमला सम्मेलन (जून 1945) → कैबिनेट मिशन योजना (मई 1946) → माउंटबेटन योजना (जून 1947)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-016",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "medium",
+    "question": {
+      "en": "Match List-I (Indian Folk / Classical Tradition) with List-II (Cultural Feature) and choose the correct code:\nList-I: a. Kathak, b. Kuchipudi, c. Yakshagana, d. Lavani\nList-II: 1. Storytelling tradition with intricate footwork and spins in North India, 2. Classical dance-drama tradition originating in Andhra Pradesh, 3. Traditional theatre form combining dance, music, and dialogue in Karnataka, 4. Energetic folk music and dance genre associated with Maharashtra",
+      "hi": "सूची-I (भारतीय लोक / शास्त्रीय परंपरा) का सूची-II (सांस्कृतिक विशेषता) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. कथक, b. कुचिपुड़ी, c. यक्षगान, d. लावणी\nसूची-II: 1. उत्तर भारत में जटिल पद-संचालन और चक्करों वाली कथा परंपरा, 2. आंध्र प्रदेश में उद्भूत शास्त्रीय नृत्य-नाटिका परंपरा, 3. कर्नाटक में नृत्य, संगीत और संवाद को जोड़ने वाली पारंपरिक रंगमंच शैली, 4. महाराष्ट्र से जुड़ी ऊर्जावान लोक संगीत और नृत्य शैली"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Kathak (North India), Kuchipudi (Andhra Pradesh), Yakshagana (Karnataka), and Lavani (Maharashtra) match their cultural features directly.",
+      "hi": "कथक (उत्तर भारत), कुचिपुड़ी (आंध्र प्रदेश), यक्षगान (कर्नाटक) और लावणी (महाराष्ट्र) अपनी सांस्कृतिक विशेषताओं से सीधे सुमेलित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-017",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements about 2026 national/international developments and environmental governance:\nI. Climate and biodiversity agreements emphasize nationally determined targets, nature restoration, and finance mobilization.\nII. Digital public platforms are increasingly integrated into public service delivery and citizen grievance redressal.\nWhich of the statements given above is/are correct?",
+      "hi": "2026 के राष्ट्रीय/अंतर्राष्ट्रीय घटनाक्रमों और पर्यावरणीय शासन के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. जलवायु और जैव विविधता समझौते राष्ट्रीय स्तर पर निर्धारित लक्ष्यों, प्रकृति पुनरुद्धार और वित्त जुटाने पर बल देते हैं।\nII. सार्वजनिक सेवा वितरण और नागरिक शिकायत निवारण में डिजिटल सार्वजनिक मंचों का एकीकरण बढ़ रहा है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements accurately reflect contemporary environmental governance frameworks and digital public infrastructure trends.",
+      "hi": "दोनों कथन समकालीन पर्यावरणीय शासन ढाँचे और डिजिटल सार्वजनिक सेवा वितरण प्रवृत्तियों को सही दर्शाते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-018",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following statements regarding the Finance Commission of India under Article 280 is/are correct?\nI. It is constituted by the President every fifth year or at such earlier time as the President considers necessary.\nII. It recommends the distribution of net proceeds of taxes between the Union and the States and the allocation among States of their respective shares.\nIII. Its recommendations are strictly binding on the Parliament and cannot be modified by executive policy.\nWhich of the statements given above is/are correct?",
+      "hi": "अनुच्छेद 280 के अंतर्गत भारत के वित्त आयोग के बारे में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?\nI. इसका गठन राष्ट्रपति द्वारा प्रत्येक पाँचवें वर्ष या उससे पहले ऐसे समय पर किया जाता है जिसे राष्ट्रपति आवश्यक समझें।\nII. यह संघ और राज्यों के बीच करों की शुद्ध प्राप्तियों के वितरण तथा राज्यों के बीच उनके हिस्सों के आवंटन की सिफारिश करता है।\nIII. इसकी सिफारिशें संसद पर सख्ती से बाध्यकारी होती हैं और कार्यपालिका नीति द्वारा इनमें संशोधन नहीं किया जा सकता।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Statements I and II are correct under Article 280. Statement III is incorrect because the Finance Commission's recommendations are advisory in nature and not legally binding on the Government.",
+      "hi": "अनुच्छेद 280 के अंतर्गत कथन I और II सही हैं। कथन III गलत है क्योंकि वित्त आयोग की सिफारिशें सलाहकारी प्रकृति की होती हैं और सरकार पर विधिक रूप से बाध्यकारी नहीं होतीं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-019",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "medium",
+    "question": {
+      "en": "Match List-I (International Institution / Framework) with List-II (Primary Mandate) and select the correct code:\nList-I: a. WTO, b. IMF, c. UNEP, d. UNESCO\nList-II: 1. Rules governing international trade in goods, services, and intellectual property, 2. Global monetary cooperation, financial stability, and balance-of-payments support, 3. Coordinating environmental activities and assessment within the UN system, 4. International cooperation in education, sciences, and culture",
+      "hi": "सूची-I (अंतर्राष्ट्रीय संस्था / ढाँचा) का सूची-II (मुख्य अधिदेश) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. विश्व व्यापार संगठन (WTO), b. अंतर्राष्ट्रीय मुद्रा कोष (IMF), c. संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP), d. यूनेस्को (UNESCO)\nसूची-II: 1. वस्तुओं, सेवाओं और बौद्धिक संपदा में अंतर्राष्ट्रीय व्यापार के नियम, 2. वैश्विक मौद्रिक सहयोग, वित्तीय स्थिरता और भुगतान संतुलन सहायता, 3. संयुक्त राष्ट्र प्रणाली के भीतर पर्यावरणीय गतिविधियों और आकलन का समन्वय, 4. शिक्षा, विज्ञान और संस्कृति में अंतर्राष्ट्रीय सहयोग"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Each international organization is matched with its exact core mandate: WTO (1), IMF (2), UNEP (3), and UNESCO (4).",
+      "hi": "प्रत्येक अंतर्राष्ट्रीय संस्था अपने सटीक मुख्य अधिदेश से सुमेलित है: WTO (1), IMF (2), UNEP (3) और UNESCO (4)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-020",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "easy",
+    "question": {
+      "en": "Assertion (A): Multi-shift public examinations in India often apply score normalization across shifts.\nReason (R): Normalization accounts for variations in relative difficulty across different examination shifts so candidates are evaluated fairly.",
+      "hi": "अभिकथन (A): भारत में बहु-शिफ्ट सार्वजनिक परीक्षाओं में अक्सर विभिन्न शिफ्टों के बीच प्राप्तांक सामान्यीकरण (Score Normalization) लागू किया जाता है।\nकारण (R): सामान्यीकरण विभिन्न परीक्षा शिफ्टों की सापेक्ष कठिनाई में अंतर का समायोजन करता है ताकि अभ्यर्थियों का निष्पक्ष मूल्यांकन हो सके।"
+    },
+    "options": {
+      "A": {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, और (R), (A) की सही व्याख्या है"
+      },
+      "B": {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      "C": {
+        "en": "(A) is true, but (R) is false",
+        "hi": "(A) सत्य है, परंतु (R) असत्य है"
+      },
+      "D": {
+        "en": "(A) is false, but (R) is true",
+        "hi": "(A) असत्य है, परंतु (R) सत्य है"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Both statements are true, and (R) directly explains the statistical rationale behind multi-shift normalization.",
+      "hi": "दोनों कथन सत्य हैं, और (R) बहु-शिफ्ट सामान्यीकरण के पीछे के सांख्यिकीय तर्क की सीधे व्याख्या करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-021",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements regarding major summits, awards, and UP state initiatives in 2026:\nI. State-level skilling and startup initiatives in Uttar Pradesh aim to expand employment opportunities across Tier-2 and Tier-3 districts.\nII. International summits in 2026 address multilateral cooperation on AI governance, clean energy, and global trade resilience.\nWhich of the statements given above is/are correct?",
+      "hi": "2026 के प्रमुख शिखर सम्मेलनों, पुरस्कारों और उत्तर प्रदेश की राज्य पहलों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. उत्तर प्रदेश में राज्य-स्तरीय कौशल विकास और स्टार्टअप पहलों का उद्देश्य टियर-2 और टियर-3 ज़िलों में रोजगार के अवसर बढ़ाना है।\nII. 2026 के अंतर्राष्ट्रीय शिखर सम्मेलन AI शासन, स्वच्छ ऊर्जा और वैश्विक व्यापार लचीलेपन पर बहुपक्षीय सहयोग को संबोधित करते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements accurately reflect UP's decentralized skilling/startup strategy and 2026 global summit priorities.",
+      "hi": "दोनों कथन उत्तर प्रदेश की विकेंद्रीकृत कौशल/स्टार्टअप रणनीति और 2026 के वैश्विक शिखर सम्मेलनों की प्राथमिकताओं को सटीक दर्शाते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-022",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Arrange the following events in chronological order (earliest to latest):\nI. Non-Cooperation Movement suspended after Chauri Chaura\nII. Simon Commission appointed\nIII. Gandhi-Irwin Pact signed\nIV. Poona Pact signed",
+      "hi": "निम्नलिखित घटनाओं को कालानुक्रमिक क्रम (सबसे पहले से सबसे बाद तक) में व्यवस्थित कीजिए:\nI. चौरी-चौरा के बाद असहयोग आंदोलन स्थगित\nII. साइमन कमीशन की नियुक्ति\nIII. गांधी-इरविन समझौते पर हस्ताक्षर\nIV. पूना समझौते पर हस्ताक्षर"
+    },
+    "options": {
+      "A": {
+        "en": "I – II – III – IV",
+        "hi": "I – II – III – IV"
+      },
+      "B": {
+        "en": "II – I – III – IV",
+        "hi": "II – I – III – IV"
+      },
+      "C": {
+        "en": "I – III – II – IV",
+        "hi": "I – III – II – IV"
+      },
+      "D": {
+        "en": "I – II – IV – III",
+        "hi": "I – II – IV – III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Chauri Chaura suspension (Feb 1922) → Simon Commission appointed (Nov 1927) → Gandhi-Irwin Pact (March 1931) → Poona Pact (Sept 1932).",
+      "hi": "चौरी-चौरा स्थगन (फरवरी 1922) → साइमन कमीशन की नियुक्ति (नवंबर 1927) → गांधी-इरविन समझौता (मार्च 1931) → पूना समझौता (सितंबर 1932)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-023",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "easy",
+    "question": {
+      "en": "Match List-I (Indian Monument / Heritage Site) with List-II (Location / State) and select the correct code:\nList-I: a. Fatehpur Sikri, b. Sun Temple at Konark, c. Rani ki Vav, d. Group of Monuments at Hampi\nList-II: 1. Uttar Pradesh, 2. Odisha, 3. Gujarat, 4. Karnataka",
+      "hi": "सूची-I (भारतीय स्मारक / धरोहर स्थल) का सूची-II (स्थान / राज्य) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. फतेहपुर सीकरी, b. कोणार्क का सूर्य मंदिर, c. रानी की वाव, d. हम्पी के स्मारक समूह\nसूची-II: 1. उत्तर प्रदेश, 2. ओडिशा, 3. गुजरात, 4. कर्नाटक"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Fatehpur Sikri is in Uttar Pradesh, Sun Temple at Konark in Odisha, Rani ki Vav in Gujarat, and Hampi in Karnataka.",
+      "hi": "फतेहपुर सीकरी उत्तर प्रदेश में, कोणार्क का सूर्य मंदिर ओडिशा में, रानी की वाव गुजरात में तथा हम्पी कर्नाटक में स्थित है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-024",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following statements regarding the Attorney General of India under Article 76 is/are correct?\nI. The Attorney General is appointed by the President and holds office during the pleasure of the President.\nII. To be appointed Attorney General, a person must be qualified to be appointed a Judge of the Supreme Court.\nIII. The Attorney General has the right to speak and take part in proceedings of both Houses of Parliament without the right to vote.\nWhich of the statements given above is/are correct?",
+      "hi": "अनुच्छेद 76 के अंतर्गत भारत के महान्यायवादी (Attorney General) के बारे में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?\nI. महान्यायवादी की नियुक्ति राष्ट्रपति द्वारा की जाती है और वह राष्ट्रपति के प्रसादपर्यंत पद धारण करता है।\nII. महान्यायवादी नियुक्त होने के लिए व्यक्ति को सर्वोच्च न्यायालय का न्यायाधीश नियुक्त होने की अर्हता रखनी चाहिए।\nIII. महान्यायवादी को मत देने के अधिकार के बिना संसद के दोनों सदनों की कार्यवाही में बोलने और भाग लेने का अधिकार है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "All three statements accurately state the constitutional provisions under Article 76 and Article 88 regarding the Attorney General of India.",
+      "hi": "तीनों कथन भारत के महान्यायवादी के संबंध में अनुच्छेद 76 और अनुच्छेद 88 के संवैधानिक प्रावधानों को सटीक रूप से बताते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-025",
+    "category": "General Knowledge & Current Affairs",
+    "difficulty": "easy",
+    "question": {
+      "en": "Assertion (A): GI (Geographical Indication) tags protect products whose specific quality, reputation, or characteristics are essentially attributable to their geographical origin.\nReason (R): GI protection grants a single private corporation exclusive worldwide ownership of the product name in perpetuity.",
+      "hi": "अभिकथन (A): GI (भौगोलिक संकेत) टैग उन उत्पादों की रक्षा करते हैं जिनकी विशिष्ट गुणवत्ता, प्रतिष्ठा या विशेषताएँ मुख्यतः उनके भौगोलिक उद्गम से जुड़ी होती हैं।\nकारण (R): GI संरक्षण किसी एक निजी कंपनी को उत्पाद के नाम पर हमेशा के लिए विश्वव्यापी अनन्य स्वामित्व प्रदान करता है।"
+    },
+    "options": {
+      "A": {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, और (R), (A) की सही व्याख्या है"
+      },
+      "B": {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      "C": {
+        "en": "(A) is true, but (R) is false",
+        "hi": "(A) सत्य है, परंतु (R) असत्य है"
+      },
+      "D": {
+        "en": "(A) is false, but (R) is true",
+        "hi": "(A) असत्य है, परंतु (R) सत्य है"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "(A) is true. (R) is false because a GI is a collective community/regional right registered for renewable 10-year terms, not perpetual single-company ownership.",
+      "hi": "(A) सत्य है। (R) असत्य है क्योंकि GI एक सामूहिक क्षेत्रीय अधिकार है जो 10-वर्षीय नवीकरणीय अवधि के लिए पंजीकृत होता है, न कि किसी एक निजी कंपनी का स्थायी स्वामित्व।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-026",
+    "category": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": {
+      "en": "In a certain code language, if TEACHER is coded as VGCEJGT, how is STUDENT coded in that same language?",
+      "hi": "एक निश्चित कूट भाषा में, यदि TEACHER को VGCEJGT लिखा जाता है, तो उसी भाषा में STUDENT को कैसे लिखा जाएगा?"
+    },
+    "options": {
+      "A": {
+        "en": "UVWFGPV",
+        "hi": "UVWFGPV"
+      },
+      "B": {
+        "en": "UWVFGPV",
+        "hi": "UWVFGPV"
+      },
+      "C": {
+        "en": "UVWFHPV",
+        "hi": "UVWFHPV"
+      },
+      "D": {
+        "en": "TVWFGPV",
+        "hi": "TVWFGPV"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Each letter shifts forward by 2 positions: S(+2)=U, T(+2)=V, U(+2)=W, D(+2)=F, E(+2)=G, N(+2)=P, T(+2)=V → UVWFGPV.",
+      "hi": "प्रत्येक अक्षर +2 स्थान आगे बढ़ता है: S(+2)=U, T(+2)=V, U(+2)=W, D(+2)=F, E(+2)=G, N(+2)=P, T(+2)=V → UVWFGPV।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-027",
+    "category": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": {
+      "en": "Pointing to a photograph, a boy says, \"She is the daughter of the only son of my paternal grandfather.\" How is the girl in the photograph related to the boy?",
+      "hi": "एक तस्वीर की ओर इशारा करते हुए एक लड़का कहता है, \"वह मेरे दादाजी के इकलौते पुत्र की पुत्री है।\" तस्वीर वाली लड़की उस लड़के से किस प्रकार संबंधित है?"
+    },
+    "options": {
+      "A": {
+        "en": "Sister",
+        "hi": "बहन"
+      },
+      "B": {
+        "en": "Cousin",
+        "hi": "चचेरी/ममेरी बहन"
+      },
+      "C": {
+        "en": "Niece",
+        "hi": "भतीजी/भांजी"
+      },
+      "D": {
+        "en": "Mother",
+        "hi": "माता"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "The only son of the boy's paternal grandfather is the boy's father. The daughter of his father is his sister.",
+      "hi": "लड़के के दादाजी का इकलौता पुत्र लड़के का पिता है। उसके पिता की पुत्री उसकी बहन है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-028",
+    "category": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": {
+      "en": "Find the missing term in the series: 3, 8, 18, 38, 78, ?",
+      "hi": "शृंखला में लुप्त पद ज्ञात कीजिए: 3, 8, 18, 38, 78, ?"
+    },
+    "options": {
+      "A": {
+        "en": "156",
+        "hi": "156"
+      },
+      "B": {
+        "en": "158",
+        "hi": "158"
+      },
+      "C": {
+        "en": "160",
+        "hi": "160"
+      },
+      "D": {
+        "en": "162",
+        "hi": "162"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Each term follows (previous term × 2) + 2: 3×2+2=8, 8×2+2=18, 18×2+2=38, 38×2+2=78, 78×2+2=158.",
+      "hi": "प्रत्येक पद (पिछला पद × 2) + 2 नियम का पालन करता है: 3×2+2=8, 8×2+2=18, 18×2+2=38, 38×2+2=78, 78×2+2=158।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-029",
+    "category": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": {
+      "en": "A person walks 12 km North, turns right and walks 9 km, then turns right again and walks 12 km. How far and in which direction is the person from the starting point?",
+      "hi": "एक व्यक्ति 12 किमी उत्तर की ओर चलता है, दाएँ मुड़ता है और 9 किमी चलता है, फिर पुनः दाएँ मुड़ता है और 12 किमी चलता है। वह व्यक्ति प्रारंभिक बिंदु से कितनी दूर और किस दिशा में है?"
+    },
+    "options": {
+      "A": {
+        "en": "9 km East",
+        "hi": "9 किमी पूर्व"
+      },
+      "B": {
+        "en": "9 km West",
+        "hi": "9 किमी पश्चिम"
+      },
+      "C": {
+        "en": "12 km East",
+        "hi": "12 किमी पूर्व"
+      },
+      "D": {
+        "en": "21 km North-East",
+        "hi": "21 किमी उत्तर-पूर्व"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "12 km North and 12 km South cancel out vertically, leaving a horizontal displacement of 9 km East.",
+      "hi": "12 किमी उत्तर और 12 किमी दक्षिण की दूरी आपस में निरस्त हो जाती है, जिससे प्रारंभिक बिंदु से 9 किमी पूर्व की दूरी शेष रहती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-030",
+    "category": "Logical Reasoning",
+    "difficulty": "hard",
+    "question": {
+      "en": "Six students P, Q, R, S, T, and U are standing in a single row facing North.\n- Q is to the immediate right of P and third to the left of U.\n- R is at one of the ends, and S is between Q and T.\nWho is standing at the extreme left end?",
+      "hi": "छह विद्यार्थी P, Q, R, S, T और U उत्तर की ओर मुख करके एक सीधी पंक्ति में खड़े हैं।\n- Q, P के ठीक दाएँ और U के बाएँ से तीसरे स्थान पर है।\n- R किसी एक छोर पर है, तथा S, Q और T के बीच में है।\nबाएँ छोर पर कौन खड़ा है?"
+    },
+    "options": {
+      "A": {
+        "en": "P",
+        "hi": "P"
+      },
+      "B": {
+        "en": "R",
+        "hi": "R"
+      },
+      "C": {
+        "en": "Q",
+        "hi": "Q"
+      },
+      "D": {
+        "en": "T",
+        "hi": "T"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "From left to right, the unique valid arrangement is R, P, Q, S, T, U. Hence R stands at the extreme left end.",
+      "hi": "बाएँ से दाएँ एकमात्र सही क्रम R, P, Q, S, T, U बनता है। अतः सबसे बाएँ छोर पर R खड़ा है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-031",
+    "category": "Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "",
+      "hi": "'हिमालय' शब्द का सही संधि-विच्छेद और संधि का नाम चुनिए:"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "हिम + आलय — दीर्घ स्वर संधि"
+      },
+      "B": {
+        "en": "",
+        "hi": "हिम + आलय — गुण स्वर संधि"
+      },
+      "C": {
+        "en": "",
+        "hi": "हिम + अलय — दीर्घ स्वर संधि"
+      },
+      "D": {
+        "en": "",
+        "hi": "हिम + आलय — यण स्वर संधि"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "'हिम + आलय' में 'अ + आ = आ' के मेल से दीर्घ स्वर संधि होती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-032",
+    "category": "Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "निम्नलिखित शब्दों और समास के प्रकारों का सही मिलान चुनिए:\nसूची-I: (a) नीलांबर, (b) चौराहा, (c) यथाशक्ति, (d) पीतांबर (भगवान विष्णु के अर्थ में)\nसूची-II: (1) द्विगु समास, (2) कर्मधारय समास, (3) बहुव्रीहि समास, (4) अव्ययीभाव समास"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "B": {
+        "en": "",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "C": {
+        "en": "",
+        "hi": "a-2, b-4, c-1, d-3"
+      },
+      "D": {
+        "en": "",
+        "hi": "a-3, b-1, c-4, d-2"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "नीलांबर में कर्मधारय, चौराहा में द्विगु, यथाशक्ति में अव्ययीभाव तथा पीतांबर (विष्णु) में बहुव्रीहि समास है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-033",
+    "category": "Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "'तरुवर फल नहिं खात है, सरवर पियहि न पान' पंक्ति में प्रयुक्त अलंकार पहचानिए:"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "अन्योक्ति अलंकार"
+      },
+      "B": {
+        "en": "",
+        "hi": "रूपक अलंकार"
+      },
+      "C": {
+        "en": "",
+        "hi": "उपमा अलंकार"
+      },
+      "D": {
+        "en": "",
+        "hi": "श्लेष अलंकार"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "वृक्ष और सरोवर के अप्रस्तुत उदाहरण के माध्यम से परोपकार का संदेश देने के कारण यहाँ अन्योक्ति अलंकार है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-034",
+    "category": "Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "",
+      "hi": "करुण रस का स्थायी भाव निम्नलिखित में से कौन-सा है?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "उत्साह"
+      },
+      "B": {
+        "en": "",
+        "hi": "शोक"
+      },
+      "C": {
+        "en": "",
+        "hi": "हास"
+      },
+      "D": {
+        "en": "",
+        "hi": "जुगुप्सा"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "",
+      "hi": "करुण रस का स्थायी भाव 'शोक' होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-035",
+    "category": "Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "निम्नलिखित में से शुद्ध वाक्य का चयन कीजिए:"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "प्रमाण सहित उत्तर दीजिए।"
+      },
+      "B": {
+        "en": "",
+        "hi": "प्रमाण सहित उत्तर देने की कृपा करें।"
+      },
+      "C": {
+        "en": "",
+        "hi": "सप्रमाण सहित उत्तर दीजिए।"
+      },
+      "D": {
+        "en": "",
+        "hi": "प्रमाण सहित उत्तर देने के लिए कृतज्ञ रहें।"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "'प्रमाण सहित उत्तर दीजिए' व्याकरणिक रूप से शुद्ध है; 'सप्रमाण सहित' में पुनरुक्ति दोष है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-036",
+    "category": "Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "",
+      "hi": "'प्रत्युपकार' शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "प्र"
+      },
+      "B": {
+        "en": "",
+        "hi": "प्रति"
+      },
+      "C": {
+        "en": "",
+        "hi": "प्रत्यु"
+      },
+      "D": {
+        "en": "",
+        "hi": "उप"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "",
+      "hi": "'प्रति + उपकार' से यण संधि द्वारा 'प्रत्युपकार' बनता है; अतः इसमें 'प्रति' उपसर्ग है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-037",
+    "category": "Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "",
+      "hi": "'आँखों में धूल झोंकना' मुहावरे का सही अर्थ है:"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "आँख खराब होना"
+      },
+      "B": {
+        "en": "",
+        "hi": "धोखा देना"
+      },
+      "C": {
+        "en": "",
+        "hi": "दूर देखना"
+      },
+      "D": {
+        "en": "",
+        "hi": "ध्यान न देना"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "",
+      "hi": "'आँखों में धूल झोंकना' मुहावरे का प्रचलित अर्थ 'धोखा देना' है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-038",
+    "category": "Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "'अध्यापक ने छात्रों को पुस्तक पढ़ाई।' — इस वाक्य में 'छात्रों को' पद में कौन-सा कारक है?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "कर्ता कारक"
+      },
+      "B": {
+        "en": "",
+        "hi": "कर्म कारक"
+      },
+      "C": {
+        "en": "",
+        "hi": "करण कारक"
+      },
+      "D": {
+        "en": "",
+        "hi": "अपादान कारक"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "",
+      "hi": "यहाँ द्विकर्मक क्रिया में 'छात्रों को' गौण कर्म होने के कारण कर्म कारक है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-039",
+    "category": "Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "'सजावट' शब्द में प्रयुक्त प्रत्यय है:"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "वट"
+      },
+      "B": {
+        "en": "",
+        "hi": "आवट"
+      },
+      "C": {
+        "en": "",
+        "hi": "ट"
+      },
+      "D": {
+        "en": "",
+        "hi": "त"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "",
+      "hi": "'सज' धातु में 'आवट' कृत प्रत्यय जोड़ने से 'सजावट' भाववाचक संज्ञा बनती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-040",
+    "category": "Hindi",
+    "difficulty": "hard",
+    "question": {
+      "en": "",
+      "hi": "'वह घर से बाहर गया' वाक्य में 'से' किस कारक की विभक्ति है?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "करण कारक"
+      },
+      "B": {
+        "en": "",
+        "hi": "अपादान कारक"
+      },
+      "C": {
+        "en": "",
+        "hi": "अधिकरण कारक"
+      },
+      "D": {
+        "en": "",
+        "hi": "संप्रदान कारक"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "",
+      "hi": "घर से अलग होने (पृथकता) का भाव प्रकट होने के कारण यहाँ अपादान कारक है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-041",
+    "category": "Sanskrit",
+    "difficulty": "easy",
+    "question": {
+      "en": "",
+      "hi": "'रामः' इति शब्दस्य षष्ठी विभक्तेः एकवचनस्य रूपं किम्?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "रामस्य"
+      },
+      "B": {
+        "en": "",
+        "hi": "रामेण"
+      },
+      "C": {
+        "en": "",
+        "hi": "रामाय"
+      },
+      "D": {
+        "en": "",
+        "hi": "रामात्"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "अकारान्त पुल्लिङ्ग 'राम' शब्द का षष्ठी विभक्ति एकवचन रूप 'रामस्य' होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-042",
+    "category": "Sanskrit",
+    "difficulty": "easy",
+    "question": {
+      "en": "",
+      "hi": "'पठ्' धातोः लट् लकारे प्रथम पुरुषे बहुवचने किं रूपं भवति?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "पठति"
+      },
+      "B": {
+        "en": "",
+        "hi": "पठतः"
+      },
+      "C": {
+        "en": "",
+        "hi": "पठन्ति"
+      },
+      "D": {
+        "en": "",
+        "hi": "पठसि"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "",
+      "hi": "'पठ्' धातु के लट् लकार (वर्तमान काल) प्रथम पुरुष बहुवचन में 'पठन्ति' रूप बनता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-043",
+    "category": "Sanskrit",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "'रामेण बाणेन हतः वाली' अत्र 'बाणेन' पदे का विभक्तिः?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "प्रथमा"
+      },
+      "B": {
+        "en": "",
+        "hi": "द्वितीया"
+      },
+      "C": {
+        "en": "",
+        "hi": "तृतीया"
+      },
+      "D": {
+        "en": "",
+        "hi": "पञ्चमी"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "",
+      "hi": "'साधकतमं करणम्' और 'कर्तृकरणयोस्तृतीया' सूत्र से करण कारक में 'बाणेन' पद में तृतीया विभक्ति है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-044",
+    "category": "Sanskrit",
+    "difficulty": "easy",
+    "question": {
+      "en": "",
+      "hi": "'सुरेशः' इति पदस्य सन्धि-विच्छेदः कः?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "सुर + ईशः"
+      },
+      "B": {
+        "en": "",
+        "hi": "सुर + इशः"
+      },
+      "C": {
+        "en": "",
+        "hi": "सुरा + ईशः"
+      },
+      "D": {
+        "en": "",
+        "hi": "सुरे + शः"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "'सुर + ईशः' में 'आद्गुणः' सूत्र से गुण सन्धि होकर 'सुरेशः' रूप सिद्ध होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-045",
+    "category": "Sanskrit",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "'पीताम्बरः' (विष्णुः) इति पदे कः समासः?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "तत्पुरुषः"
+      },
+      "B": {
+        "en": "",
+        "hi": "द्वन्द्वः"
+      },
+      "C": {
+        "en": "",
+        "hi": "बहुव्रीहिः"
+      },
+      "D": {
+        "en": "",
+        "hi": "अव्ययीभावः"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "",
+      "hi": "'पीतम् अम्बरं यस्य सः (विष्णुः)' इस विग्रह में अन्य पद की प्रधानता होने से बहुव्रीहि समास है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-046",
+    "category": "Sanskrit",
+    "difficulty": "hard",
+    "question": {
+      "en": "",
+      "hi": "'बालकाः विद्यालयं गच्छन्ति' इति वाक्यस्य कर्मवाच्ये परिवर्तनं किम्?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "बालकैः विद्यालयः गम्यते"
+      },
+      "B": {
+        "en": "",
+        "hi": "बालकाः विद्यालयः गम्यन्ते"
+      },
+      "C": {
+        "en": "",
+        "hi": "बालकेन विद्यालयः गम्यते"
+      },
+      "D": {
+        "en": "",
+        "hi": "बालकैः विद्यालयम् गम्यते"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "कर्मवाच्य में कर्ता तृतीया बहुवचन ('बालकैः'), कर्म प्रथमा एकवचन ('विद्यालयः') तथा क्रिया कर्म के अनुसार ('गम्यते') होती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-047",
+    "category": "Sanskrit",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "'गत्वा' इति पदे कः प्रत्ययः अस्ति?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "क्त्वा"
+      },
+      "B": {
+        "en": "",
+        "hi": "तुमुन्"
+      },
+      "C": {
+        "en": "",
+        "hi": "ल्यप्"
+      },
+      "D": {
+        "en": "",
+        "hi": "शतृ"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "'गम् + क्त्वा' के योग से 'गत्वा' अव्यय पद बनता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-048",
+    "category": "Sanskrit",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "'वृक्षात् पत्राणि पतन्ति' — अत्र पञ्चमी विभक्तेः कारणं किम्?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "कर्मणि पञ्चमी"
+      },
+      "B": {
+        "en": "",
+        "hi": "ध्रुवमपायेऽपादानम्"
+      },
+      "C": {
+        "en": "",
+        "hi": "सहयुक्तेऽप्रधाने"
+      },
+      "D": {
+        "en": "",
+        "hi": "कर्तृकरणयोस्तृतीया"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "",
+      "hi": "वृक्ष रूपी स्थिर अवधि से पत्तों के अलग होने में 'ध्रुवमपायेऽपादानम्' सूत्र से अपादान संज्ञा तथा 'अपादाने पञ्चमी' से पञ्चमी विभक्ति होती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-049",
+    "category": "Sanskrit",
+    "difficulty": "easy",
+    "question": {
+      "en": "",
+      "hi": "'सप्ततिः' इति संख्यायाः अङ्करूपं किम्?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "60"
+      },
+      "B": {
+        "en": "",
+        "hi": "70"
+      },
+      "C": {
+        "en": "",
+        "hi": "80"
+      },
+      "D": {
+        "en": "",
+        "hi": "90"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "",
+      "hi": "संस्कृत संख्यावाचक शब्द 'सप्ततिः' का मान 70 होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-050",
+    "category": "Sanskrit",
+    "difficulty": "medium",
+    "question": {
+      "en": "",
+      "hi": "'अहं पुस्तकं पठामि' — अत्र 'पठामि' इति क्रियापदं कस्य पुरुषस्य कस्य च वचनस्य?"
+    },
+    "options": {
+      "A": {
+        "en": "",
+        "hi": "उत्तम पुरुषः, एकवचनम्"
+      },
+      "B": {
+        "en": "",
+        "hi": "मध्यम पुरुषः, एकवचनम्"
+      },
+      "C": {
+        "en": "",
+        "hi": "प्रथम पुरुषः, एकवचनम्"
+      },
+      "D": {
+        "en": "",
+        "hi": "उत्तम पुरुषः, बहुवचनम्"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "",
+      "hi": "कर्ता 'अहम्' उत्तम पुरुष एकवचन है, अतः क्रिया 'पठामि' भी उत्तम पुरुष एकवचन की है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-051",
+    "category": "English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Change the voice of the sentence: \"The committee approved the revised syllabus.\"",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "The revised syllabus is approved by the committee.",
+        "hi": ""
+      },
+      "B": {
+        "en": "The revised syllabus was approved by the committee.",
+        "hi": ""
+      },
+      "C": {
+        "en": "The revised syllabus has been approved by the committee.",
+        "hi": ""
+      },
+      "D": {
+        "en": "The revised syllabus had approved by the committee.",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Simple past active ('approved') transforms into simple past passive ('was approved').",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-052",
+    "category": "English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Convert into Indirect Speech: Riya said to Aman, \"I am preparing for the examination.\"",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "Riya told Aman that she is preparing for the examination.",
+        "hi": ""
+      },
+      "B": {
+        "en": "Riya told Aman that she was preparing for the examination.",
+        "hi": ""
+      },
+      "C": {
+        "en": "Riya asked Aman that she was preparing for the examination.",
+        "hi": ""
+      },
+      "D": {
+        "en": "Riya told Aman that I was preparing for the examination.",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Reporting verb 'said to' changes to 'told', pronoun 'I' shifts to 'she', and present continuous 'am preparing' shifts to past continuous 'was preparing'.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-053",
+    "category": "English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Identify the part of speech of the word 'kindly' in: \"She spoke kindly to the nervous student.\"",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "Adjective",
+        "hi": ""
+      },
+      "B": {
+        "en": "Adverb",
+        "hi": ""
+      },
+      "C": {
+        "en": "Noun",
+        "hi": ""
+      },
+      "D": {
+        "en": "Preposition",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Kindly' modifies the action verb 'spoke', making it an adverb of manner.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-054",
+    "category": "English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Choose the meaning of the idiom \"once in a blue moon\":",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "Every full moon night",
+        "hi": ""
+      },
+      "B": {
+        "en": "Very rarely",
+        "hi": ""
+      },
+      "C": {
+        "en": "At midnight",
+        "hi": ""
+      },
+      "D": {
+        "en": "Without warning",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Once in a blue moon' is a standard English idiom meaning something that happens very rarely.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-055",
+    "category": "English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Add the correct question tag: \"They have completed the project, ______?\"",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "have they",
+        "hi": ""
+      },
+      "B": {
+        "en": "haven't they",
+        "hi": ""
+      },
+      "C": {
+        "en": "did they",
+        "hi": ""
+      },
+      "D": {
+        "en": "don't they",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "An affirmative clause using auxiliary 'have' requires the negative tag 'haven't they?'.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-056",
+    "category": "English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Choose the phrasal verb that best fits: \"Please ______ the lights before leaving the classroom.\"",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "turn off",
+        "hi": ""
+      },
+      "B": {
+        "en": "turn into",
+        "hi": ""
+      },
+      "C": {
+        "en": "look after",
+        "hi": ""
+      },
+      "D": {
+        "en": "put away",
+        "hi": ""
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "'Turn off' means to switch off an electrical appliance or light.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-057",
+    "category": "English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena—such as why shadows lengthen in the late afternoon or how seeds sprout—teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: According to the passage, why are children's questions about everyday phenomena valuable to teachers?",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "They replace the need for structured learning goals",
+        "hi": ""
+      },
+      "B": {
+        "en": "They reveal learners' existing mental models",
+        "hi": ""
+      },
+      "C": {
+        "en": "They eliminate all errors during experiments",
+        "hi": ""
+      },
+      "D": {
+        "en": "They shorten classroom discussions",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The second sentence explicitly states that children's questions give teachers 'a window into their mental models'.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-058",
+    "category": "English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena—such as why shadows lengthen in the late afternoon or how seeds sprout—teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: How does the passage suggest teachers should view learners' initial mistakes?",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "As signs of permanent inability",
+        "hi": ""
+      },
+      "B": {
+        "en": "As diagnostic clues to guide the next learning step",
+        "hi": ""
+      },
+      "C": {
+        "en": "As reasons to rely strictly on memorization",
+        "hi": ""
+      },
+      "D": {
+        "en": "As grounds to avoid open discussion",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The final sentence states that supportive classrooms treat errors as 'diagnostic clues that help both teacher and learner adjust the next step'.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-059",
+    "category": "English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena—such as why shadows lengthen in the late afternoon or how seeds sprout—teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: Which quality does the passage associate with effective primary education?",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "Rote memorization",
+        "hi": ""
+      },
+      "B": {
+        "en": "Curiosity and analytical reasoning",
+        "hi": ""
+      },
+      "C": {
+        "en": "Strict silence without questioning",
+        "hi": ""
+      },
+      "D": {
+        "en": "Avoiding practical experiments",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The passage emphasizes curiosity and analytical reasoning through experiments and open discussion.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-060",
+    "category": "English",
+    "difficulty": "hard",
+    "question": {
+      "en": "Passage: Effective primary education relies on curiosity rather than rote memorization. When children ask questions about everyday phenomena—such as why shadows lengthen in the late afternoon or how seeds sprout—teachers gain a window into their mental models. Guiding learners through simple experiments and open discussion builds confidence and analytical reasoning. Rather than penalizing initial mistakes, supportive classrooms treat errors as diagnostic clues that help both teacher and learner adjust the next step.\n\nQuestion: Which word in the passage is closest in meaning to \"encouraging\"?",
+      "hi": ""
+    },
+    "options": {
+      "A": {
+        "en": "Penalizing",
+        "hi": ""
+      },
+      "B": {
+        "en": "Supportive",
+        "hi": ""
+      },
+      "C": {
+        "en": "Initial",
+        "hi": ""
+      },
+      "D": {
+        "en": "Nervous",
+        "hi": ""
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Supportive' means providing encouragement and help, contrasting with 'penalizing'.",
+      "hi": ""
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-061",
+    "category": "Science",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements regarding human nutrition and deficiency diseases:\nI. Vitamin C deficiency is classically associated with scurvy and bleeding gums.\nII. Vitamin D aids calcium absorption and its deficiency in children can lead to rickets.\nWhich of the statements given above is/are correct?",
+      "hi": "मानव पोषण और हीनताजन्य रोगों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. विटामिन C की कमी पारंपरिक रूप से स्कर्वी और मसूड़ों से रक्तस्राव से जुड़ी है।\nII. विटामिन D कैल्शियम अवशोषण में सहायता करता है और बच्चों में इसकी कमी से रिकेट्स हो सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements are scientifically accurate: Vitamin C deficiency causes scurvy, and Vitamin D deficiency impairs calcium absorption causing rickets in children.",
+      "hi": "दोनों कथन वैज्ञानिक रूप से सही हैं: विटामिन C की कमी से स्कर्वी होता है तथा विटामिन D की कमी से कैल्शियम अवशोषण प्रभावित होकर बच्चों में रिकेट्स होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-062",
+    "category": "Science",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Substance / Solution) with List-II (Nature / pH Behaviour) and select the correct code:\nList-I: a. Lemon juice, b. Soap solution, c. Pure distilled water, d. Milk of magnesia\nList-II: 1. Acidic (pH less than 7), 2. Basic / alkaline (pH greater than 7), 3. Neutral (pH approximately 7), 4. Mild base used as an antacid",
+      "hi": "सूची-I (पदार्थ / विलयन) का सूची-II (प्रकृति / pH व्यवहार) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. नींबू का रस, b. साबुन का विलयन, c. शुद्ध आसुत जल, d. मिल्क ऑफ मैग्नीशिया\nसूची-II: 1. अम्लीय (pH 7 से कम), 2. क्षारीय (pH 7 से अधिक), 3. उदासीन (pH लगभग 7), 4. प्रतिअम्ल के रूप में प्रयुक्त हल्का क्षार"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Lemon juice is acidic (pH < 7), soap solution is basic (pH > 7), pure distilled water is neutral (pH ~ 7), and milk of magnesia (magnesium hydroxide) is a mild antacid base.",
+      "hi": "नींबू का रस अम्लीय (pH < 7), साबुन का विलयन क्षारीय (pH > 7), शुद्ध आसुत जल उदासीन (pH ~ 7) तथा मिल्क ऑफ मैग्नीशिया (मैग्नीशियम हाइड्रॉक्साइड) एक हल्का प्रतिअम्ल क्षार है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-063",
+    "category": "Science",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements about reflection and refraction of light:\nI. The angle of incidence equals the angle of reflection in regular reflection from a plane mirror.\nII. Refraction occurs when light passes obliquely from one transparent medium into another of different optical density.\nWhich of the statements given above is/are correct?",
+      "hi": "प्रकाश के परावर्तन और अपवर्तन के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. समतल दर्पण से नियमित परावर्तन में आपतन कोण परावर्तन कोण के बराबर होता है।\nII. अपवर्तन तब होता है जब प्रकाश तिरछे रूप से एक पारदर्शी माध्यम से भिन्न प्रकाशीय घनत्व वाले दूसरे माध्यम में प्रवेश करता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements correctly describe fundamental laws of reflection and refraction of light.",
+      "hi": "दोनों कथन प्रकाश के परावर्तन और अपवर्तन के मूलभूत नियमों का सही वर्णन करते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-064",
+    "category": "Science",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which of the following statements regarding sound waves is/are correct?\nI. Sound requires a material medium for propagation and cannot travel through a vacuum.\nII. Higher frequency of vibration generally corresponds to higher pitch of sound.\nWhich of the statements given above is/are correct?",
+      "hi": "ध्वनि तरंगों के बारे में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?\nI. ध्वनि के संचरण के लिए द्रव्यात्मक माध्यम आवश्यक है और यह निर्वात में गमन नहीं कर सकती।\nII. कंपन की अधिक आवृत्ति सामान्यतः ध्वनि के अधिक तारत्व (Pitch) के अनुरूप होती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Sound is a mechanical wave needing a medium (cannot travel in vacuum), and pitch is directly determined by frequency.",
+      "hi": "ध्वनि एक यांत्रिक तरंग है जिसे संचरण के लिए माध्यम की आवश्यकता होती है (निर्वात में नहीं चल सकती), और तारत्व सीधे आवृत्ति पर निर्भर करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-065",
+    "category": "Science",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Physical Quantity / Law) with List-II (Statement / SI Unit) and choose the correct code:\nList-I: a. Force, b. Inertia, c. Action and Reaction, d. Friction\nList-II: 1. Newton (N), 2. Resistance to change in state of motion, 3. Equal in magnitude and opposite in direction on two interacting bodies, 4. Opposes relative motion between surfaces in contact",
+      "hi": "सूची-I (भौतिक राशि / नियम) का सूची-II (कथन / SI मात्रक) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. बल, b. जड़त्व, c. क्रिया और प्रतिक्रिया, d. घर्षण\nसूची-II: 1. न्यूटन (N), 2. गति की अवस्था में परिवर्तन का प्रतिरोध, 3. दो परस्पर क्रियाशील पिंडों पर परिमाण में समान और दिशा में विपरीत, 4. संपर्क में स्थित सतहों के बीच सापेक्ष गति का विरोध करता है"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Force is measured in Newtons (1), Inertia is resistance to change in state of motion (2), Action-Reaction follows Newton's Third Law (3), and Friction opposes relative contact motion (4).",
+      "hi": "बल का मात्रक न्यूटन (1) है, जड़त्व गति की अवस्था परिवर्तन का प्रतिरोध (2) है, क्रिया-प्रतिक्रिया न्यूटन के तृतीय नियम (3) के अनुसार होती है, और घर्षण संपर्क सतहों के बीच सापेक्ष गति का विरोध (4) करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-066",
+    "category": "Science",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements regarding human body systems and common diseases:\nI. Vaccination stimulates adaptive immune memory against specific pathogens.\nII. Antibiotics are effective against viral infections such as the common cold.\nWhich of the statements given above is/are correct?",
+      "hi": "मानव शरीर तंत्रों और सामान्य रोगों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. टीकाकरण विशिष्ट रोगजनकों के विरुद्ध अनुकूली प्रतिरक्षा स्मृति को उत्तेजित करता है।\nII. प्रतिजैविक (Antibiotics) सामान्य सर्दी-जुकाम जैसे विषाणुजन्य संक्रमणों के विरुद्ध प्रभावी होते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Statement I is correct. Statement II is false because antibiotics target bacterial processes and do not cure viral infections like the common cold.",
+      "hi": "कथन I सही है। कथन II गलत है क्योंकि प्रतिजैविक जीवाणुओं पर कार्य करते हैं और सामान्य सर्दी जैसे विषाणुजन्य संक्रमणों को ठीक नहीं करते।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-067",
+    "category": "Science",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following pairs of balanced diet components and primary functions is/are correctly matched?\nI. Carbohydrates and fats — Primary energy-yielding macronutrients\nII. Proteins — Growth and repair of body tissues\nIII. Dietary fibre (roughage) — Helps smooth bowel movement without being digested as an energy source\nWhich of the statements given above is/are correct?",
+      "hi": "संतुलित आहार घटकों और मुख्य कार्यों के निम्नलिखित युग्मों में से कौन-सा/से सही सुमेलित है/हैं?\nI. कार्बोहाइड्रेट और वसा — मुख्य ऊर्जा प्रदान करने वाले वृहत् पोषक तत्व\nII. प्रोटीन — शरीर के ऊतकों की वृद्धि और मरम्मत\nIII. आहार रेशा (रूक्षांश) — ऊर्जा स्रोत के रूप में पचे बिना सहज मल त्याग में सहायक\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "All three nutritional components and their physiological functions are accurately matched.",
+      "hi": "तीनों पोषक घटक और उनके शारीरिक कार्य सटीक रूप से सुमेलित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-068",
+    "category": "Science",
+    "difficulty": "easy",
+    "question": {
+      "en": "Assertion (A): Neutralization occurs when an acid reacts with a base to form salt and water.\nReason (R): In aqueous neutralization of a strong acid and strong base, hydrogen ions and hydroxide ions combine to form water molecules.",
+      "hi": "अभिकथन (A): उदासीनीकरण तब होता है जब कोई अम्ल किसी क्षार के साथ अभिक्रिया करके लवण और जल बनाता है।\nकारण (R): प्रबल अम्ल और प्रबल क्षार के जलीय उदासीनीकरण में हाइड्रोजन आयन और हाइड्रॉक्साइड आयन मिलकर जल के अणु बनाते हैं।"
+    },
+    "options": {
+      "A": {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, और (R), (A) की सही व्याख्या है"
+      },
+      "B": {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      "C": {
+        "en": "(A) is true, but (R) is false",
+        "hi": "(A) सत्य है, परंतु (R) असत्य है"
+      },
+      "D": {
+        "en": "(A) is false, but (R) is true",
+        "hi": "(A) असत्य है, परंतु (R) सत्य है"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Both statements are true, and the ionic combination of H+ and OH- into H2O explains aqueous neutralization.",
+      "hi": "दोनों कथन सत्य हैं, और H+ तथा OH- आयनों के संयोजन से H2O बनने की प्रक्रिया जलीय उदासीनीकरण की व्याख्या करती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-069",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "If 25% of a number is 45, what is 40% of that same number?",
+      "hi": "यदि किसी संख्या का 25%, 45 है, तो उसी संख्या का 40% कितना होगा?"
+    },
+    "options": {
+      "A": {
+        "en": "64",
+        "hi": "64"
+      },
+      "B": {
+        "en": "72",
+        "hi": "72"
+      },
+      "C": {
+        "en": "80",
+        "hi": "80"
+      },
+      "D": {
+        "en": "90",
+        "hi": "90"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "25% of N = 45 ⇒ N = 45 × 4 = 180. Therefore, 40% of 180 = 0.40 × 180 = 72.",
+      "hi": "N का 25% = 45 ⇒ N = 45 × 4 = 180। अतः 180 का 40% = 0.40 × 180 = 72।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-070",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "A shopkeeper buys an article for ₹600, marks it up by 25%, and then offers a 10% discount on the marked price. What is the percentage profit?",
+      "hi": "एक दुकानदार एक वस्तु ₹600 में खरीदता है, उस पर क्रय मूल्य से 25% अधिक मूल्य अंकित करता है, और फिर अंकित मूल्य पर 10% की छूट देता है। प्रतिशत लाभ कितना है?"
+    },
+    "options": {
+      "A": {
+        "en": "10%",
+        "hi": "10%"
+      },
+      "B": {
+        "en": "12.5%",
+        "hi": "12.5%"
+      },
+      "C": {
+        "en": "15%",
+        "hi": "15%"
+      },
+      "D": {
+        "en": "20%",
+        "hi": "20%"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Marked Price = 600 × 1.25 = ₹750. Selling Price = 750 × 0.90 = ₹675. Profit = 675 − 600 = ₹75, so Profit% = (75 / 600) × 100 = 12.5%.",
+      "hi": "अंकित मूल्य = 600 × 1.25 = ₹750। विक्रय मूल्य = 750 × 0.90 = ₹675। लाभ = 675 − 600 = ₹75, अतः लाभ% = (75 / 600) × 100 = 12.5%।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-071",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "Find the compound interest on ₹10,000 for 2 years at 10% per annum compounded annually.",
+      "hi": "₹10,000 पर 10% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्ष का चक्रवृद्धि ब्याज (वार्षिक संयोजित) ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "₹2,000",
+        "hi": "₹2,000"
+      },
+      "B": {
+        "en": "₹2,100",
+        "hi": "₹2,100"
+      },
+      "C": {
+        "en": "₹2,200",
+        "hi": "₹2,200"
+      },
+      "D": {
+        "en": "₹2,500",
+        "hi": "₹2,500"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Amount = 10000 × (1.10)^2 = 10000 × 1.21 = ₹12,100. Compound Interest = 12100 − 10000 = ₹2,100.",
+      "hi": "मिश्रधन = 10000 × (1.10)^2 = 10000 × 1.21 = ₹12,100। चक्रवृद्धि ब्याज = 12100 − 10000 = ₹2,100।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-072",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "The ratio of two numbers is 4 : 7 and their sum is 121. Find the larger number.",
+      "hi": "दो संख्याओं का अनुपात 4 : 7 है और उनका योग 121 है। बड़ी संख्या ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "44",
+        "hi": "44"
+      },
+      "B": {
+        "en": "66",
+        "hi": "66"
+      },
+      "C": {
+        "en": "77",
+        "hi": "77"
+      },
+      "D": {
+        "en": "84",
+        "hi": "84"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "4x + 7x = 11x = 121 ⇒ x = 11. Larger number = 7 × 11 = 77.",
+      "hi": "4x + 7x = 11x = 121 ⇒ x = 11। बड़ी संख्या = 7 × 11 = 77।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-073",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "A cyclist travels the first 30 km at 15 km/h and the next 30 km at 10 km/h. What is the average speed for the entire 60 km journey?",
+      "hi": "एक साइकिल चालक प्रथम 30 किमी की दूरी 15 किमी/घंटा की चाल से और अगले 30 किमी की दूरी 10 किमी/घंटा की चाल से तय करता है। पूरी 60 किमी की यात्रा के लिए औसत चाल कितनी है?"
+    },
+    "options": {
+      "A": {
+        "en": "12 km/h",
+        "hi": "12 किमी/घंटा"
+      },
+      "B": {
+        "en": "12.5 km/h",
+        "hi": "12.5 किमी/घंटा"
+      },
+      "C": {
+        "en": "13 km/h",
+        "hi": "13 किमी/घंटा"
+      },
+      "D": {
+        "en": "11.5 km/h",
+        "hi": "11.5 किमी/घंटा"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Total distance = 60 km. Total time = (30/15) + (30/10) = 2 + 3 = 5 hours. Average speed = 60 / 5 = 12 km/h.",
+      "hi": "कुल दूरी = 60 किमी। कुल समय = (30/15) + (30/10) = 2 + 3 = 5 घंटे। औसत चाल = 60 / 5 = 12 किमी/घंटा।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-074",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is the remainder when 7^4 is divided by 6?",
+      "hi": "जब 7^4 को 6 से विभाजित किया जाता है, तो शेषफल क्या होगा?"
+    },
+    "options": {
+      "A": {
+        "en": "0",
+        "hi": "0"
+      },
+      "B": {
+        "en": "1",
+        "hi": "1"
+      },
+      "C": {
+        "en": "2",
+        "hi": "2"
+      },
+      "D": {
+        "en": "4",
+        "hi": "4"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Since 7 leaves a remainder of 1 when divided by 6, 7^4 leaves a remainder of 1^4 = 1.",
+      "hi": "चूँकि 7 को 6 से भाग देने पर शेषफल 1 बचता है, इसलिए 7^4 को 6 से भाग देने पर शेषफल 1^4 = 1 होगा।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-075",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "Simplify: 48 ÷ 6 × (3 + 2) - 10",
+      "hi": "सरल कीजिए: 48 ÷ 6 × (3 + 2) - 10"
+    },
+    "options": {
+      "A": {
+        "en": "20",
+        "hi": "20"
+      },
+      "B": {
+        "en": "30",
+        "hi": "30"
+      },
+      "C": {
+        "en": "40",
+        "hi": "40"
+      },
+      "D": {
+        "en": "50",
+        "hi": "50"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Using BODMAS: 48 ÷ 6 × 5 − 10 = 8 × 5 − 10 = 40 − 10 = 30.",
+      "hi": "BODMAS के अनुसार: 48 ÷ 6 × 5 − 10 = 8 × 5 − 10 = 40 − 10 = 30।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-076",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "The area of a circle is 154 cm^2 (take π = 22/7). Find its circumference.",
+      "hi": "एक वृत्त का क्षेत्रफल 154 सेमी^2 है (π = 22/7 लीजिए)। इसकी परिधि ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "22 cm",
+        "hi": "22 सेमी"
+      },
+      "B": {
+        "en": "44 cm",
+        "hi": "44 सेमी"
+      },
+      "C": {
+        "en": "66 cm",
+        "hi": "66 सेमी"
+      },
+      "D": {
+        "en": "88 cm",
+        "hi": "88 सेमी"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "(22/7) × r^2 = 154 ⇒ r^2 = 49 ⇒ r = 7 cm. Circumference = 2 × (22/7) × 7 = 44 cm.",
+      "hi": "(22/7) × r^2 = 154 ⇒ r^2 = 49 ⇒ r = 7 सेमी। परिधि = 2 × (22/7) × 7 = 44 सेमी।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-077",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "A sum of ₹8,000 earns a simple interest of ₹2,400 in 3 years. What is the annual rate of simple interest?",
+      "hi": "₹8,000 की राशि पर 3 वर्षों में ₹2,400 साधारण ब्याज प्राप्त होता है। साधारण ब्याज की वार्षिक दर क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "8%",
+        "hi": "8%"
+      },
+      "B": {
+        "en": "10%",
+        "hi": "10%"
+      },
+      "C": {
+        "en": "12%",
+        "hi": "12%"
+      },
+      "D": {
+        "en": "15%",
+        "hi": "15%"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Rate = (SI × 100) / (P × T) = (2400 × 100) / (8000 × 3) = 240000 / 24000 = 10%.",
+      "hi": "दर = (साधारण ब्याज × 100) / (मूलधन × समय) = (2400 × 100) / (8000 × 3) = 10%।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-078",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "If 3x + 5 = 26, what is the value of 2x^2 - 1?",
+      "hi": "यदि 3x + 5 = 26 है, तो 2x^2 - 1 का मान क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "47",
+        "hi": "47"
+      },
+      "B": {
+        "en": "97",
+        "hi": "97"
+      },
+      "C": {
+        "en": "99",
+        "hi": "99"
+      },
+      "D": {
+        "en": "101",
+        "hi": "101"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "3x = 26 − 5 = 21 ⇒ x = 7. Then 2x^2 − 1 = 2(49) − 1 = 98 − 1 = 97.",
+      "hi": "3x = 26 − 5 = 21 ⇒ x = 7। तब 2x^2 − 1 = 2(49) − 1 = 98 − 1 = 97।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-079",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "A rectangular plot has length 24 m and breadth 15 m. A square flower bed of side 6 m is built inside it. Find the area of the remaining plot.",
+      "hi": "एक आयताकार भूखंड की लंबाई 24 मी और चौड़ाई 15 मी है। इसके भीतर 6 मी भुजा वाली एक वर्गाकार फूलों की क्यारी बनाई जाती है। शेष भूखंड का क्षेत्रफल ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "324 m^2",
+        "hi": "324 मी^2"
+      },
+      "B": {
+        "en": "360 m^2",
+        "hi": "360 मी^2"
+      },
+      "C": {
+        "en": "396 m^2",
+        "hi": "396 मी^2"
+      },
+      "D": {
+        "en": "288 m^2",
+        "hi": "288 मी^2"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Remaining area = (24 × 15) − (6 × 6) = 360 − 36 = 324 m^2.",
+      "hi": "शेष क्षेत्रफल = (24 × 15) − (6 × 6) = 360 − 36 = 324 मी^2।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-080",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "A rectangular garden has length 20 m and breadth 15 m, with a 2 m wide path running inside along its border. A circular fountain of radius 3.5 m is placed in the remaining inner space, and turfing on the remaining inner space costs ₹40 per m^2 (use π = 22/7). What is the turfing cost?",
+      "hi": "एक आयताकार बगीचे की लंबाई 20 मी और चौड़ाई 15 मी है, जिसके भीतर सीमा के साथ-साथ 2 मी चौड़ा रास्ता बना है। शेष भीतरी भाग में 3.5 मी त्रिज्या का एक वृत्ताकार फव्वारा लगाया गया है, और शेष भीतरी भाग पर घास लगाने की लागत ₹40 प्रति मी^2 है (π = 22/7 का उपयोग करें)। घास लगाने की लागत क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "₹5,500",
+        "hi": "₹5,500"
+      },
+      "B": {
+        "en": "₹4,620",
+        "hi": "₹4,620"
+      },
+      "C": {
+        "en": "₹5,390",
+        "hi": "₹5,390"
+      },
+      "D": {
+        "en": "₹7,040",
+        "hi": "₹7,040"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Inner dimensions = (20 − 4) × (15 − 4) = 16 × 11 = 176 m^2. Fountain area = (22/7) × 3.5^2 = 38.5 m^2. Remaining turf area = 176 − 38.5 = 137.5 m^2. Cost = 137.5 × 40 = ₹5,500.",
+      "hi": "भीतरी विमाएँ = (20 − 4) × (15 − 4) = 16 × 11 = 176 मी^2। फव्वारे का क्षेत्रफल = (22/7) × 3.5^2 = 38.5 मी^2। शेष घास क्षेत्रफल = 176 − 38.5 = 137.5 मी^2। लागत = 137.5 × 40 = ₹5,500।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-081",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "A trader marks an item at ₹1,200, gives a 15% discount, and still earns 20% profit. The trader then invests the cost price at 10% simple interest for 2 years. What is the total interest earned?",
+      "hi": "एक व्यापारी एक वस्तु का अंकित मूल्य ₹1,200 रखता है, 15% की छूट देता है, और फिर भी 20% लाभ कमाता है। इसके बाद व्यापारी क्रय मूल्य को 10% साधारण ब्याज पर 2 वर्षों के लिए निवेश करता है। अर्जित कुल ब्याज कितना है?"
+    },
+    "options": {
+      "A": {
+        "en": "₹170",
+        "hi": "₹170"
+      },
+      "B": {
+        "en": "₹204",
+        "hi": "₹204"
+      },
+      "C": {
+        "en": "₹240",
+        "hi": "₹240"
+      },
+      "D": {
+        "en": "₹288",
+        "hi": "₹288"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Selling Price = 1200 × 0.85 = ₹1,020. Cost Price = 1020 / 1.20 = ₹850. Simple Interest = (850 × 10 × 2) / 100 = ₹170.",
+      "hi": "विक्रय मूल्य = 1200 × 0.85 = ₹1,020। क्रय मूल्य = 1020 / 1.20 = ₹850। साधारण ब्याज = (850 × 10 × 2) / 100 = ₹170।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-082",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "A cistern has two inlet pipes A and B that can fill it in 12 hours and 18 hours respectively, and an outlet pipe C that can empty the full cistern in 36 hours. If all three pipes are opened together for 4 hours and then C is closed, how much total time (from the start) will it take to fill the cistern?",
+      "hi": "एक टंकी में दो प्रवेश पाइप A और B हैं जो इसे क्रमशः 12 घंटे और 18 घंटे में भर सकते हैं, तथा एक निकास पाइप C है जो भरी टंकी को 36 घंटे में खाली कर सकता है। यदि तीनों पाइपों को 4 घंटे के लिए एक साथ खोला जाए और फिर C को बंद कर दिया जाए, तो टंकी को भरने में (प्रारंभ से) कुल कितना समय लगेगा?"
+    },
+    "options": {
+      "A": {
+        "en": "6 hours",
+        "hi": "6 घंटे"
+      },
+      "B": {
+        "en": "7.2 hours",
+        "hi": "7.2 घंटे"
+      },
+      "C": {
+        "en": "8 hours",
+        "hi": "8 घंटे"
+      },
+      "D": {
+        "en": "8.4 hours",
+        "hi": "8.4 घंटे"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Combined rate of A+B−C = 1/12 + 1/18 − 1/36 = 4/36 = 1/9 per hour. In 4 hours, 4/9 of cistern fills; remaining = 5/9. Rate of A+B = 1/12 + 1/18 = 5/36 per hour. Remaining time = (5/9) / (5/36) = 4 hours. Total time = 4 + 4 = 8 hours.",
+      "hi": "A+B−C की संयुक्त दर = 1/12 + 1/18 − 1/36 = 4/36 = 1/9 प्रति घंटा। 4 घंटे में 4/9 भाग भरता है; शेष = 5/9। A+B की दर = 1/12 + 1/18 = 5/36 प्रति घंटा। शेष समय = (5/9) / (5/36) = 4 घंटे। कुल समय = 4 + 4 = 8 घंटे।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-083",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "A rhombus has diagonals of length 14 cm and 11 cm. A sector of a circle with central angle 60° has area equal to twice the area of this rhombus. What is the radius of the circle (in cm, using π = 22/7)?",
+      "hi": "एक समचतुर्भुज के विकर्णों की लंबाई 14 सेमी और 11 सेमी है। 60° केंद्रीय कोण वाले एक वृत्त के त्रिज्यखंड का क्षेत्रफल इस समचतुर्भुज के क्षेत्रफल का दोगुना है। वृत्त की त्रिज्या क्या है (सेमी में, π = 22/7 का उपयोग करते हुए)?"
+    },
+    "options": {
+      "A": {
+        "en": "14 cm",
+        "hi": "14 सेमी"
+      },
+      "B": {
+        "en": "21 cm",
+        "hi": "21 सेमी"
+      },
+      "C": {
+        "en": "28 cm",
+        "hi": "28 सेमी"
+      },
+      "D": {
+        "en": "7√6 cm",
+        "hi": "7√6 सेमी"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Area of rhombus = 0.5 × 14 × 11 = 77 cm^2. Twice area = 154 cm^2. Sector area = (60/360) × (22/7) × r^2 = (1/6) × (22/7) × r^2 = 154 ⇒ r^2 = (154 × 6 × 7) / 22 = 441 ⇒ r = 21 cm.",
+      "hi": "समचतुर्भुज का क्षेत्रफल = 0.5 × 14 × 11 = 77 सेमी^2। दोगुना क्षेत्रफल = 154 सेमी^2। त्रिज्यखंड का क्षेत्रफल = (60/360) × (22/7) × r^2 = 154 ⇒ r^2 = 441 ⇒ r = 21 सेमी।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-084",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "The average of 5 consecutive even numbers is 26. What is the difference between the largest and smallest of these 5 numbers?",
+      "hi": "5 क्रमागत सम संख्याओं का औसत 26 है। इन 5 संख्याओं में सबसे बड़ी और सबसे छोटी संख्या के बीच का अंतर क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "4",
+        "hi": "4"
+      },
+      "B": {
+        "en": "6",
+        "hi": "6"
+      },
+      "C": {
+        "en": "8",
+        "hi": "8"
+      },
+      "D": {
+        "en": "10",
+        "hi": "10"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "The 5 consecutive even numbers centered at 26 are 22, 24, 26, 28, and 30. Difference = 30 − 22 = 8.",
+      "hi": "26 पर केंद्रित 5 क्रमागत सम संख्याएँ 22, 24, 26, 28 और 30 हैं। अंतर = 30 − 22 = 8।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-085",
+    "category": "Environmental and Social Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements regarding major rivers of India:\nI. The Ganga originates as Bhagirathi from the Gangotri glacier system and joins Alaknanda at Devprayag.\nII. The Narmada and Tapi flow generally westward into the Arabian Sea through rift valleys.\nWhich of the statements given above is/are correct?",
+      "hi": "भारत की प्रमुख नदियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. गंगा गंगोत्री हिमानी तंत्र से भागीरथी के रूप में उद्गमित होती है और देवप्रयाग में अलकनंदा से मिलती है।\nII. नर्मदा और तापी सामान्यतः भ्रंश घाटियों से होते हुए पश्चिम दिशा में अरब सागर में गिरती हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements are geographically accurate descriptions of the Ganga and Narmada–Tapi river systems.",
+      "hi": "दोनों कथन गंगा और नर्मदा–तापी नदी तंत्रों का भौगोलिक रूप से सही वर्णन करते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-086",
+    "category": "Environmental and Social Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Soil Type in India) with List-II (Characteristic / Distribution Feature) and select the correct code:\nList-I: a. Alluvial soil, b. Black (Regur) soil, c. Laterite soil, d. Arid / desert soil\nList-II: 1. Deposited by river systems; widespread in northern plains and deltas, 2. Retains moisture well; suited for cotton cultivation in Deccan trap, 3. Develops under high temperature and heavy rainfall with intense leaching, 4. Sandy texture and saline character in dry western regions",
+      "hi": "सूची-I (भारत में मृदा का प्रकार) का सूची-II (विशेषता / वितरण लक्षण) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. जलोढ़ मृदा, b. काली (रेगुर) मृदा, c. लैटेराइट मृदा, d. शुष्क / मरुस्थलीय मृदा\nसूची-II: 1. नदी तंत्रों द्वारा निक्षेपित; उत्तरी मैदानों और डेल्टाओं में विस्तृत, 2. नमी अच्छी तरह धारण करती है; दक्कन ट्रैप में कपास की खेती के लिए उपयुक्त, 3. उच्च तापमान और भारी वर्षा में तीव्र निक्षालन से विकसित, 4. शुष्क पश्चिमी क्षेत्रों में रेतीली बनावट और लवणीय प्रकृति"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Alluvial (1), Black/Regur (2), Laterite (3), and Arid/desert soil (4) match their respective pedological traits.",
+      "hi": "जलोढ़ (1), काली/रेगुर (2), लैटेराइट (3) और शुष्क/मरुस्थलीय मृदा (4) अपनी-अपनी मृदा विशेषताओं से सुमेलित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-087",
+    "category": "Environmental and Social Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "With reference to latitudes, longitudes, and Indian Standard Time (IST):\nI. Indian Standard Time is based on 82°30'E longitude and is 5 hours 30 minutes ahead of GMT/UTC.\nII. The Equator represents 0° latitude and divides the Earth into Northern and Southern Hemispheres.\nWhich of the statements given above is/are correct?",
+      "hi": "अक्षांश, देशांतर और भारतीय मानक समय (IST) के संदर्भ में:\nI. भारतीय मानक समय 82°30' पूर्व देशांतर पर आधारित है और GMT/UTC से 5 घंटे 30 मिनट आगे है।\nII. भूमध्य रेखा 0° अक्षांश को दर्शाती है और पृथ्वी को उत्तरी व दक्षिणी गोलार्धों में विभाजित करती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements are standard geographic facts regarding IST and the Equator.",
+      "hi": "दोनों कथन भारतीय मानक समय (IST) और भूमध्य रेखा से संबंधित मानक भौगोलिक तथ्य हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-088",
+    "category": "Environmental and Social Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following statements regarding Buddhism is/are correct?\nI. Gautama Buddha delivered his first sermon (Dhammachakkappavattana) at Sarnath.\nII. The Four Noble Truths (Arya Satya) and the Eightfold Path (Ashtangika Marga) are central teachings of Buddhism.\nWhich of the statements given above is/are correct?",
+      "hi": "बौद्ध धर्म के बारे में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?\nI. गौतम बुद्ध ने अपना प्रथम उपदेश (धम्मचक्कप्पवत्तन) सारनाथ में दिया था।\nII. चार आर्य सत्य और अष्टांगिक मार्ग बौद्ध धर्म की प्रमुख शिक्षाएँ हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements accurately describe foundational historical and philosophical aspects of Buddhism.",
+      "hi": "दोनों कथन बौद्ध धर्म के आधारभूत ऐतिहासिक और दार्शनिक पहलुओं का सही वर्णन करते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-089",
+    "category": "Environmental and Social Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Match List-I (Ecological Concept) with List-II (Meaning) and choose the correct code:\nList-I: a. Producers, b. Decomposers, c. Food chain, d. Biodiversity\nList-II: 1. Autotrophs such as green plants preparing food via photosynthesis, 2. Organisms like fungi and bacteria breaking down dead organic matter, 3. Linear transfer of food energy across trophic levels, 4. Variety of living organisms within ecosystems and across species",
+      "hi": "सूची-I (पारिस्थितिक अवधारणा) का सूची-II (अर्थ) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. उत्पादक, b. अपघटक, c. खाद्य शृंखला, d. जैव विविधता\nसूची-II: 1. प्रकाश संश्लेषण द्वारा भोजन बनाने वाले स्वपोषी जैसे हरे पौधे, 2. मृत जैविक पदार्थों का अपघटन करने वाले जीव जैसे कवक और जीवाणु, 3. पोषी स्तरों के बीच खाद्य ऊर्जा का रैखिक स्थानांतरण, 4. पारिस्थितिक तंत्रों और प्रजातियों के भीतर जीवों की विविधता"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Producers (1), Decomposers (2), Food chain (3), and Biodiversity (4) are correctly paired with their definitions.",
+      "hi": "उत्पादक (1), अपघटक (2), खाद्य शृंखला (3) और जैव विविधता (4) अपनी परिभाषाओं से सही सुमेलित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-090",
+    "category": "Environmental and Social Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "Consider the following statements regarding disaster management and road safety:\nI. During an earthquake indoors, taking cover under a sturdy table or desk away from glass and heavy falling objects reduces injury risk.\nII. Wearing a fastened helmet for two-wheeler riders and seat belts for car occupants are basic road safety practices.\nWhich of the statements given above is/are correct?",
+      "hi": "आपदा प्रबंधन और सड़क सुरक्षा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. घर के भीतर भूकंप के दौरान काँच और गिरने वाली भारी वस्तुओं से दूर मजबूत मेज या डेस्क के नीचे आश्रय लेने से चोट का जोखिम कम होता है।\nII. दोपहिया वाहन चालकों के लिए बंधा हुआ हेलमेट और कार यात्रियों के लिए सीट बेल्ट पहनना सड़क सुरक्षा की मूलभूत प्रथाएँ हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements reflect standard disaster-preparedness and road-safety protocols.",
+      "hi": "दोनों कथन मानक आपदा-तैयारी और सड़क-सुरक्षा प्रोटोकॉल को दर्शाते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-091",
+    "category": "Environmental and Social Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which of the following statements regarding Fundamental Rights in the Indian Constitution is/are correct?\nI. Fundamental Rights are enshrined in Part III of the Constitution.\nII. Right to Constitutional Remedies is provided under Article 32.\nWhich of the statements given above is/are correct?",
+      "hi": "भारतीय संविधान में मूल अधिकारों के बारे में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?\nI. मूल अधिकार संविधान के भाग III में निहित हैं।\nII. संवैधानिक उपचारों का अधिकार अनुच्छेद 32 के अंतर्गत प्रदान किया गया है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements are foundational constitutional facts.",
+      "hi": "दोनों कथन आधारभूत संवैधानिक तथ्य हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-092",
+    "category": "Environmental and Social Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following pairs of Indian National Parks and their locations is correctly matched?",
+      "hi": "भारतीय राष्ट्रीय उद्यानों और उनके स्थानों के निम्नलिखित युग्मों में से कौन-सा सही सुमेलित है?"
+    },
+    "options": {
+      "A": {
+        "en": "Jim Corbett National Park — Rajasthan",
+        "hi": "जिम कॉर्बेट राष्ट्रीय उद्यान — राजस्थान"
+      },
+      "B": {
+        "en": "Kaziranga National Park — Assam",
+        "hi": "काजीरंगा राष्ट्रीय उद्यान — असम"
+      },
+      "C": {
+        "en": "Gir National Park — Madhya Pradesh",
+        "hi": "गिर राष्ट्रीय उद्यान — मध्य प्रदेश"
+      },
+      "D": {
+        "en": "Sundarbans National Park — Gujarat",
+        "hi": "सुंदरबन राष्ट्रीय उद्यान — गुजरात"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Kaziranga National Park is located in Assam. Jim Corbett is in Uttarakhand, Gir in Gujarat, and Sundarbans in West Bengal.",
+      "hi": "काजीरंगा राष्ट्रीय उद्यान असम में स्थित है। जिम कॉर्बेट उत्तराखंड में, गिर गुजरात में और सुंदरबन पश्चिम बंगाल में स्थित है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-093",
+    "category": "Teaching Skills",
+    "difficulty": "easy",
+    "question": {
+      "en": "Under the Right to Education (RTE) Act, 2009, free and compulsory elementary education is guaranteed for children in which age group?",
+      "hi": "शिक्षा का अधिकार (RTE) अधिनियम, 2009 के अंतर्गत किस आयु वर्ग के बच्चों के लिए निःशुल्क और अनिवार्य प्रारंभिक शिक्षा की गारंटी दी गई है?"
+    },
+    "options": {
+      "A": {
+        "en": "3 to 14 years",
+        "hi": "3 से 14 वर्ष"
+      },
+      "B": {
+        "en": "6 to 14 years",
+        "hi": "6 से 14 वर्ष"
+      },
+      "C": {
+        "en": "6 to 18 years",
+        "hi": "6 से 18 वर्ष"
+      },
+      "D": {
+        "en": "5 to 16 years",
+        "hi": "5 से 16 वर्ष"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The RTE Act, 2009 guarantees free and compulsory elementary education to every child aged 6 to 14 years.",
+      "hi": "RTE अधिनियम, 2009 के अंतर्गत 6 से 14 वर्ष आयु वर्ग के प्रत्येक बच्चे को निःशुल्क और अनिवार्य प्रारंभिक शिक्षा की गारंटी है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-094",
+    "category": "Teaching Skills",
+    "difficulty": "easy",
+    "question": {
+      "en": "According to NEP 2020, which foundational stage milestone is emphasized for universal acquisition of basic reading, writing, and numeracy?",
+      "hi": "NEP 2020 के अनुसार, बुनियादी पठन, लेखन और संख्या ज्ञान की सार्वभौमिक प्राप्ति के लिए किस बुनियादी चरण के लक्ष्य पर बल दिया गया है?"
+    },
+    "options": {
+      "A": {
+        "en": "Foundational Literacy and Numeracy (FLN)",
+        "hi": "बुनियादी साक्षरता और संख्या ज्ञान (FLN)"
+      },
+      "B": {
+        "en": "Strictly summative semester examinations",
+        "hi": "केवल योगात्मक सेमेस्टर परीक्षाएँ"
+      },
+      "C": {
+        "en": "Eliminating mother-tongue instruction in early grades",
+        "hi": "प्रारंभिक कक्षाओं में मातृभाषा के माध्यम को समाप्त करना"
+      },
+      "D": {
+        "en": "Separating vocational streams from Class 1",
+        "hi": "कक्षा 1 से ही व्यावसायिक धाराओं को अलग करना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "NEP 2020 designates universal Foundational Literacy and Numeracy (FLN) as an urgent national mission.",
+      "hi": "NEP 2020 सार्वभौमिक बुनियादी साक्षरता और संख्या ज्ञान (FLN) को सर्वोच्च राष्ट्रीय प्राथमिकता के रूप में निर्धारित करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-095",
+    "category": "Teaching Skills",
+    "difficulty": "easy",
+    "question": {
+      "en": "In an inclusive classroom, a primary teacher notices a child with dyslexia struggling with letter reversals during reading aloud. What is the most appropriate pedagogical response?",
+      "hi": "एक समावेशी कक्षा में, एक प्राथमिक शिक्षक देखता है कि डिस्लेक्सिया से ग्रस्त एक बच्चा ऊँचा पढ़ते समय अक्षरों को उल्टा पढ़ने में कठिनाई महसूस कर रहा है। सबसे उपयुक्त शिक्षणशास्त्रीय प्रतिक्रिया क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "Provide multi-sensory phonics support and extra reading time without public shaming",
+        "hi": "बिना सार्वजनिक शर्मिंदगी के बहु-संवेदी ध्वन्यात्मक सहायता और अतिरिक्त पठन समय प्रदान करना"
+      },
+      "B": {
+        "en": "Ask the child to copy the same paragraph ten times as punishment",
+        "hi": "सजा के रूप में बच्चे से उसी अनुच्छेद को दस बार लिखवाने के लिए कहना"
+      },
+      "C": {
+        "en": "Shift the child permanently to a separate room away from peers",
+        "hi": "बच्चे को साथियों से दूर स्थायी रूप से अलग कमरे में भेज देना"
+      },
+      "D": {
+        "en": "Ignore reading tasks altogether for the rest of the year",
+        "hi": "वर्ष के शेष समय के लिए पठन कार्यों को पूरी तरह अनदेखा करना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Inclusive pedagogy calls for multi-sensory accommodations, patience, and dignity-preserving support rather than punishment or segregation.",
+      "hi": "समावेशी शिक्षणशास्त्र दंड या अलगाव के बजाय बहु-संवेदी समायोजन, धैर्य और गरिमापूर्ण सहायता की अपेक्षा करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-096",
+    "category": "Teaching Skills",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements regarding micro-teaching and classroom assessment:\nI. Micro-teaching allows practicing one specific teaching skill at a time in a scaled-down duration and group size.\nII. Formative assessment helps teachers give ongoing feedback to improve learning while teaching-learning is in progress.\nWhich of the statements given above is/are correct?",
+      "hi": "सूक्ष्म शिक्षण और कक्षा आकलन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. सूक्ष्म शिक्षण कम अवधि और छोटे समूह में एक समय में एक विशिष्ट शिक्षण कौशल के अभ्यास की सुविधा देता है।\nII. रचनात्मक आकलन (Formative Assessment) शिक्षण-अधिगम चलने के दौरान अधिगम सुधारने के लिए सतत प्रतिपुष्टि देने में शिक्षकों की मदद करता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements accurately define micro-teaching and formative assessment.",
+      "hi": "दोनों कथन सूक्ष्म शिक्षण और रचनात्मक आकलन की सटीक व्याख्या करते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-097",
+    "category": "Teaching Skills",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which classroom management practice best promotes active participation of shy or hesitant primary learners?",
+      "hi": "कक्षा प्रबंधन की कौन-सी प्रथा संकोची या हिचकिचाने वाले प्राथमिक शिक्षार्थियों की सक्रिय भागीदारी को सबसे बेहतर बढ़ावा देती है?"
+    },
+    "options": {
+      "A": {
+        "en": "Using pair/small-group discussions before whole-class sharing",
+        "hi": "पूरी कक्षा में साझा करने से पहले युग्म/छोटे समूह की चर्चाओं का उपयोग करना"
+      },
+      "B": {
+        "en": "Calling only on the fastest hands raised in front of the class",
+        "hi": "कक्षा के सामने सबसे तेज़ उठे हुए हाथों को ही अवसर देना"
+      },
+      "C": {
+        "en": "Ridiculing hesitant answers to speed up syllabus completion",
+        "hi": "पाठ्यक्रम शीघ्र पूरा करने के लिए संकोची उत्तरों का उपहास करना"
+      },
+      "D": {
+        "en": "Conducting every lesson solely through silent dictation",
+        "hi": "प्रत्येक पाठ को केवल मौन श्रुतलेख के माध्यम से कराना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Think-pair-share / small-group scaffolding reduces speaking anxiety and encourages hesitant learners to participate.",
+      "hi": "युग्म या छोटे समूह की चर्चा बोलने की झिझक कम करती है और संकोची शिक्षार्थियों को सहभागिता के लिए प्रेरित करती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-098",
+    "category": "Teaching Skills",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Pedagogical / Policy Term) with List-II (Core Idea) and choose the correct code:\nList-I: a. Scaffolding, b. Inclusive Education, c. Dyscalculia, d. Remedial Teaching\nList-II: 1. Temporary, tailored support that fades as learner competence grows, 2. Diverse learners learning together with appropriate accommodations in regular schools, 3. Specific learning difficulty affecting arithmetic and number sense, 4. Targeted instructional support addressing identified learning gaps",
+      "hi": "सूची-I (शिक्षणशास्त्रीय / नीतिगत पद) का सूची-II (मूल विचार) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. पाड़ (ढाँचा निर्माण), b. समावेशी शिक्षा, c. डिस्कैलकुलिया, d. उपचारात्मक शिक्षण\nसूची-II: 1. अस्थायी, अनुकूलित सहायता जो शिक्षार्थी की दक्षता बढ़ने के साथ घटती जाती है, 2. सामान्य विद्यालयों में उपयुक्त समायोजन के साथ विविध शिक्षार्थियों का साथ सीखना, 3. अंकगणित और संख्या बोध को प्रभावित करने वाली विशिष्ट अधिगम कठिनाई, 4. पहचानी गई अधिगम कमियों को दूर करने के लिए लक्षित निर्देशात्मक सहायता"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Scaffolding (1), Inclusive Education (2), Dyscalculia (3), and Remedial Teaching (4) match their core pedagogical definitions.",
+      "hi": "पाड़ (1), समावेशी शिक्षा (2), डिस्कैलकुलिया (3) और उपचारात्मक शिक्षण (4) अपनी मुख्य शिक्षणशास्त्रीय परिभाषाओं से सुमेलित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-099",
+    "category": "Teaching Skills",
+    "difficulty": "medium",
+    "question": {
+      "en": "When introducing fractions to Grade 3 learners, which instructional sequence aligns best with concrete-to-abstract learning?",
+      "hi": "कक्षा 3 के शिक्षार्थियों को भिन्न (Fractions) का परिचय देते समय, कौन-सा अनुदेशात्मक क्रम मूर्त-से-अमूर्त अधिगम के सबसे अधिक अनुरूप है?"
+    },
+    "options": {
+      "A": {
+        "en": "Folding paper strips and sharing equal parts first, then pictorial models, and finally symbolic notation",
+        "hi": "पहले कागज़ की पट्टियाँ मोड़ना और बराबर भाग बाँटना, फिर चित्रमय मॉडल, और अंततः प्रतीकात्मक संकेतन"
+      },
+      "B": {
+        "en": "Writing abstract fraction rules on the board first and memorizing definitions",
+        "hi": "पहले श्यामपट्ट पर अमूर्त भिन्न नियम लिखना और परिभाषाएँ रटवाना"
+      },
+      "C": {
+        "en": "Giving 30 symbolic fraction problems before any physical division activity",
+        "hi": "किसी भी भौतिक विभाजन गतिविधि से पहले 30 प्रतीकात्मक भिन्न प्रश्न देना"
+      },
+      "D": {
+        "en": "Skipping visual representations altogether to save time",
+        "hi": "समय बचाने के लिए दृश्य निरूपण को पूरी तरह छोड़ देना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Concrete–Pictorial–Abstract (CPA) progression moves from physical manipulation to visual models and finally abstract symbols.",
+      "hi": "मूर्त–चित्रात्मक–अमूर्त (CPA) क्रम भौतिक गतिविधि से दृश्य मॉडल और अंत में अमूर्त प्रतीकों की ओर बढ़ता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-100",
+    "category": "Teaching Skills",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which statement accurately reflects continuous and comprehensive evaluation (CCE) principles in primary schooling?",
+      "hi": "प्राथमिक विद्यालयों में सतत एवं व्यापक मूल्यांकन (CCE) के सिद्धांतों को कौन-सा कथन सटीक रूप से दर्शाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "It tracks both academic growth and co-scholastic development using multiple tools over time",
+        "hi": "यह समय के साथ विविध साधनों द्वारा शैक्षणिक प्रगति और सह-शैक्षिक विकास दोनों का आकलन करता है"
+      },
+      "B": {
+        "en": "It relies exclusively on a single annual written exam to judge all abilities",
+        "hi": "यह सभी योग्यताओं के आकलन के लिए केवल एक वार्षिक लिखित परीक्षा पर निर्भर करता है"
+      },
+      "C": {
+        "en": "It ranks children publicly from first to last to create fear",
+        "hi": "यह भय उत्पन्न करने के लिए बच्चों को प्रथम से अंतिम तक सार्वजनिक रूप से क्रमांकित करता है"
+      },
+      "D": {
+        "en": "It avoids giving descriptive feedback to parents or learners",
+        "hi": "यह अभिभावकों या शिक्षार्थियों को वर्णनात्मक प्रतिपुष्टि देने से बचता है"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "CCE emphasizes ongoing ('continuous') and holistic scholastic + co-scholastic ('comprehensive') assessment.",
+      "hi": "CCE निरंतर ('सतत') तथा शैक्षणिक व सह-शैक्षिक दोनों क्षेत्रों के समग्र ('व्यापक') मूल्यांकन पर बल देता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-101",
+    "category": "Child Psychology",
+    "difficulty": "easy",
+    "question": {
+      "en": "In Jean Piaget's theory of cognitive development, the ability to understand that a quantity remains unchanged even when its physical appearance or arrangement changes is called:",
+      "hi": "जीन पियाजे के संज्ञानात्मक विकास सिद्धांत में, यह समझने की योग्यता कि भौतिक रूप या व्यवस्था बदलने पर भी मात्रा अपरिवर्तित रहती है, क्या कहलाती है?"
+    },
+    "options": {
+      "A": {
+        "en": "Conservation",
+        "hi": "संरक्षण"
+      },
+      "B": {
+        "en": "Egocentrism",
+        "hi": "अहंकेंद्रितता"
+      },
+      "C": {
+        "en": "Animism",
+        "hi": "जीववाद"
+      },
+      "D": {
+        "en": "Object permanence",
+        "hi": "वस्तु स्थायित्व"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Conservation (acquired in the concrete operational stage) is the understanding that quantity stays invariant across perceptual rearrangements.",
+      "hi": "संरक्षण (जो मूर्त संक्रियात्मक अवस्था में विकसित होता है) यह समझ है कि बाहरी रूप बदलने पर भी मात्रा अपरिवर्तित रहती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-102",
+    "category": "Child Psychology",
+    "difficulty": "easy",
+    "question": {
+      "en": "According to Lev Vygotsky's sociocultural theory, what is the \"Zone of Proximal Development (ZPD)\"?",
+      "hi": "लेव वाइगोत्स्की के सामाजिक-सांस्कृतिक सिद्धांत के अनुसार, \"समीपस्थ विकास का क्षेत्र (ZPD)\" क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "The gap between what a learner can do independently and what they can achieve with guidance from a More Knowledgeable Other",
+        "hi": "शिक्षार्थी द्वारा स्वतंत्र रूप से किए जा सकने वाले कार्य और किसी अधिक जानकार व्यक्ति के मार्गदर्शन से प्राप्त किए जा सकने वाले स्तर के बीच का अंतर"
+      },
+      "B": {
+        "en": "A fixed genetic IQ limit that never changes with instruction",
+        "hi": "एक निश्चित आनुवंशिक IQ सीमा जो निर्देश से कभी नहीं बदलती"
+      },
+      "C": {
+        "en": "Reflexive infant motor behaviour during the first month of life",
+        "hi": "जीवन के प्रथम माह में शिशु का सहज गत्यात्मक व्यवहार"
+      },
+      "D": {
+        "en": "Punishment-based conditioning used to extinguish unwanted habits",
+        "hi": "अवांछित आदतों को समाप्त करने के लिए दंड-आधारित अनुबंधन"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "ZPD defines the developmental space between independent performance and assisted performance with an MKO.",
+      "hi": "ZPD स्वतंत्र प्रदर्शन और अधिक जानकार व्यक्ति (MKO) की सहायता से किए जा सकने वाले प्रदर्शन के बीच के क्षेत्र को परिभाषित करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-103",
+    "category": "Child Psychology",
+    "difficulty": "easy",
+    "question": {
+      "en": "In Lawrence Kohlberg's theory of moral development, reasoning guided primarily by avoiding punishment and seeking personal rewards belongs to which level?",
+      "hi": "लॉरेंस कोहलबर्ग के नैतिक विकास सिद्धांत में, मुख्यतः दंड से बचने और व्यक्तिगत पुरस्कार पाने से निर्देशित तर्क किस स्तर से संबंधित है?"
+    },
+    "options": {
+      "A": {
+        "en": "Pre-conventional level",
+        "hi": "पूर्व-परंपरागत स्तर"
+      },
+      "B": {
+        "en": "Conventional level",
+        "hi": "परंपरागत स्तर"
+      },
+      "C": {
+        "en": "Post-conventional level",
+        "hi": "उत्तर-परंपरागत स्तर"
+      },
+      "D": {
+        "en": "Formal operational level",
+        "hi": "औपचारिक संक्रियात्मक स्तर"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Kohlberg's Pre-conventional level comprises Stage 1 (obedience/punishment avoidance) and Stage 2 (instrumental self-interest).",
+      "hi": "कोहलबर्ग के पूर्व-परंपरागत स्तर में चरण 1 (आज्ञाकारिता/दंड से बचाव) और चरण 2 (व्यक्तिगत लाभ/पुरस्कार) शामिल हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-104",
+    "category": "Child Psychology",
+    "difficulty": "medium",
+    "question": {
+      "en": "Match List-I (Psychologist / Theorist) with List-II (Key Construct) and select the correct code:\nList-I: a. Jean Piaget, b. Lev Vygotsky, c. Howard Gardner, d. B.F. Skinner\nList-II: 1. Cognitive stages, assimilation, and accommodation, 2. Social interaction, language, and Zone of Proximal Development, 3. Multiple intelligences across distinct domains, 4. Operant conditioning and reinforcement schedules",
+      "hi": "सूची-I (मनोवैज्ञानिक / सिद्धांतकार) का सूची-II (प्रमुख संप्रत्यय) से मिलान कीजिए और सही कूट चुनिए:\nसूची-I: a. जीन पियाजे, b. लेव वाइगोत्स्की, c. हॉवर्ड गार्डनर, d. बी.एफ. स्किनर\nसूची-II: 1. संज्ञानात्मक अवस्थाएँ, आत्मसात्करण और समायोजन, 2. सामाजिक अंतःक्रिया, भाषा और समीपस्थ विकास का क्षेत्र, 3. भिन्न क्षेत्रों में बहु-बुद्धि सिद्धांत, 4. क्रिया-प्रसूत अनुबंधन और पुनर्बलन अनुसूचियाँ"
+    },
+    "options": {
+      "A": {
+        "en": "a-1, b-2, c-3, d-4",
+        "hi": "a-1, b-2, c-3, d-4"
+      },
+      "B": {
+        "en": "a-2, b-1, c-4, d-3",
+        "hi": "a-2, b-1, c-4, d-3"
+      },
+      "C": {
+        "en": "a-1, b-3, c-2, d-4",
+        "hi": "a-1, b-3, c-2, d-4"
+      },
+      "D": {
+        "en": "a-4, b-2, c-3, d-1",
+        "hi": "a-4, b-2, c-3, d-1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Piaget (1), Vygotsky (2), Gardner (3), and Skinner (4) match their core psychological frameworks.",
+      "hi": "पियाजे (1), वाइगोत्स्की (2), गार्डनर (3) और स्किनर (4) अपने-अपने प्रमुख मनोवैज्ञानिक सिद्धांतों से सुमेलित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-105",
+    "category": "Child Psychology",
+    "difficulty": "easy",
+    "question": {
+      "en": "During middle childhood (roughly 6 to 11 years), children typically show:",
+      "hi": "मध्य बाल्यावस्था (लगभग 6 से 11 वर्ष) के दौरान बच्चे सामान्यतः क्या दर्शाते हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "Logical thinking about concrete objects and growing peer-group friendships",
+        "hi": "मूर्त वस्तुओं के बारे में तार्किक चिंतन और बढ़ती समवयस्क मित्रताएँ"
+      },
+      "B": {
+        "en": "Inability to follow simple rules or understand turn-taking",
+        "hi": "सरल नियमों का पालन करने या बारी आने की समझ का अभाव"
+      },
+      "C": {
+        "en": "Complete mastery of abstract philosophical deductions in all subjects",
+        "hi": "सभी विषयों में अमूर्त दार्शनिक निगमन में पूर्ण निपुणता"
+      },
+      "D": {
+        "en": "Exclusive reliance on sensorimotor sucking and grasping reflexes",
+        "hi": "केवल संवेदी-गामक चूसने और पकड़ने के सहज प्रतिवर्तों पर निर्भरता"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Middle childhood aligns with concrete operational reasoning and stronger peer socialization.",
+      "hi": "मध्य बाल्यावस्था मूर्त संक्रियात्मक तार्किक चिंतन और बढ़ते समवयस्क सामाजिक संबंधों से जुड़ी होती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-106",
+    "category": "Child Psychology",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which statement best distinguishes growth from development in child psychology?",
+      "hi": "बाल मनोविज्ञान में वृद्धि (Growth) को विकास (Development) से कौन-सा कथन सबसे बेहतर अलग करता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Growth refers mainly to quantitative physical changes like height and weight, whereas development includes qualitative functional and behavioural changes across domains",
+        "hi": "वृद्धि मुख्यतः ऊँचाई व भार जैसे मात्रात्मक शारीरिक परिवर्तनों को दर्शाती है, जबकि विकास में विभिन्न क्षेत्रों में गुणात्मक कार्यात्मक व व्यवहारात्मक परिवर्तन शामिल हैं"
+      },
+      "B": {
+        "en": "Growth continues throughout old age while development stops at age five",
+        "hi": "वृद्धि वृद्धावस्था तक चलती रहती है जबकि विकास पाँच वर्ष की आयु में रुक जाता है"
+      },
+      "C": {
+        "en": "Development means only physical enlargement of organs",
+        "hi": "विकास का अर्थ केवल अंगों का आकार बढ़ना है"
+      },
+      "D": {
+        "en": "Growth and development are identical terms with no distinction",
+        "hi": "वृद्धि और विकास समानार्थक पद हैं जिनमें कोई अंतर नहीं है"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Growth denotes measurable physical increase, while development encompasses progressive qualitative and structural changes across cognitive, emotional, social, and physical domains.",
+      "hi": "वृद्धि मापनीय शारीरिक बढ़ोतरी को दर्शाती है, जबकि विकास में संज्ञानात्मक, संवेगात्मक, सामाजिक और शारीरिक क्षेत्रों में होने वाले गुणात्मक व संरचनात्मक परिवर्तन शामिल हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-107",
+    "category": "Child Psychology",
+    "difficulty": "easy",
+    "question": {
+      "en": "A child sees a tall, narrow glass and a short, wide glass containing equal amounts of water and insists the taller glass has \"more water.\" In Piagetian terms, this reflects a lack of:",
+      "hi": "एक बच्चा देखता है कि एक लंबे, संकरे गिलास और एक छोटे, चौड़े गिलास में समान मात्रा में पानी है और जोर देकर कहता है कि लंबे गिलास में \"अधिक पानी\" है। पियाजे के अनुसार, यह किसके अभाव को दर्शाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Conservation",
+        "hi": "संरक्षण"
+      },
+      "B": {
+        "en": "Imitation",
+        "hi": "अनुकरण"
+      },
+      "C": {
+        "en": "Attachment",
+        "hi": "लगाव"
+      },
+      "D": {
+        "en": "Metacognition",
+        "hi": "परासंज्ञान"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Centration on container height rather than volume invariance is the classic Piagetian indicator of pre-conservation thinking.",
+      "hi": "आयतन की अपरिवर्तनीयता के बजाय गिलास की ऊँचाई पर केंद्रित होना संरक्षण के अभाव का क्लासिक पियाजेई उदाहरण है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-108",
+    "category": "Child Psychology",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following best supports healthy emotional development in primary-grade children?",
+      "hi": "प्राथमिक कक्षा के बच्चों में स्वस्थ संवेगात्मक विकास को निम्नलिखित में से कौन सबसे अच्छा समर्थन देता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Naming emotions calmly and teaching healthy ways to express feelings",
+        "hi": "संवेदनाओं को शांत भाव से पहचानना और भावनाओं को व्यक्त करने के स्वस्थ तरीके सिखाना"
+      },
+      "B": {
+        "en": "Telling children that feeling sad or angry is always wrong",
+        "hi": "बच्चों को यह कहना कि उदास या क्रोधित महसूस करना हमेशा गलत है"
+      },
+      "C": {
+        "en": "Ignoring emotional distress completely in class",
+        "hi": "कक्षा में संवेगात्मक कष्ट को पूरी तरह अनदेखा करना"
+      },
+      "D": {
+        "en": "Using fear to suppress every expression of frustration",
+        "hi": "निराशा की हर अभिव्यक्ति को दबाने के लिए भय का उपयोग करना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Emotion coaching—validating and naming emotions while modeling constructive regulation—builds emotional competence.",
+      "hi": "संवेगों को शांत भाव से नाम देना और उन्हें रचनात्मक रूप से व्यक्त करना सिखाना स्वस्थ संवेगात्मक विकास को बढ़ावा देता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-109",
+    "category": "Information Technology",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which of the following is a primary function of an Operating System (OS) on a computer?",
+      "hi": "कंप्यूटर पर ऑपरेटिंग सिस्टम (OS) का एक मुख्य कार्य निम्नलिखित में से कौन-सा है?"
+    },
+    "options": {
+      "A": {
+        "en": "Managing hardware resources, memory, and user/application interfaces",
+        "hi": "हार्डवेयर संसाधनों, मेमोरी और उपयोगकर्ता/अनुप्रयोग इंटरफ़ेस का प्रबंधन करना"
+      },
+      "B": {
+        "en": "Manufacturing physical processor silicon wafers",
+        "hi": "भौतिक प्रोसेसर सिलिकॉन वेफर्स का निर्माण करना"
+      },
+      "C": {
+        "en": "Replacing the need for all application software",
+        "hi": "सभी अनुप्रयोग सॉफ़्टवेयर की आवश्यकता को समाप्त करना"
+      },
+      "D": {
+        "en": "Generating electricity for the monitor",
+        "hi": "मॉनिटर के लिए बिजली उत्पन्न करना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "An Operating System acts as system software that manages CPU, memory, I/O hardware, and application execution.",
+      "hi": "ऑपरेटिंग सिस्टम वह सिस्टम सॉफ़्टवेयर है जो हार्डवेयर संसाधनों, मेमोरी और अनुप्रयोगों के संचालन का प्रबंधन करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-110",
+    "category": "Information Technology",
+    "difficulty": "easy",
+    "question": {
+      "en": "In standard word processing software such as Microsoft Word, which keyboard shortcut is widely used to copy selected text?",
+      "hi": "Microsoft Word जैसे मानक वर्ड प्रोसेसिंग सॉफ़्टवेयर में चयनित पाठ (selected text) को कॉपी करने के लिए कौन-सा कीबोर्ड शॉर्टकट व्यापक रूप से उपयोग किया जाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Ctrl + C",
+        "hi": "Ctrl + C"
+      },
+      "B": {
+        "en": "Ctrl + X",
+        "hi": "Ctrl + X"
+      },
+      "C": {
+        "en": "Ctrl + V",
+        "hi": "Ctrl + V"
+      },
+      "D": {
+        "en": "Ctrl + Z",
+        "hi": "Ctrl + Z"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Ctrl + C copies selected content, Ctrl + X cuts, Ctrl + V pastes, and Ctrl + Z undoes the previous action.",
+      "hi": "Ctrl + C चयनित सामग्री को कॉपी करता है, जबकि Ctrl + X कट, Ctrl + V पेस्ट और Ctrl + Z पूर्व क्रिया को पूर्ववत् करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-111",
+    "category": "Information Technology",
+    "difficulty": "medium",
+    "question": {
+      "en": "With reference to the Internet and ICT in school education:\nI. HTTPS indicates an encrypted web connection protecting data in transit compared to plain HTTP.\nII. Educational repositories and digital learning portals enable teachers and students to access open learning resources.\nWhich of the statements given above is/are correct?",
+      "hi": "विद्यालयी शिक्षा में इंटरनेट और ICT के संदर्भ में:\nI. HTTPS साधारण HTTP की तुलना में संचरण के दौरान डेटा की सुरक्षा करने वाला एन्क्रिप्टेड वेब कनेक्शन दर्शाता है।\nII. शैक्षिक भंडार (Repositories) और डिजिटल अधिगम पोर्टल शिक्षकों व विद्यार्थियों को खुले शिक्षण संसाधनों तक पहुँच प्रदान करते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Both statements accurately describe web transport encryption (HTTPS) and open digital educational repositories.",
+      "hi": "दोनों कथन वेब डेटा एन्क्रिप्शन (HTTPS) और खुले डिजिटल शैक्षिक भंडारों का सटीक वर्णन करते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-112",
+    "category": "Information Technology",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which device is primarily an output device rather than an input device?",
+      "hi": "निम्नलिखित में से कौन-सा उपकरण इनपुट उपकरण के बजाय मुख्यतः आउटपुट उपकरण है?"
+    },
+    "options": {
+      "A": {
+        "en": "Keyboard",
+        "hi": "कीबोर्ड"
+      },
+      "B": {
+        "en": "Mouse",
+        "hi": "माउस"
+      },
+      "C": {
+        "en": "Scanner",
+        "hi": "स्कैनर"
+      },
+      "D": {
+        "en": "Monitor",
+        "hi": "मॉनिटर"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "A monitor displays visual output from the computer, whereas keyboard, mouse, and scanner are input devices.",
+      "hi": "मॉनिटर कंप्यूटर से दृश्य आउटपुट प्रदर्शित करता है, जबकि कीबोर्ड, माउस और स्कैनर इनपुट उपकरण हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-113",
+    "category": "Life Skills, Management and Attitude",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which approach best sustains a primary teacher's intrinsic motivation and professional growth over time?",
+      "hi": "कौन-सा दृष्टिकोण समय के साथ प्राथमिक शिक्षक की आंतरिक अभिप्रेरणा और व्यावसायिक विकास को सबसे बेहतर बनाए रखता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Reflective practice, peer collaboration, and seeing learners progress",
+        "hi": "चिंतनशील अभ्यास, सहकर्मी सहयोग और शिक्षार्थियों को प्रगति करते देखना"
+      },
+      "B": {
+        "en": "Working in complete isolation without sharing ideas or reflecting",
+        "hi": "बिना विचार साझा किए या चिंतन किए पूर्ण अलगाव में कार्य करना"
+      },
+      "C": {
+        "en": "Viewing teaching merely as a mechanical routine with zero curiosity",
+        "hi": "शिक्षण को शून्य जिज्ञासा के साथ केवल एक यांत्रिक दिनचर्या मानना"
+      },
+      "D": {
+        "en": "Avoiding new learning methods out of habit",
+        "hi": "आदतवश नई शिक्षण विधियों से बचना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Reflective teaching, collegial collaboration, and learner growth reinforce intrinsic motivation and continuous improvement.",
+      "hi": "चिंतनशील अभ्यास, सहकर्मी सहयोग और विद्यार्थियों की प्रगति आंतरिक अभिप्रेरणा तथा सतत व्यावसायिक विकास को सुदृढ़ करती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-114",
+    "category": "Life Skills, Management and Attitude",
+    "difficulty": "easy",
+    "question": {
+      "en": "Professional ethics for a teacher require:",
+      "hi": "एक शिक्षक के लिए व्यावसायिक नैतिकता के अंतर्गत क्या आवश्यक है?"
+    },
+    "options": {
+      "A": {
+        "en": "Impartiality, confidentiality of student information, and respect for learner dignity",
+        "hi": "निष्पक्षता, विद्यार्थी जानकारी की गोपनीयता और शिक्षार्थी की गरिमा का सम्मान"
+      },
+      "B": {
+        "en": "Favouritism toward select students based on background",
+        "hi": "पृष्ठभूमि के आधार पर चुनिंदा विद्यार्थियों के प्रति पक्षपात"
+      },
+      "C": {
+        "en": "Publicly shaming struggling learners in front of classmates",
+        "hi": "सहपाठियों के सामने संघर्षरत शिक्षार्थियों को सार्वजनिक रूप से लज्जित करना"
+      },
+      "D": {
+        "en": "Neglecting duty hours without accountability",
+        "hi": "बिना जवाबदेही के कार्य समय की उपेक्षा करना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Fairness, confidentiality, and respect for student dignity are foundational pillars of professional teaching ethics.",
+      "hi": "निष्पक्षता, गोपनीयता और विद्यार्थी की गरिमा का सम्मान शिक्षण की व्यावसायिक नैतिकता के आधारभूत स्तंभ हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-115",
+    "category": "Life Skills, Management and Attitude",
+    "difficulty": "easy",
+    "question": {
+      "en": "Effective communication between a teacher and parents during a parent-teacher meeting is best characterized by:",
+      "hi": "अभिभावक-शिक्षक बैठक के दौरान शिक्षक और अभिभावकों के बीच प्रभावी संप्रेषण की सबसे उपयुक्त विशेषता क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "Active listening, constructive feedback, and shared partnership for the child",
+        "hi": "सक्रिय श्रवण, रचनात्मक प्रतिपुष्टि और बच्चे के लिए साझा साझेदारी"
+      },
+      "B": {
+        "en": "One-way lecturing and blaming parents defensively",
+        "hi": "एकतरफा व्याख्यान और रक्षात्मक रूप से अभिभावकों को दोष देना"
+      },
+      "C": {
+        "en": "Using overly complex jargon to intimidate parents",
+        "hi": "अभिभावकों को प्रभावित करने के लिए अत्यधिक जटिल पारिभाषिक शब्दावली का उपयोग करना"
+      },
+      "D": {
+        "en": "Refusing to share any observations about the child's classroom engagement",
+        "hi": "बच्चे की कक्षा सहभागिता के बारे में कोई भी अवलोकन साझा करने से मना करना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Two-way active listening and constructive partnership align home and school support for the learner.",
+      "hi": "सक्रिय श्रवण और रचनात्मक साझेदारी विद्यार्थी के विकास के लिए घर और विद्यालय के सहयोग को सुदृढ़ बनाती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-116",
+    "category": "Life Skills, Management and Attitude",
+    "difficulty": "medium",
+    "question": {
+      "en": "Collaborative school leadership led by a headteacher typically encourages:",
+      "hi": "प्रधानाध्यापक के नेतृत्व में सहयोगात्मक विद्यालय नेतृत्व सामान्यतः किस बात को प्रोत्साहित करता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Shared vision, team problem-solving, and mutual trust among staff",
+        "hi": "साझा दृष्टिकोण, सामूहिक समस्या-समाधान और स्टाफ के बीच पारस्परिक विश्वास"
+      },
+      "B": {
+        "en": "Top-down fear and discouraging teachers from sharing suggestions",
+        "hi": "ऊपर से थोपा गया भय और शिक्षकों को सुझाव साझा करने से हतोत्साहित करना"
+      },
+      "C": {
+        "en": "Arbitrary rule changes without communicating with staff",
+        "hi": "स्टाफ को सूचित किए बिना मनमाने नियम परिवर्तन"
+      },
+      "D": {
+        "en": "Ignoring student safety and welfare norms",
+        "hi": "छात्र सुरक्षा और कल्याण मानकों की अनदेखी"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Democratic, collaborative leadership builds shared ownership, trust, and collective problem-solving.",
+      "hi": "सहयोगात्मक नेतृत्व साझा दृष्टिकोण, आपसी विश्वास और सामूहिक समस्या-समाधान को बढ़ावा देता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-117",
+    "category": "Life Skills, Management and Attitude",
+    "difficulty": "medium",
+    "question": {
+      "en": "Two students in your class get into an argument over shared art supplies during group work. What is the most constructive ethical decision?",
+      "hi": "समूह कार्य के दौरान साझा कला सामग्री को लेकर आपकी कक्षा के दो विद्यार्थियों में विवाद हो जाता है। सबसे रचनात्मक नैतिक निर्णय क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "Calmly mediate, help them state their needs, and establish a fair sharing turn",
+        "hi": "शांत भाव से मध्यस्थता करें, उन्हें अपनी आवश्यकताएँ बताने में मदद करें, और साझा करने की निष्पक्ष बारी तय करें"
+      },
+      "B": {
+        "en": "Confiscate the art supplies for the entire month for everyone",
+        "hi": "सभी के लिए पूरे महीने कला सामग्री ज़ब्त कर लें"
+      },
+      "C": {
+        "en": "Shout at both students and blame one without listening",
+        "hi": "दोनों विद्यार्थियों पर चिल्लाएँ और बिना सुने एक को दोषी ठहराएँ"
+      },
+      "D": {
+        "en": "Ignore the dispute even if it escalates into pushing",
+        "hi": "विवाद को अनदेखा करें भले ही वह धक्का-मुक्की तक बढ़े"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Restorative, calm mediation teaches conflict-resolution skills and fairness without collective punishment.",
+      "hi": "शांत मध्यस्थता और निष्पक्ष बारी तय करना सामूहिक दंड के बिना विद्यार्थियों को विवाद-समाधान कौशल सिखाता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-118",
+    "category": "Life Skills, Management and Attitude",
+    "difficulty": "medium",
+    "question": {
+      "en": "Consider the following statements regarding emotional intelligence and resilience in school life:\nI. Recognizing one's own stress triggers helps a teacher respond thoughtfully rather than react impulsively.\nII. Empathy enables a teacher to understand another person's perspective while maintaining healthy boundaries.\nWhich of the statements given above is/are correct?",
+      "hi": "विद्यालय जीवन में संवेगात्मक बुद्धिमत्ता और लचीलेपन (Resilience) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. अपने तनाव के कारकों को पहचानने से शिक्षक को आवेगपूर्ण प्रतिक्रिया के बजाय विचारपूर्वक उत्तर देने में मदद मिलती है।\nII. सहानुभूति (Empathy) स्वस्थ सीमाएँ बनाए रखते हुए दूसरे व्यक्ति के दृष्टिकोण को समझने में शिक्षक को सक्षम बनाती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I only",
+        "hi": "केवल I"
+      },
+      "B": {
+        "en": "II only",
+        "hi": "केवल II"
+      },
+      "C": {
+        "en": "Both I and II",
+        "hi": "I और II दोनों"
+      },
+      "D": {
+        "en": "Neither I nor II",
+        "hi": "न तो I और न ही II"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Self-awareness/self-regulation (I) and bounded empathy (II) are core components of emotional intelligence.",
+      "hi": "आत्म-जागरूकता/स्व-नियमन (I) और स्वस्थ सीमाओं के साथ समानुभूति (II) संवेगात्मक बुद्धिमत्ता के मुख्य घटक हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-119",
+    "category": "Life Skills, Management and Attitude",
+    "difficulty": "easy",
+    "question": {
+      "en": "When a new school-wide timetable or activity rule is introduced, which leadership practice supports smooth implementation?",
+      "hi": "जब कोई नई विद्यालय-व्यापी समय-सारणी या गतिविधि नियम लागू किया जाता है, तो कौन-सी नेतृत्व प्रथा सुचारु कार्यान्वयन का समर्थन करती है?"
+    },
+    "options": {
+      "A": {
+        "en": "Explaining the purpose clearly, addressing practical doubts, and reviewing outcomes",
+        "hi": "उद्देश्य को स्पष्ट रूप से समझाना, व्यावहारिक शंकाओं का समाधान करना और परिणामों की समीक्षा करना"
+      },
+      "B": {
+        "en": "Leaving teachers and students to guess the new rules",
+        "hi": "नए नियमों का अनुमान लगाने के लिए शिक्षकों और विद्यार्थियों को छोड़ देना"
+      },
+      "C": {
+        "en": "Punishing minor confusion on the very first day",
+        "hi": "पहले ही दिन मामूली भ्रम पर दंड देना"
+      },
+      "D": {
+        "en": "Withholding necessary materials needed to follow the rule",
+        "hi": "नियम का पालन करने के लिए आवश्यक सामग्री न देना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Clear communication, practical support, and iterative feedback ensure smooth organizational adoption.",
+      "hi": "उद्देश्य की स्पष्टता, व्यावहारिक शंकाओं का समाधान और परिणामों की समीक्षा सुचारु कार्यान्वयन सुनिश्चित करती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-2026-S2-120",
+    "category": "Life Skills, Management and Attitude",
+    "difficulty": "easy",
+    "question": {
+      "en": "A colleague falls ill unexpectedly just before a joint school assembly duty. A positive professional attitude involves:",
+      "hi": "संयुक्त विद्यालय प्रार्थना/सभा ड्यूटी से ठीक पहले एक सहकर्मी अचानक बीमार पड़ जाता है। एक सकारात्मक व्यावसायिक अभिवृत्ति में क्या शामिल है?"
+    },
+    "options": {
+      "A": {
+        "en": "Stepping in cooperatively to cover essential duties and checking on the colleague's well-being",
+        "hi": "आवश्यक दायित्वों को निभाने के लिए सहयोगात्मक रूप से आगे आना और सहकर्मी के स्वास्थ्य का हालचाल लेना"
+      },
+      "B": {
+        "en": "Complaining loudly to students about the colleague",
+        "hi": "विद्यार्थियों के सामने सहकर्मी के बारे में ज़ोर-ज़ोर से शिकायत करना"
+      },
+      "C": {
+        "en": "Leaving the assembly unattended out of resentment",
+        "hi": "नाराजगी के कारण प्रार्थना सभा को बिना देखरेख छोड़ देना"
+      },
+      "D": {
+        "en": "Treating peer support as completely outside professional responsibility",
+        "hi": "सहकर्मी सहायता को व्यावसायिक उत्तरदायित्व से पूर्णतः बाहर मानना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Collegial cooperation and empathy uphold school continuity and healthy professional culture.",
+      "hi": "सहयोगात्मक भावना और सहकर्मी के प्रति संवेदनशीलता विद्यालय की कार्य-निरंतरता और स्वस्थ व्यावसायिक संस्कृति को बनाए रखती है।"
+    },
+    "status": "published"
+  }
+]

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2563eb" />
+  <title>All in One Quiz Portal</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo-dot"></span>
+      <h1>All in One Mock Hub</h1>
+    </div>
+    <div class="top-actions">
+      <button id="langToggle" class="btn-outline" title="Switch Language">EN / हिंदी</button>
+      <button id="installBtn" class="btn-install hidden">📲 Install App</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME: QUIZ LIST -->
+    <section id="homeScreen">
+      <div class="hero-card">
+        <h2>Select a Mock Test</h2>
+        <p>120 Questions • 120 Minutes • +3 / -1 Marking Scheme</p>
+      </div>
+      <div id="quizGrid" class="quiz-grid">
+        <p class="loading">Scanning available quizzes...</p>
+      </div>
+    </section>
+
+    <!-- QUIZ EXAM INTERFACE -->
+    <section id="examScreen" class="hidden">
+      <div class="exam-header">
+        <div class="exam-meta">
+          <span id="qCounter" class="badge">Q 1 / 120</span>
+          <span id="qCategory" class="badge badge-soft">Category</span>
+          <span id="qDifficulty" class="badge badge-diff">Medium</span>
+        </div>
+        <div class="timer-box">⏱ <span id="timer">120:00</span></div>
+      </div>
+
+      <div class="question-card">
+        <div id="questionText" class="q-text"></div>
+        <div id="optionsList" class="options-list"></div>
+        <div id="explanationBox" class="explanation hidden"></div>
+      </div>
+
+      <div class="exam-controls">
+        <button id="prevBtn" class="btn-secondary">← Previous</button>
+        <button id="clearBtn" class="btn-ghost">Clear</button>
+        <button id="paletteBtn" class="btn-secondary">Grid</button>
+        <button id="nextBtn" class="btn-primary">Next →</button>
+      </div>
+
+      <div class="submit-bar">
+        <button id="submitQuizBtn" class="btn-danger">Submit Test</button>
+      </div>
+    </section>
+
+    <!-- QUESTION PALETTE MODAL -->
+    <div id="paletteModal" class="modal hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3>Question Palette</h3>
+          <button id="closePalette" class="btn-ghost">✕</button>
+        </div>
+        <div id="paletteGrid" class="palette-grid"></div>
+      </div>
+    </div>
+
+    <!-- RESULT SCORECARD -->
+    <section id="resultScreen" class="hidden">
+      <div class="result-card">
+        <h2>Test Scorecard</h2>
+        <div class="score-circle">
+          <span id="finalScore">0</span>
+          <small>/ 360 Marks</small>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-box green"><strong id="statCorrect">0</strong><span>Correct (+3)</span></div>
+          <div class="stat-box red"><strong id="statWrong">0</strong><span>Wrong (-1)</span></div>
+          <div class="stat-box gray"><strong id="statSkipped">0</strong><span>Skipped (0)</span></div>
+          <div class="stat-box blue"><strong id="statAccuracy">0%</strong><span>Accuracy</span></div>
+        </div>
+        <div class="result-actions">
+          <button id="reviewBtn" class="btn-primary">Review Solutions</button>
+          <button id="homeBtn" class="btn-secondary">All Quizzes</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
