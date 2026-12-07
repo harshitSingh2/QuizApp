@@ -1,12 +1,12 @@
 {
-  "name": "All in One Quiz Hub",
-  "short_name": "Quiz Hub",
-  "description": "All in One Mock Hub for unlimited practice across any JSON quiz pack",
+  "name": "ZUSTUDY - Government Exam Mock Portal",
+  "short_name": "ZUSTUDY",
+  "description": "National Mock Test & Practice Portal for Government Competitive Examinations",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f6fb",
-  "theme_color": "#4f46e5",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0ea5e9",
   "icons": [
     {
       "src": "./icon-192.png",

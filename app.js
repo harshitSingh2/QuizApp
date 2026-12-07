@@ -1,8 +1,9 @@
-const STORAGE_KEY = 'all_in_one_quiz_hub_history_v2';
+const STORAGE_KEY = 'zustudy_exam_attempts_v1';
 
 let quizPacks = [];
 let activeQuizIndex = 0;
 let activeQuestions = [];
+let activeConfig = { positiveMarks: 3, negativeMarks: 1, durationMinutes: 120 };
 let qIndex = 0;
 let selectedMap = {};
 let isReviewMode = false;
@@ -13,62 +14,50 @@ let deferredInstallPrompt = null;
 
 const UI_TEXT = {
   en: {
-    portalTitle: 'All in One Quiz Hub',
-    portalSubtitle: 'All in One Mock Portal',
     installBtnLabel: 'Install App',
-    heroTag: 'UNLIMITED ATTEMPTS',
-    heroHeading: 'Practice Every Quiz Pack at Your Own Pace',
-    heroDesc: 'Upload quiz1.json, quiz2.json, and more into the quizzes folder. Attempt any quiz unlimited times with detailed scorecards.',
-    packsLabel: 'Quiz Packs',
-    attemptsLabel: 'Total Attempts',
-    availableTitle: 'Available Quizzes',
-    refreshBtn: 'Reload JSONs',
-    startBtn: 'Start Quiz',
+    heroTag: 'ALL-INDIA COMPETITIVE EXAM PORTAL',
+    heroHeading: 'Master Every Government Exam with Unlimited Mock Tests',
+    heroDesc: 'Practice bilingual full-length and subject-wise mock papers for SSC, Banking, Railways, Teaching, State PCS, and Defence exams with instant scorecards and detailed solutions.',
+    packsLabel: 'Mock Tests',
+    attemptsLabel: 'Your Attempts',
+    availableTitle: 'Mock Test Series',
+    allExamsOption: 'All Exams & Subjects',
+    searchPlaceholder: 'Search mock test...',
+    startBtn: 'Start Test',
     retakeBtn: 'Attempt Again',
     bestPrefix: 'Best Score: ',
     noBest: 'Not attempted yet',
-    scoreMaxLabel: 'Score (+3 / -1)',
     pctLabel: 'Percentage',
     accLabel: 'Accuracy',
-    bestLabel: 'Best Attempt',
-    lblCorrect: 'Correct (+3)',
-    lblWrong: 'Incorrect (-1)',
-    lblSkipped: 'Unattempted (0)',
-    lblAttempted: 'Attempted',
-    reviewAnswersBtn: 'Review Explanations',
-    retakeQuizBtn: 'Attempt Again (Unlimited)',
-    backHomeBtn: 'All Quizzes',
-    breakdownHeading: 'Subject & Topic Breakdown',
-    historyHeading: 'Attempt History for This Quiz'
+    bestLabel: 'Personal Best',
+    reviewAnswersBtn: 'Review All Solutions',
+    retakeQuizBtn: 'Attempt Again',
+    backHomeBtn: 'All Mock Tests',
+    breakdownHeading: 'Subject-Wise Performance',
+    historyHeading: 'Your Previous Attempts'
   },
   hi: {
-    portalTitle: 'ऑल इन वन क्विज़ हब',
-    portalSubtitle: 'ऑल इन वन मॉक पोर्टल',
     installBtnLabel: 'ऐप इंस्टॉल करें',
-    heroTag: 'असीमित प्रयास',
-    heroHeading: 'अपनी गति से हर क्विज़ पैक का अभ्यास करें',
-    heroDesc: 'quizzes फ़ोल्डर में quiz1.json, quiz2.json आदि फ़ाइलें रखें। किसी भी क्विज़ को असीमित बार हल करें और विस्तृत स्कोरकार्ड देखें।',
-    packsLabel: 'क्विज़ पैक',
-    attemptsLabel: 'कुल प्रयास',
-    availableTitle: 'उपलब्ध क्विज़',
-    refreshBtn: 'JSON रीलोड करें',
-    startBtn: 'क्विज़ शुरू करें',
+    heroTag: 'अखिल भारतीय प्रतियोगी परीक्षा पोर्टल',
+    heroHeading: 'असीमित मॉक टेस्ट के साथ हर सरकारी परीक्षा की तैयारी करें',
+    heroDesc: 'SSC, बैंकिंग, रेलवे, शिक्षक भर्ती, राज्य PCS और रक्षा परीक्षाओं के लिए द्विभाषी मॉक पेपर हल करें तथा तुरंत स्कोरकार्ड और विस्तृत व्याख्या देखें।',
+    packsLabel: 'मॉक टेस्ट',
+    attemptsLabel: 'आपके प्रयास',
+    availableTitle: 'मॉक टेस्ट शृंखला',
+    allExamsOption: 'सभी परीक्षाएँ और विषय',
+    searchPlaceholder: 'मॉक टेस्ट खोजें...',
+    startBtn: 'टेस्ट शुरू करें',
     retakeBtn: 'पुनः प्रयास करें',
     bestPrefix: 'सर्वश्रेष्ठ स्कोर: ',
     noBest: 'अभी प्रयास नहीं किया गया',
-    scoreMaxLabel: 'प्राप्तांक (+3 / -1)',
     pctLabel: 'प्रतिशत',
     accLabel: 'सटीकता',
     bestLabel: 'सर्वश्रेष्ठ प्रयास',
-    lblCorrect: 'सही (+3)',
-    lblWrong: 'गलत (-1)',
-    lblSkipped: 'छोड़े गए (0)',
-    lblAttempted: 'प्रयास किए गए',
-    reviewAnswersBtn: 'व्याख्या देखें',
-    retakeQuizBtn: 'पुनः प्रयास करें (असीमित)',
-    backHomeBtn: 'सभी क्विज़',
-    breakdownHeading: 'विषय एवं टॉपिक विवरण',
-    historyHeading: 'इस क्विज़ का प्रयास इतिहास'
+    reviewAnswersBtn: 'सभी व्याख्या देखें',
+    retakeQuizBtn: 'पुनः प्रयास करें',
+    backHomeBtn: 'सभी मॉक टेस्ट',
+    breakdownHeading: 'विषय-वार प्रदर्शन',
+    historyHeading: 'आपके पिछले प्रयास'
   }
 };
 
@@ -92,6 +81,31 @@ function getTotalAttemptsCount() {
   return Object.values(store).reduce((acc, list) => acc + (Array.isArray(list) ? list.length : 0), 0);
 }
 
+// Hide Install button automatically when running as an installed app on mobile/desktop
+function isAppInstalled() {
+  return (
+    window.matchMedia('(display-mode: standalone)').matches ||
+    window.matchMedia('(display-mode: fullscreen)').matches ||
+    window.navigator.standalone === true
+  );
+}
+
+function syncInstallButtonVisibility() {
+  const installBtn = document.getElementById('navbarInstallBtn');
+  if (!installBtn) return;
+  if (isAppInstalled()) {
+    installBtn.classList.add('hidden');
+  } else {
+    installBtn.classList.remove('hidden');
+  }
+}
+
+syncInstallButtonVisibility();
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  document.getElementById('navbarInstallBtn').classList.add('hidden');
+});
+
 // Service Worker registration
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
@@ -99,17 +113,20 @@ if ('serviceWorker' in navigator) {
   });
 }
 
-// PWA Install Button logic (always visible in navbar; triggers native prompt if available, else opens mobile guide)
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
   deferredInstallPrompt = e;
+  syncInstallButtonVisibility();
 });
 
 document.getElementById('navbarInstallBtn').addEventListener('click', async () => {
   if (deferredInstallPrompt) {
     deferredInstallPrompt.prompt();
-    await deferredInstallPrompt.userChoice;
+    const choice = await deferredInstallPrompt.userChoice;
     deferredInstallPrompt = null;
+    if (choice && choice.outcome === 'accepted') {
+      document.getElementById('navbarInstallBtn').classList.add('hidden');
+    }
   } else {
     document.getElementById('installModal').classList.remove('hidden');
   }
@@ -119,38 +136,46 @@ document.getElementById('closeInstallModalBtn').addEventListener('click', () => 
   document.getElementById('installModal').classList.add('hidden');
 });
 
-function applyUiLanguage() {
-  const dict = langMode === 'hi' ? UI_TEXT.hi : UI_TEXT.en;
-  document.getElementById('portalTitle').textContent = dict.portalTitle;
-  document.getElementById('portalSubtitle').textContent = dict.portalSubtitle;
-  document.getElementById('installBtnLabel').textContent = dict.installBtnLabel;
-  document.getElementById('heroTag').textContent = dict.heroTag;
-  document.getElementById('heroHeading').textContent = dict.heroHeading;
-  document.getElementById('heroDesc').textContent = dict.heroDesc;
-  document.getElementById('packsLabel').textContent = dict.packsLabel;
-  document.getElementById('attemptsLabel').textContent = dict.attemptsLabel;
-  document.getElementById('availableTitle').textContent = dict.availableTitle;
-  document.getElementById('refreshQuizzesBtn').textContent = dict.refreshBtn;
-  document.getElementById('scoreMaxLabel').textContent = dict.scoreMaxLabel;
-  document.getElementById('pctLabel').textContent = dict.pctLabel;
-  document.getElementById('accLabel').textContent = dict.accLabel;
-  document.getElementById('bestLabel').textContent = dict.bestLabel;
-  document.getElementById('lblCorrect').textContent = dict.lblCorrect;
-  document.getElementById('lblWrong').textContent = dict.lblWrong;
-  document.getElementById('lblSkipped').textContent = dict.lblSkipped;
-  document.getElementById('lblAttempted').textContent = dict.lblAttempted;
-  document.getElementById('reviewAnswersBtn').textContent = dict.reviewAnswersBtn;
-  document.getElementById('retakeQuizBtn').textContent = dict.retakeQuizBtn;
-  document.getElementById('backHomeBtn').textContent = dict.backHomeBtn;
-  document.getElementById('breakdownHeading').textContent = dict.breakdownHeading;
-  document.getElementById('historyHeading').textContent = dict.historyHeading;
-}
+// Flexible Navbar: hides when scrolling down (moving page up), reveals when scrolling up (bringing page down)
+let lastScrollY = window.scrollY;
+const navbarEl = document.getElementById('smartNavbar');
 
-document.querySelectorAll('.lang-pill').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.lang-pill').forEach((b) => b.classList.remove('active'));
-    btn.classList.add('active');
-    langMode = btn.dataset.lang;
+window.addEventListener('scroll', () => {
+  const currentScrollY = window.scrollY;
+  if (currentScrollY <= 20) {
+    navbarEl.classList.remove('nav-hidden');
+  } else if (currentScrollY > lastScrollY + 6) {
+    navbarEl.classList.add('nav-hidden');
+    document.getElementById('langMenu').classList.add('hidden');
+  } else if (currentScrollY < lastScrollY - 6) {
+    navbarEl.classList.remove('nav-hidden');
+  }
+  lastScrollY = currentScrollY;
+}, { passive: true });
+
+// Language Dropdown Menu
+const langDropdownBtn = document.getElementById('langDropdownBtn');
+const langMenu = document.getElementById('langMenu');
+
+langDropdownBtn.addEventListener('click', (e) => {
+  e.stopPropagation();
+  const isOpen = !langMenu.classList.contains('hidden');
+  langMenu.classList.toggle('hidden', isOpen);
+  langDropdownBtn.setAttribute('aria-expanded', String(!isOpen));
+});
+
+document.addEventListener('click', () => {
+  langMenu.classList.add('hidden');
+  langDropdownBtn.setAttribute('aria-expanded', 'false');
+});
+
+document.querySelectorAll('.dropdown-item').forEach((item) => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.dropdown-item').forEach((el) => el.classList.remove('active'));
+    item.classList.add('active');
+    langMode = item.dataset.lang;
+    document.getElementById('currentLangLabel').textContent = item.textContent.trim();
+    langMenu.classList.add('hidden');
     applyUiLanguage();
     renderCatalog();
     if (!document.getElementById('examView').classList.contains('hidden')) {
@@ -159,8 +184,37 @@ document.querySelectorAll('.lang-pill').forEach((btn) => {
   });
 });
 
+function applyUiLanguage() {
+  const dict = langMode === 'hi' ? UI_TEXT.hi : UI_TEXT.en;
+  document.getElementById('installBtnLabel').textContent = dict.installBtnLabel;
+  document.getElementById('heroTag').textContent = dict.heroTag;
+  document.getElementById('heroHeading').textContent = dict.heroHeading;
+  document.getElementById('heroDesc').textContent = dict.heroDesc;
+  document.getElementById('packsLabel').textContent = dict.packsLabel;
+  document.getElementById('attemptsLabel').textContent = dict.attemptsLabel;
+  document.getElementById('availableTitle').textContent = dict.availableTitle;
+  document.getElementById('searchQuizInput').placeholder = dict.searchPlaceholder;
+  document.getElementById('pctLabel').textContent = dict.pctLabel;
+  document.getElementById('accLabel').textContent = dict.accLabel;
+  document.getElementById('bestLabel').textContent = dict.bestLabel;
+  document.getElementById('reviewAnswersBtn').textContent = dict.reviewAnswersBtn;
+  document.getElementById('retakeQuizBtn').textContent = dict.retakeQuizBtn;
+  document.getElementById('backHomeBtn').textContent = dict.backHomeBtn;
+  document.getElementById('breakdownHeading').textContent = dict.breakdownHeading;
+  document.getElementById('historyHeading').textContent = dict.historyHeading;
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
+}
+
 function formatBilingualField(obj) {
   if (!obj) return '';
+  if (typeof obj === 'string') return escapeHtml(obj);
   const en = (obj.en || '').trim();
   const hi = (obj.hi || '').trim();
   if (en && !hi) return escapeHtml(en);
@@ -170,68 +224,51 @@ function formatBilingualField(obj) {
   return `${escapeHtml(en)}<span class="bilingual-hi">${escapeHtml(hi)}</span>`;
 }
 
-function escapeHtml(str) {
-  return str
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;');
+function extractSubjectsSummary(questions) {
+  const set = new Set();
+  questions.forEach((q) => {
+    if (q && q.category) set.add(String(q.category).trim());
+  });
+  return Array.from(set);
 }
 
 async function loadAllQuizzes() {
   const catalogEl = document.getElementById('quizCatalog');
-  catalogEl.innerHTML = `<div class="skeleton-card">Loading quizzes...</div>`;
+  catalogEl.innerHTML = `<div class="skeleton-card">Loading mock tests...</div>`;
   quizPacks = [];
 
-  let fileNames = [];
+  let entries = [];
   try {
     const listRes = await fetch('quizzes/list.json', { cache: 'no-store' });
     if (listRes.ok) {
       const listData = await listRes.json();
       if (Array.isArray(listData.quizzes)) {
-        fileNames = listData.quizzes;
+        entries = listData.quizzes;
       }
     }
   } catch {
-    // Fallback below if list.json is missing
+    // Fallback below if list.json is absent
   }
 
-  if (fileNames.length > 0) {
-    for (let i = 0; i < fileNames.length; i++) {
-      const fname = fileNames[i];
-      try {
-        const res = await fetch(`quizzes/${fname}`, { cache: 'no-store' });
-        if (!res.ok) continue;
-        const items = await res.json();
-        if (Array.isArray(items) && items.length > 0) {
-          const numMatch = fname.match(/(\d+)/);
-          const num = numMatch ? Number(numMatch[1]) : i + 1;
-          quizPacks.push({
-            key: fname.replace('.json', ''),
-            number: num,
-            fileName: fname,
-            title: `Quiz ${num} Pack`,
-            questions: items
-          });
-        }
-      } catch {
-        // Skip invalid JSON entry
-      }
-    }
-  } else {
+  if (entries.length === 0) {
     let idx = 1;
-    while (idx <= 50) {
+    while (idx <= 100) {
       const fname = `quiz${idx}.json`;
       try {
-        const response = await fetch(`quizzes/${fname}`, { cache: 'no-store' });
-        if (!response.ok) break;
-        const items = await response.json();
+        const res = await fetch(`quizzes/${fname}`, { cache: 'no-store' });
+        if (!res.ok) break;
+        const items = await res.json();
         if (Array.isArray(items) && items.length > 0) {
+          const subjects = extractSubjectsSummary(items);
           quizPacks.push({
-            key: `quiz${idx}`,
+            key: `quiz_${idx}`,
             number: idx,
-            fileName: fname,
-            title: `Quiz ${idx} Pack`,
+            title: `Mock Test ${idx}`,
+            exam: subjects[0] || 'General Competitive Exam',
+            subjects,
+            durationMinutes: items.length,
+            positiveMarks: 3,
+            negativeMarks: 1,
             questions: items
           });
         }
@@ -240,53 +277,106 @@ async function loadAllQuizzes() {
         break;
       }
     }
+  } else {
+    for (let i = 0; i < entries.length; i++) {
+      const entry = typeof entries[i] === 'string' ? { file: entries[i] } : entries[i];
+      if (!entry || !entry.file) continue;
+      try {
+        const res = await fetch(`quizzes/${entry.file}`, { cache: 'no-store' });
+        if (!res.ok) continue;
+        const items = await res.json();
+        if (Array.isArray(items) && items.length > 0) {
+          const subjects = extractSubjectsSummary(items);
+          const numMatch = entry.file.match(/(\d+)/);
+          const num = numMatch ? Number(numMatch[1]) : i + 1;
+          quizPacks.push({
+            key: entry.file.replace(/\.json$/i, ''),
+            number: num,
+            title: entry.title || `Mock Test ${num}`,
+            exam: entry.exam || subjects[0] || 'Competitive Exam',
+            subjects,
+            durationMinutes: Number(entry.durationMinutes) || items.length,
+            positiveMarks: entry.positiveMarks !== undefined ? Number(entry.positiveMarks) : 3,
+            negativeMarks: entry.negativeMarks !== undefined ? Number(entry.negativeMarks) : 1,
+            questions: items
+          });
+        }
+      } catch {
+        // Skip invalid entry gracefully
+      }
+    }
   }
 
+  populateExamFilter();
   document.getElementById('totalPacksCount').textContent = quizPacks.length;
   document.getElementById('totalAttemptsCount').textContent = getTotalAttemptsCount();
   renderCatalog();
+}
+
+function populateExamFilter() {
+  const selectEl = document.getElementById('examFilterSelect');
+  const dict = langMode === 'hi' ? UI_TEXT.hi : UI_TEXT.en;
+  const exams = new Set();
+  quizPacks.forEach((p) => {
+    if (p.exam) exams.add(p.exam);
+  });
+
+  selectEl.innerHTML = `<option value="ALL">${dict.allExamsOption}</option>` +
+    Array.from(exams).map((ex) => `<option value="${escapeHtml(ex)}">${escapeHtml(ex)}</option>`).join('');
 }
 
 function renderCatalog() {
   const catalogEl = document.getElementById('quizCatalog');
   const dict = langMode === 'hi' ? UI_TEXT.hi : UI_TEXT.en;
   const store = getHistoryStore();
+  const selectedExam = document.getElementById('examFilterSelect').value;
+  const searchQuery = document.getElementById('searchQuizInput').value.trim().toLowerCase();
 
-  if (quizPacks.length === 0) {
+  const filtered = quizPacks
+    .map((pack, idx) => ({ pack, idx }))
+    .filter(({ pack }) => {
+      const matchesExam = selectedExam === 'ALL' || pack.exam === selectedExam;
+      const matchesSearch = !searchQuery ||
+        pack.title.toLowerCase().includes(searchQuery) ||
+        pack.exam.toLowerCase().includes(searchQuery) ||
+        pack.subjects.some((s) => s.toLowerCase().includes(searchQuery));
+      return matchesExam && matchesSearch;
+    });
+
+  if (filtered.length === 0) {
     catalogEl.innerHTML = `
       <div class="quiz-card">
         <div>
-          <span class="quiz-file-badge">quizzes/</span>
-          <h4>No quiz JSON files found yet</h4>
-          <p class="quiz-meta-text">Add quiz1.json, quiz2.json, etc. inside the quizzes folder and click Reload JSONs.</p>
+          <h3>No matching mock tests found</h3>
+          <p class="quiz-meta-text">Try clearing your search filter or selecting All Exams & Subjects.</p>
         </div>
       </div>
     `;
     return;
   }
 
-  catalogEl.innerHTML = quizPacks.map((pack, i) => {
+  catalogEl.innerHTML = filtered.map(({ pack, idx }) => {
     const past = store[pack.key] || [];
     const attemptNum = past.length;
     const best = attemptNum > 0 ? Math.max(...past.map((a) => a.score)) : null;
-    const maxMarks = pack.questions.length * 3;
-    const bestLabel = best !== null
-      ? `${dict.bestPrefix}${best} / ${maxMarks}`
-      : dict.noBest;
+    const maxMarks = pack.questions.length * pack.positiveMarks;
+    const bestLabel = best !== null ? `${dict.bestPrefix}${best} / ${maxMarks}` : dict.noBest;
+    const subjectPreview = pack.subjects.slice(0, 4).join(' • ') + (pack.subjects.length > 4 ? ` +${pack.subjects.length - 4}` : '');
 
     return `
       <div class="quiz-card">
         <div>
           <div class="quiz-card-top">
-            <span class="quiz-file-badge">${pack.fileName}</span>
+            <span class="quiz-exam-badge">${escapeHtml(pack.exam)}</span>
             <span class="attempt-badge">${attemptNum} ${langMode === 'hi' ? 'प्रयास' : 'Attempts'}</span>
           </div>
-          <h4>${langMode === 'hi' ? `क्विज़ ${pack.number} पैक` : pack.title}</h4>
-          <p class="quiz-meta-text">${pack.questions.length} ${langMode === 'hi' ? 'प्रश्न' : 'Questions'} • ${maxMarks} ${langMode === 'hi' ? 'अंक' : 'Marks'} • ${langMode === 'hi' ? 'असीमित प्रयास' : 'Unlimited Attempts'}</p>
+          <h3>${escapeHtml(pack.title)}</h3>
+          <p class="quiz-meta-text">${pack.questions.length} ${langMode === 'hi' ? 'प्रश्न' : 'Questions'} • ${pack.durationMinutes} ${langMode === 'hi' ? 'मिनट' : 'Mins'} • +${pack.positiveMarks} / -${pack.negativeMarks}</p>
+          ${subjectPreview ? `<p class="quiz-subjects-line">${escapeHtml(subjectPreview)}</p>` : ''}
         </div>
         <div class="quiz-card-footer">
           <span class="best-chip">${bestLabel}</span>
-          <button class="btn-primary" type="button" onclick="beginQuiz(${i})">
+          <button class="btn-primary" type="button" onclick="beginQuiz(${idx})">
             ${attemptNum > 0 ? dict.retakeBtn : dict.startBtn} →
           </button>
         </div>
@@ -295,10 +385,14 @@ function renderCatalog() {
   }).join('');
 }
 
+document.getElementById('examFilterSelect').addEventListener('change', renderCatalog);
+document.getElementById('searchQuizInput').addEventListener('input', renderCatalog);
+
 function showView(viewId) {
   ['homeView', 'examView', 'resultView'].forEach((id) => {
     document.getElementById(id).classList.toggle('hidden', id !== viewId);
   });
+  navbarEl.classList.remove('nav-hidden');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -306,14 +400,19 @@ function beginQuiz(packIdx) {
   activeQuizIndex = packIdx;
   const pack = quizPacks[packIdx];
   activeQuestions = pack.questions;
+  activeConfig = {
+    positiveMarks: pack.positiveMarks,
+    negativeMarks: pack.negativeMarks,
+    durationMinutes: pack.durationMinutes
+  };
   qIndex = 0;
   selectedMap = {};
   isReviewMode = false;
 
   const pastCount = (getHistoryStore()[pack.key] || []).length;
-  remainingSec = Math.max(10, activeQuestions.length) * 60;
+  remainingSec = Math.max(1, activeConfig.durationMinutes) * 60;
 
-  document.getElementById('activeQuizBadge').textContent = `${pack.fileName} - ${pack.title}`;
+  document.getElementById('activeQuizBadge').textContent = pack.title;
   document.getElementById('attemptPill').textContent = `${langMode === 'hi' ? 'प्रयास' : 'Attempt'} #${pastCount + 1}`;
   document.getElementById('finishTestBtn').classList.remove('hidden');
 
@@ -346,6 +445,8 @@ function renderQuestion() {
   const q = activeQuestions[qIndex];
   const total = activeQuestions.length;
   const userChoice = selectedMap[qIndex];
+  const pos = activeConfig.positiveMarks;
+  const neg = activeConfig.negativeMarks;
 
   document.getElementById('qNumBadge').textContent = `Q ${qIndex + 1} / ${total}`;
   document.getElementById('qCatBadge').textContent = q.category || 'General';
@@ -354,11 +455,11 @@ function renderQuestion() {
   const statusBadge = document.getElementById('qStatusBadge');
   if (isReviewMode) {
     if (!userChoice) {
-      statusBadge.textContent = langMode === 'hi' ? 'छोड़ा गया' : 'Unattempted';
+      statusBadge.textContent = langMode === 'hi' ? 'छोड़ा गया (0)' : 'Unattempted (0)';
     } else if (userChoice === q.correct_option) {
-      statusBadge.textContent = langMode === 'hi' ? 'सही (+3)' : 'Correct (+3)';
+      statusBadge.textContent = langMode === 'hi' ? `सही (+${pos})` : `Correct (+${pos})`;
     } else {
-      statusBadge.textContent = langMode === 'hi' ? 'गलत (-1)' : 'Incorrect (-1)';
+      statusBadge.textContent = langMode === 'hi' ? `गलत (-${neg})` : `Incorrect (-${neg})`;
     }
   } else {
     statusBadge.textContent = userChoice
@@ -369,9 +470,10 @@ function renderQuestion() {
   document.getElementById('progressFill').style.width = `${Math.round(((qIndex + 1) / total) * 100)}%`;
   document.getElementById('questionBody').innerHTML = formatBilingualField(q.question);
 
+  const optionKeys = Object.keys(q.options || { A: '', B: '', C: '', D: '' });
   const optionsContainer = document.getElementById('optionsContainer');
-  optionsContainer.innerHTML = ['A', 'B', 'C', 'D'].map((letter) => {
-    const optObj = (q.options && q.options[letter]) || { en: '', hi: '' };
+  optionsContainer.innerHTML = optionKeys.map((letter) => {
+    const optObj = q.options[letter] || { en: '', hi: '' };
     let extraClass = '';
     if (isReviewMode) {
       if (letter === q.correct_option) extraClass = 'correct';
@@ -382,7 +484,7 @@ function renderQuestion() {
 
     return `
       <button type="button" class="option-card ${extraClass}" onclick="pickOption('${letter}')" ${isReviewMode ? 'disabled' : ''}>
-        <span class="opt-letter">${letter}</span>
+        <span class="opt-letter">${escapeHtml(letter)}</span>
         <div>${formatBilingualField(optObj)}</div>
       </button>
     `;
@@ -393,7 +495,7 @@ function renderQuestion() {
     reviewBox.classList.remove('hidden');
     const correctLabel = langMode === 'hi' ? 'सही उत्तर' : 'Correct Answer';
     const expLabel = langMode === 'hi' ? 'व्याख्या' : 'Explanation';
-    reviewBox.innerHTML = `<strong>${correctLabel}: (${q.correct_option})</strong><br><strong>${expLabel}:</strong><br>${formatBilingualField(q.explanation)}`;
+    reviewBox.innerHTML = `<strong>${correctLabel}: (${escapeHtml(q.correct_option)})</strong><br><strong>${expLabel}:</strong><br>${formatBilingualField(q.explanation)}`;
   } else {
     reviewBox.classList.add('hidden');
   }
@@ -452,6 +554,9 @@ function jumpToQuestion(idx) {
 function submitQuiz() {
   clearInterval(timerId);
   const pack = quizPacks[activeQuizIndex];
+  const pos = activeConfig.positiveMarks;
+  const neg = activeConfig.negativeMarks;
+
   let correct = 0;
   let wrong = 0;
   let skipped = 0;
@@ -470,17 +575,17 @@ function submitQuiz() {
     } else if (ans === q.correct_option) {
       correct++;
       catStats[cat].correct++;
-      catStats[cat].score += 3;
+      catStats[cat].score += pos;
     } else {
       wrong++;
       catStats[cat].wrong++;
-      catStats[cat].score -= 1;
+      catStats[cat].score -= neg;
     }
   });
 
   const attempted = correct + wrong;
-  const score = (correct * 3) - (wrong * 1);
-  const maxMarks = activeQuestions.length * 3;
+  const score = Number(((correct * pos) - (wrong * neg)).toFixed(2));
+  const maxMarks = Number((activeQuestions.length * pos).toFixed(2));
   const pct = maxMarks > 0 ? Math.max(0, ((score / maxMarks) * 100)).toFixed(1) : '0.0';
   const acc = attempted > 0 ? ((correct / attempted) * 100).toFixed(1) : '0.0';
 
@@ -501,7 +606,7 @@ function submitQuiz() {
   const historyList = getHistoryStore()[pack.key] || [];
   const bestScore = Math.max(...historyList.map((r) => r.score));
 
-  document.getElementById('resultQuizTitle').textContent = `${pack.fileName} - ${pack.title}`;
+  document.getElementById('resultQuizTitle').textContent = pack.title;
   document.getElementById('scoreValue').textContent = score;
   document.getElementById('scoreMaxLabel').textContent = `/ ${maxMarks} ${langMode === 'hi' ? 'अंक' : 'Marks'}`;
   document.getElementById('scorePct').textContent = `${pct}%`;
@@ -511,11 +616,15 @@ function submitQuiz() {
   document.getElementById('resWrong').textContent = wrong;
   document.getElementById('resSkipped').textContent = skipped;
   document.getElementById('resAttempted').textContent = attempted;
+  document.getElementById('lblCorrect').textContent = `${langMode === 'hi' ? 'सही' : 'Correct'} (+${pos})`;
+  document.getElementById('lblWrong').textContent = `${langMode === 'hi' ? 'गलत' : 'Incorrect'} (-${neg})`;
+  document.getElementById('lblSkipped').textContent = `${langMode === 'hi' ? 'छोड़े गए' : 'Unattempted'} (0)`;
+  document.getElementById('lblAttempted').textContent = langMode === 'hi' ? 'प्रयास किए गए' : 'Attempted';
 
   document.getElementById('categoryBreakdown').innerHTML = Object.entries(catStats).map(([catName, st]) => `
     <div class="breakdown-item">
       <strong>${escapeHtml(catName)}</strong>
-      <span>${st.correct}/${st.total} ${langMode === 'hi' ? 'सही' : 'Correct'} • ${st.wrong} ${langMode === 'hi' ? 'गलत' : 'Wrong'} • <strong>${st.score} ${langMode === 'hi' ? 'अंक' : 'pts'}</strong></span>
+      <span>${st.correct}/${st.total} ${langMode === 'hi' ? 'सही' : 'Correct'} • ${st.wrong} ${langMode === 'hi' ? 'गलत' : 'Wrong'} • <strong>${Number(st.score.toFixed(2))} ${langMode === 'hi' ? 'अंक' : 'pts'}</strong></span>
     </div>
   `).join('');
 
@@ -556,8 +665,6 @@ document.getElementById('brandHomeBtn').addEventListener('click', () => {
   clearInterval(timerId);
   showView('homeView');
 });
-
-document.getElementById('refreshQuizzesBtn').addEventListener('click', loadAllQuizzes);
 
 applyUiLanguage();
 loadAllQuizzes();

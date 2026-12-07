@@ -1,6 +1,20 @@
 {
   "quizzes": [
-    "quiz1.json",
-    "quiz2.json"
+    {
+      "file": "quiz1.json",
+      "title": "All-India PRT & Teaching Aptitude Mock Test 1",
+      "exam": "Teaching & PRT Exams",
+      "durationMinutes": 120,
+      "positiveMarks": 3,
+      "negativeMarks": 1
+    },
+    {
+      "file": "quiz2.json",
+      "title": "All-India PRT & Teaching Aptitude Mock Test 2",
+      "exam": "Teaching & PRT Exams",
+      "durationMinutes": 120,
+      "positiveMarks": 3,
+      "negativeMarks": 1
+    }
   ]
 }

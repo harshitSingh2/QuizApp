@@ -1,4 +1,4 @@
-const CACHE_NAME = 'all-in-one-quiz-hub-v3';
+const CACHE_NAME = 'zustudy-portal-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -6,7 +6,8 @@ const CORE_ASSETS = [
   './app.js',
   './manifest.json',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './logo-mark.png'
 ];
 
 self.addEventListener('install', (event) => {

@@ -3,43 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#4f46e5" />
+  <meta name="theme-color" content="#0ea5e9" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>All in One Quiz Hub</title>
+  <title>ZUSTUDY - Government Competitive Exam Mock Portal</title>
   <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icon-192.png" />
   <link rel="apple-touch-icon" href="icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="navbar">
+  <header id="smartNavbar" class="navbar">
     <div class="nav-inner">
-      <button id="brandHomeBtn" class="brand-btn" type="button">
-        <span class="brand-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-            <path d="M2 17l10 5 10-5"/>
-            <path d="M2 12l10 5 10-5"/>
+      <button id="brandHomeBtn" class="brand-lockup" type="button" aria-label="ZUSTUDY Home">
+        <img src="logo-mark.png" alt="ZUSTUDY Logo" class="brand-emblem" />
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-wordmark-wrap">
+          <span class="brand-wordmark">
+            <span class="wm-zu">ZU</span><span class="wm-study">STUDY</span>
+          </span>
+          <svg class="brand-swoosh" viewBox="0 0 220 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="zuSwooshGrad" x1="0" y1="9" x2="220" y2="9" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#06b6d4"/>
+                <stop offset="55%" stop-color="#3b82f6"/>
+                <stop offset="100%" stop-color="#9333ea"/>
+              </linearGradient>
+            </defs>
+            <path d="M4 14C64 2 152 2 216 14C154 8 66 8 4 14Z" fill="url(#zuSwooshGrad)" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round"/>
           </svg>
-        </span>
-        <span class="brand-text">
-          <strong id="portalTitle">All in One Quiz Hub</strong>
-          <small id="portalSubtitle">All in One Mock Portal</small>
         </span>
       </button>
 
       <nav class="nav-actions" aria-label="Primary actions">
-        <div class="lang-switcher" role="group" aria-label="Language mode">
-          <button type="button" class="lang-pill active" data-lang="both">EN + हिंदी</button>
-          <button type="button" class="lang-pill" data-lang="en">EN</button>
-          <button type="button" class="lang-pill" data-lang="hi">हिंदी</button>
+        <div class="dropdown" id="langDropdown">
+          <button type="button" id="langDropdownBtn" class="dropdown-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span id="currentLangLabel">EN + हिंदी</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <ul id="langMenu" class="dropdown-menu hidden" role="listbox">
+            <li><button type="button" class="dropdown-item active" data-lang="both">EN + हिंदी</button></li>
+            <li><button type="button" class="dropdown-item" data-lang="en">EN</button></li>
+            <li><button type="button" class="dropdown-item" data-lang="hi">हिंदी</button></li>
+          </ul>
         </div>
 
-        <button id="navbarInstallBtn" class="install-nav-btn" type="button" title="Install App on Phone">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <button id="navbarInstallBtn" class="install-nav-btn" type="button" title="Install ZUSTUDY App">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
             <line x1="12" y1="15" x2="12" y2="3"/>
@@ -55,29 +75,36 @@
     <section id="homeView" class="view">
       <div class="hero-banner">
         <div class="hero-copy">
-          <span class="pill-tag" id="heroTag">UNLIMITED ATTEMPTS</span>
-          <h2 id="heroHeading">Practice Every Quiz Pack at Your Own Pace</h2>
-          <p id="heroDesc">Drop quiz1.json, quiz2.json, and more into the quizzes folder. Attempt any test as many times as you want with instant analytics.</p>
+          <span class="pill-tag" id="heroTag">ALL-INDIA COMPETITIVE EXAM PORTAL</span>
+          <h1 id="heroHeading">Master Every Government Exam with Unlimited Mock Tests</h1>
+          <p id="heroDesc">Practice bilingual full-length and subject-wise mock papers for SSC, Banking, Railways, Teaching, State PCS, and Defence exams with instant scorecards and detailed solutions.</p>
         </div>
         <div class="hero-stats">
           <div class="mini-stat">
             <span id="totalPacksCount">0</span>
-            <small id="packsLabel">Quiz Packs</small>
+            <small id="packsLabel">Mock Tests</small>
           </div>
           <div class="mini-stat">
             <span id="totalAttemptsCount">0</span>
-            <small id="attemptsLabel">Total Attempts</small>
+            <small id="attemptsLabel">Your Attempts</small>
           </div>
         </div>
       </div>
 
-      <div class="section-head">
-        <h3 id="availableTitle">Available Quizzes</h3>
-        <button id="refreshQuizzesBtn" class="btn-soft" type="button">Reload JSONs</button>
+      <div class="filter-bar">
+        <div class="section-head-left">
+          <h2 id="availableTitle">Mock Test Series</h2>
+        </div>
+        <div class="filter-controls">
+          <select id="examFilterSelect" class="select-control" aria-label="Filter by exam category">
+            <option value="ALL">All Exams & Subjects</option>
+          </select>
+          <input type="search" id="searchQuizInput" class="search-control" placeholder="Search mock test..." />
+        </div>
       </div>
 
       <div id="quizCatalog" class="catalog-grid">
-        <div class="skeleton-card">Loading quizzes...</div>
+        <div class="skeleton-card">Loading mock tests...</div>
       </div>
     </section>
 
@@ -85,8 +112,8 @@
     <section id="examView" class="view hidden">
       <div class="exam-topbar">
         <div class="exam-left">
-          <button id="exitExamBtn" class="btn-soft" type="button">← Quizzes</button>
-          <span id="activeQuizBadge" class="quiz-chip">Quiz #1</span>
+          <button id="exitExamBtn" class="btn-soft" type="button">← All Tests</button>
+          <span id="activeQuizBadge" class="quiz-chip">Mock Test</span>
         </div>
         <div class="exam-right">
           <span id="attemptPill" class="attempt-chip">Attempt #1</span>
@@ -108,7 +135,7 @@
       <article class="question-surface">
         <div class="q-meta-row">
           <span id="qNumBadge" class="meta-badge accent">Q 1 / 120</span>
-          <span id="qCatBadge" class="meta-badge neutral">Category</span>
+          <span id="qCatBadge" class="meta-badge neutral">Subject</span>
           <span id="qDiffBadge" class="meta-badge warn">medium</span>
           <span id="qStatusBadge" class="meta-badge muted">Unanswered</span>
         </div>
@@ -128,14 +155,14 @@
       </div>
 
       <div class="finish-row">
-        <button id="finishTestBtn" class="btn-submit" type="button">Submit & View Scorecard</button>
+        <button id="finishTestBtn" class="btn-submit" type="button">Submit Test & View Scorecard</button>
       </div>
     </section>
 
     <!-- RESULT & ANALYTICS VIEW -->
     <section id="resultView" class="view hidden">
       <div class="scorecard-hero">
-        <span class="pill-tag light" id="resultAttemptTag">ATTEMPT COMPLETED</span>
+        <span class="pill-tag light" id="resultAttemptTag">PERFORMANCE REPORT</span>
         <h2 id="resultQuizTitle">Scorecard</h2>
         <div class="score-ring-wrap">
           <div class="score-ring">
@@ -152,7 +179,7 @@
               <strong id="scoreAcc">0%</strong>
             </div>
             <div class="summary-line">
-              <span id="bestLabel">Best Attempt</span>
+              <span id="bestLabel">Personal Best</span>
               <strong id="bestScoreVal">0</strong>
             </div>
           </div>
@@ -161,15 +188,15 @@
         <div class="metrics-grid">
           <div class="metric-card success">
             <strong id="resCorrect">0</strong>
-            <span id="lblCorrect">Correct (+3)</span>
+            <span id="lblCorrect">Correct</span>
           </div>
           <div class="metric-card danger">
             <strong id="resWrong">0</strong>
-            <span id="lblWrong">Incorrect (-1)</span>
+            <span id="lblWrong">Incorrect</span>
           </div>
           <div class="metric-card neutral">
             <strong id="resSkipped">0</strong>
-            <span id="lblSkipped">Unattempted (0)</span>
+            <span id="lblSkipped">Unattempted</span>
           </div>
           <div class="metric-card info">
             <strong id="resAttempted">0</strong>
@@ -178,19 +205,19 @@
         </div>
 
         <div class="scorecard-actions">
-          <button id="reviewAnswersBtn" class="btn-primary" type="button">Review All Explanations</button>
-          <button id="retakeQuizBtn" class="btn-accent" type="button">Attempt Again (Unlimited)</button>
-          <button id="backHomeBtn" class="btn-soft" type="button">All Quizzes</button>
+          <button id="reviewAnswersBtn" class="btn-primary" type="button">Review All Solutions</button>
+          <button id="retakeQuizBtn" class="btn-accent" type="button">Attempt Again</button>
+          <button id="backHomeBtn" class="btn-soft" type="button">All Mock Tests</button>
         </div>
       </div>
 
       <div class="breakdown-panel">
-        <h3 id="breakdownHeading">Subject & Topic Breakdown</h3>
+        <h3 id="breakdownHeading">Subject-Wise Performance</h3>
         <div id="categoryBreakdown" class="breakdown-list"></div>
       </div>
 
       <div class="history-panel">
-        <h3 id="historyHeading">Attempt History for This Quiz</h3>
+        <h3 id="historyHeading">Your Previous Attempts</h3>
         <div id="attemptHistoryList" class="history-list"></div>
       </div>
     </section>
@@ -212,16 +239,16 @@
     </div>
   </div>
 
-  <!-- INSTALL GUIDE MODAL (FOR IOS / BROWSERS WITHOUT AUTOMATIC PROMPT) -->
+  <!-- INSTALL GUIDE MODAL -->
   <div id="installModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
     <div class="modal-card">
       <div class="modal-top">
-        <h3 id="installModalTitle">Install All in One Quiz Hub</h3>
+        <h3 id="installModalTitle">Install ZUSTUDY App</h3>
         <button id="closeInstallModalBtn" class="btn-ghost" type="button" aria-label="Close">✕</button>
       </div>
       <div id="installGuideBody" class="install-steps">
         <p><strong>Android (Chrome / Edge):</strong> Tap the browser menu (three dots) and choose <strong>Install app</strong> or <strong>Add to Home screen</strong>.</p>
-        <p><strong>iPhone / iPad (Safari):</strong> Tap the <strong>Share</strong> icon (square with arrow) and select <strong>Add to Home Screen</strong>.</p>
+        <p><strong>iPhone / iPad (Safari):</strong> Tap the <strong>Share</strong> icon and select <strong>Add to Home Screen</strong>.</p>
       </div>
     </div>
   </div>
