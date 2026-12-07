@@ -1,0 +1,4952 @@
+[
+  {
+    "question_id": "UPTET-P1-001",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "A Class 3 teacher notices that Aarav struggles to sit still during long lectures but grasps concepts quickly when manipulating clay models and blocks. According to Howard Gardner's Theory of Multiple Intelligences, which intelligence is most prominent in Aarav?",
+      "hi": "कक्षा 3 की एक शिक्षिका देखती हैं कि आरव लंबे व्याख्यानों के दौरान शांत बैठने में कठिनाई महसूस करता है, लेकिन मिट्टी के मॉडल और ब्लॉक का उपयोग करते समय अवधारणाओं को जल्दी समझ लेता है। हॉवर्ड गार्डनर के बहु-बुद्धि सिद्धांत के अनुसार, आरव में कौन-सी बुद्धि सर्वाधिक प्रमुख है?"
+    },
+    "options": {
+      "A": {
+        "en": "Bodily-Kinesthetic Intelligence",
+        "hi": "शारीरिक-गतिक बुद्धि"
+      },
+      "B": {
+        "en": "Intrapersonal Intelligence",
+        "hi": "अंतःवैयक्तिक बुद्धि"
+      },
+      "C": {
+        "en": "Linguistic Intelligence",
+        "hi": "भाषायी बुद्धि"
+      },
+      "D": {
+        "en": "Naturalistic Intelligence",
+        "hi": "प्रकृतिवादी बुद्धि"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Bodily-Kinesthetic intelligence involves using the body and hands skillfully to manipulate objects and learn through physical movement.",
+      "hi": "शारीरिक-गतिक बुद्धि में वस्तुओं को कुशलतापूर्वक संभालने और शारीरिक गतिविधि के माध्यम से सीखने के लिए शरीर एवं हाथों का उपयोग शामिल होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-002",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Lev Vygotsky's socio-cultural theory, a Class 4 teacher initially solves two fraction problems on the board, then solves the next one alongside students using leading prompts, and finally lets them solve independently. This instructional technique is best termed:",
+      "hi": "लेव वायगोत्स्की के सामाजिक-सांस्कृतिक सिद्धांत में, कक्षा 4 का एक शिक्षक प्रारंभ में श्यामपट्ट पर भिन्न के दो प्रश्न स्वयं हल करता है, फिर संकेत देते हुए छात्रों के साथ मिलकर अगला प्रश्न हल करता है और अंततः उन्हें स्वतंत्र रूप से हल करने देता है। यह शिक्षण तकनीक सबसे उपयुक्त रूप से कहलाती है:"
+    },
+    "options": {
+      "A": {
+        "en": "Classical Conditioning",
+        "hi": "शास्त्रीय अनुबंधन"
+      },
+      "B": {
+        "en": "Scaffolding",
+        "hi": "पाड़ (स्कैफोल्डिंग)"
+      },
+      "C": {
+        "en": "Equilibration",
+        "hi": "साम्यधारण"
+      },
+      "D": {
+        "en": "Negative Reinforcement",
+        "hi": "नकारात्मक पुनर्बलन"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Scaffolding refers to temporary, adjustable support provided by a More Knowledgeable Other (MKO) within the Zone of Proximal Development (ZPD) that is gradually withdrawn.",
+      "hi": "पाड़ (स्कैफोल्डिंग) से तात्पर्य समीपस्थ विकास के क्षेत्र (ZPD) के भीतर अधिक जानकार व्यक्ति (MKO) द्वारा प्रदान किए जाने वाले अस्थायी और समायोज्य सहयोग से है, जिसे धीरे-धीरे हटा लिया जाता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-003",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which principle of child development explains why a child gains control over the spinal cord and torso before gaining fine control over the fingers?",
+      "hi": "बाल विकास का कौन-सा सिद्धांत यह स्पष्ट करता है कि बच्चा उंगलियों पर सूक्ष्म नियंत्रण प्राप्त करने से पहले रीढ़ की हड्डी और धड़ पर नियंत्रण प्राप्त करता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Cephalocaudal principle",
+        "hi": "शीर्षगामी (मस्तकाधोमुखी) सिद्धांत"
+      },
+      "B": {
+        "en": "Proximodistal principle",
+        "hi": "समीप-दूराभिमुख सिद्धांत"
+      },
+      "C": {
+        "en": "Principle of discontinuity",
+        "hi": "अनिरंतरता का सिद्धांत"
+      },
+      "D": {
+        "en": "Principle of uniform pattern",
+        "hi": "एकसमान प्रतिमान का सिद्धांत"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The proximodistal trend describes development proceeding from the center of the body (spinal cord/torso) outward toward extremities (hands/fingers).",
+      "hi": "समीप-दूराभिमुख प्रवृत्ति शरीर के केंद्र (रीढ़ की हड्डी/धड़) से बाहर की ओर छोरों (हाथों/उंगलियों) की दिशा में होने वाले विकास को दर्शाती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-004",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Learning Theorist) with List-II (Core Experimental Apparatus / Concept) and select the correct code:\nList-I:\n1. Edward Thorndike\n2. Ivan Pavlov\n3. B.F. Skinner\n4. Wolfgang Kohler\nList-II:\na. Operant Chamber & Schedules of Reinforcement\nb. Puzzle Box & Law of Effect\nc. Insight Learning with Chimpanzee Sultan\nd. Bell-Salivation Unconditioned-Conditioned Pairing",
+      "hi": "सूची-I (अधिगम सिद्धांतकार) को सूची-II (मुख्य प्रयोगात्मक उपकरण / अवधारणा) से सुमेलित कीजिए और सही कूट चुनिए:\nसूची-I:\n1. एडवर्ड थॉर्नडाइक\n2. इवान पावलोव\n3. बी.एफ. स्किनर\n4. वोल्फगैंग कोहलर\nसूची-II:\na. क्रिया-प्रसूत कक्ष एवं पुनर्बलन अनुसूचियाँ\nb. पहेली बॉक्स (पज़ल बॉक्स) एवं प्रभाव का नियम\nc. चिंपैंजी सुल्तान के साथ अंतर्दृष्टि अधिगम\nd. घंटी-लार स्वाभाविक-अनुबंधित युग्मन"
+    },
+    "options": {
+      "A": {
+        "en": "1-b, 2-d, 3-a, 4-c",
+        "hi": "1-b, 2-d, 3-a, 4-c"
+      },
+      "B": {
+        "en": "1-d, 2-b, 3-a, 4-c",
+        "hi": "1-d, 2-b, 3-a, 4-c"
+      },
+      "C": {
+        "en": "1-b, 2-a, 3-d, 4-c",
+        "hi": "1-b, 2-a, 3-d, 4-c"
+      },
+      "D": {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Thorndike used the Puzzle Box (Law of Effect); Pavlov paired bell with food/salivation; Skinner used the Skinner Box/Operant Chamber; Kohler demonstrated Insight Learning with Sultan.",
+      "hi": "थॉर्नडाइक ने पज़ल बॉक्स (प्रभाव का नियम) का उपयोग किया; पावलोव ने घंटी और भोजन/लार का युग्मन किया; स्किनर ने क्रिया-प्रसूत कक्ष का प्रयोग किया; कोहलर ने सुल्तान नामक चिंपैंजी पर अंतर्दृष्टि अधिगम सिद्ध किया।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-005",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "A student consistently reverses 'b' with 'd' and 'saw' with 'was' while reading aloud in Class 2, despite normal vision and average intelligence. This learning difficulty is primarily associated with:",
+      "hi": "सामान्य दृष्टि और औसत बुद्धि होने के बावजूद, कक्षा 2 का एक छात्र जोर से पढ़ते समय लगातार 'b' को 'd' तथा 'saw' को 'was' पढ़ता है। यह अधिगम कठिनाई मुख्य रूप से किससे संबंधित है?"
+    },
+    "options": {
+      "A": {
+        "en": "Dyscalculia",
+        "hi": "डिस्कैल्कुलिया"
+      },
+      "B": {
+        "en": "Dyslexia",
+        "hi": "डिस्लेक्सिया"
+      },
+      "C": {
+        "en": "Dyspraxia",
+        "hi": "डिस्प्रैक्सिया"
+      },
+      "D": {
+        "en": "Aphasia",
+        "hi": "अफेजिया"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Dyslexia is a specific reading-related learning disability characterized by difficulties in decoding, word recognition, and letter-orientation reversal.",
+      "hi": "डिस्लेक्सिया पठन संबंधी एक विशिष्ट अधिगम अक्षमता है, जिसकी विशेषता शब्दों की डिकोडिंग, पहचान और अक्षरों के अभिविन्यास में उलटफेर की कठिनाई है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-006",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "According to Jean Piaget, when a child sees water poured from a short, wide glass into a tall, narrow glass and insists there is now 'more water' because the water level is higher, the child lacks:",
+      "hi": "जीन पियाजे के अनुसार, जब एक बच्चा चौड़े और छोटे गिलास से पानी को लंबे और पतले गिलास में उड़ेलते हुए देखता है और जोर देकर कहता है कि अब 'पानी अधिक है' क्योंकि जल स्तर ऊँचा है, तो बच्चे में किसका अभाव है?"
+    },
+    "options": {
+      "A": {
+        "en": "Object Permanence",
+        "hi": "वस्तु स्थायित्व"
+      },
+      "B": {
+        "en": "Conservation",
+        "hi": "संरक्षण"
+      },
+      "C": {
+        "en": "Animism",
+        "hi": "जीववाद"
+      },
+      "D": {
+        "en": "Egocentrism",
+        "hi": "अहंकेंद्रिता"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Conservation—the understanding that quantity remains unchanged despite alterations in container shape—is mastered during the Concrete Operational stage (7–11 years).",
+      "hi": "संरक्षण—यह समझ कि पात्र के आकार में परिवर्तन के बावजूद मात्रा अपरिवर्तित रहती है—मूर्त संक्रियात्मक अवस्था (7–11 वर्ष) के दौरान विकसित होती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-007",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Under the Right of Children to Free and Compulsory Education (RTE) Act, 2009, what is the mandated Pupil-Teacher Ratio (PTR) at the primary level (Classes 1–5) when the admitted student strength is 120?",
+      "hi": "निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार (RTE) अधिनियम, 2009 के अंतर्गत, प्राथमिक स्तर (कक्षा 1–5) पर यदि नामांकित छात्र संख्या 120 है, तो अनिवार्य छात्र-शिक्षक अनुपात (PTR) क्या निर्धारित है?"
+    },
+    "options": {
+      "A": {
+        "en": "3 teachers",
+        "hi": "3 शिक्षक"
+      },
+      "B": {
+        "en": "4 teachers",
+        "hi": "4 शिक्षक"
+      },
+      "C": {
+        "en": "5 teachers",
+        "hi": "5 शिक्षक"
+      },
+      "D": {
+        "en": "6 teachers",
+        "hi": "6 शिक्षक"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Under the RTE Act 2009 Schedule for Classes 1–5: up to 60 students = 2 teachers; 61–90 = 3 teachers; 91–120 = 4 teachers; 121–200 = 5 teachers + 1 Head Teacher.",
+      "hi": "RTE अधिनियम 2009 की अनुसूची के अनुसार कक्षा 1–5 हेतु: 60 छात्रों तक 2 शिक्षक; 61–90 पर 3 शिक्षक; 91–120 पर 4 शिक्षक; तथा 121–200 पर 5 शिक्षक + 1 प्रधानाध्यापक निर्धारित हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-008",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Lawrence Kohlberg's stages of moral development, a student refrains from copying a classmate's homework solely because 'If I copy, the teacher will punish me and call my parents.' This reflects:",
+      "hi": "लॉरेंस कोहलबर्ग के नैतिक विकास के चरणों में, एक छात्र सहपाठी के गृहकार्य की नकल करने से केवल इसलिए बचता है क्योंकि 'यदि मैं नकल करूँगा, तो शिक्षक मुझे दंड देंगे और मेरे माता-पिता को बुलाएँगे।' यह दर्शाता है:"
+    },
+    "options": {
+      "A": {
+        "en": "Stage 1: Obedience and Punishment Orientation",
+        "hi": "चरण 1: आज्ञापालन एवं दंड उन्मुखता"
+      },
+      "B": {
+        "en": "Stage 3: Good Boy–Nice Girl Orientation",
+        "hi": "चरण 3: अच्छा लड़का–अच्छी लड़की उन्मुखता"
+      },
+      "C": {
+        "en": "Stage 4: Law and Order Orientation",
+        "hi": "चरण 4: कानून एवं व्यवस्था उन्मुखता"
+      },
+      "D": {
+        "en": "Stage 5: Social Contract Orientation",
+        "hi": "चरण 5: सामाजिक अनुबंध उन्मुखता"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Pre-conventional Stage 1 bases moral decisions strictly on avoiding physical or external punishment from authority figures.",
+      "hi": "पूर्व-पारंपरिक स्तर का चरण 1 नैतिक निर्णयों को पूरी तरह सत्ताधारी व्यक्तियों से मिलने वाले बाह्य दंड से बचने पर आधारित करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-009",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Consider the following statements regarding Heredity and Environment in child development:\nI. Heredity sets the upper and lower biological limits (reaction range) of a child's potential traits.\nII. Environment determines where within that hereditary range the child's actual development manifests.\nIII. Development is the additive sum (Heredity + Environment) rather than a dynamic interaction.\nWhich of the statements given above are correct?",
+      "hi": "बाल विकास में वंशानुक्रम और वातावरण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. वंशानुक्रम बच्चे के संभावित गुणों की ऊपरी और निचली जैविक सीमाएँ (प्रतिक्रिया परास) निर्धारित करता है।\nII. वातावरण यह तय करता है कि उस वंशानुगत सीमा के भीतर बच्चे का वास्तविक विकास कहाँ प्रकट होगा।\nIII. विकास एक गतिशील अंतःक्रिया के बजाय एक योगात्मक योग (वंशानुक्रम + वातावरण) है।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Statements I and II are correct. Statement III is incorrect because Woodworth and modern developmental psychology establish development as a multiplicative product/interaction (H × E), not a simple sum.",
+      "hi": "कथन I और II सही हैं। कथन III गलत है क्योंकि वुडवर्थ और आधुनिक विकासात्मक मनोविज्ञान विकास को साधारण योग के बजाय वंशानुक्रम एवं वातावरण का गुणनफल/गतिशील अंतःक्रिया (H × E) मानते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-010",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which of the following practices best aligns with an Inclusive Classroom at the primary school level?",
+      "hi": "निम्नलिखित में से कौन-सी प्रथा प्राथमिक विद्यालय स्तर पर समावेशी कक्षा के साथ सबसे बेहतर ढंग से मेल खाती है?"
+    },
+    "options": {
+      "A": {
+        "en": "Grouping slow learners into a separate section so they do not delay bright students",
+        "hi": "धीमी गति से सीखने वाले बच्चों को अलग अनुभाग में रखना ताकि वे मेधावी छात्रों को पीछे न करें"
+      },
+      "B": {
+        "en": "Adapting teaching aids, seating, and assessment modes to accommodate diverse learning needs together",
+        "hi": "विविध अधिगम आवश्यकताओं को एक साथ समायोजित करने के लिए शिक्षण सामग्री, बैठने की व्यवस्था और मूल्यांकन विधियों में अनुकूलन करना"
+      },
+      "C": {
+        "en": "Applying identical timed written tests to all learners to ensure strict uniformity",
+        "hi": "कठोर एकरूपता सुनिश्चित करने के लिए सभी शिक्षार्थियों पर समान समयबद्ध लिखित परीक्षण लागू करना"
+      },
+      "D": {
+        "en": "Exempting children with mild visual impairment from all classroom participation",
+        "hi": "हल्की दृष्टिबाधिता वाले बच्चों को कक्षा की सभी गतिविधियों से मुक्त रखना"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Inclusive education adapts the school environment, pedagogy, and assessment to educate all children together regardless of physical, cognitive, or social differences.",
+      "hi": "समावेशी शिक्षा शारीरिक, संज्ञानात्मक या सामाजिक भिन्नताओं की परवाह किए बिना सभी बच्चों को एक साथ शिक्षित करने के लिए विद्यालयी वातावरण, शिक्षणशास्त्र और मूल्यांकन को अनुकूलित करती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-011",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "During the micro-teaching cycle (Indian model as standardized by NCERT), what is the total standard duration of one complete cycle comprising Teach, Feedback, Re-plan, Re-teach, and Re-feedback?",
+      "hi": "सूक्ष्म-शिक्षण चक्र (NCERT द्वारा मानकीकृत भारतीय प्रतिमान) के दौरान शिक्षण, प्रतिपुष्टि, पुनः पाठ-योजना, पुनः शिक्षण और पुनः प्रतिपुष्टि से युक्त एक पूर्ण चक्र की कुल मानक अवधि कितनी होती है?"
+    },
+    "options": {
+      "A": {
+        "en": "24 minutes",
+        "hi": "24 मिनट"
+      },
+      "B": {
+        "en": "30 minutes",
+        "hi": "30 मिनट"
+      },
+      "C": {
+        "en": "36 minutes",
+        "hi": "36 मिनट"
+      },
+      "D": {
+        "en": "45 minutes",
+        "hi": "45 मिनट"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "In the NCERT Indian model of micro-teaching, the standard 36-minute cycle consists of Teach (6 min) + Feedback (6 min) + Re-plan (12 min) + Re-teach (6 min) + Re-feedback (6 min).",
+      "hi": "सूक्ष्म-शिक्षण के NCERT भारतीय प्रतिमान में मानक 36 मिनट के चक्र में शिक्षण (6 मिनट) + प्रतिपुष्टि (6 मिनट) + पुनः नियोजन (12 मिनट) + पुनः शिक्षण (6 मिनट) + पुनः प्रतिपुष्टि (6 मिनट) शामिल होते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-012",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "A 10-year-old child obtains a Mental Age (MA) of 12 years on a standardized intelligence test. Using William Stern and Lewis Terman's formula, what is the child's Intelligence Quotient (IQ) and classification?",
+      "hi": "एक 10 वर्षीय बालक मानकीकृत बुद्धि परीक्षण पर 12 वर्ष की मानसिक आयु (MA) प्राप्त करता है। विलियम स्टर्न और लुईस टर्मन के सूत्र का उपयोग करते हुए, बालक की बुद्धि-लब्धि (IQ) और वर्गीकरण क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "IQ = 120; Superior Intelligence",
+        "hi": "IQ = 120; प्रखर/श्रेष्ठ बुद्धि"
+      },
+      "B": {
+        "en": "IQ = 83.3; Dull Normal",
+        "hi": "IQ = 83.3; मंद सामान्य बुद्धि"
+      },
+      "C": {
+        "en": "IQ = 110; Average Intelligence",
+        "hi": "IQ = 110; औसत बुद्धि"
+      },
+      "D": {
+        "en": "IQ = 140; Genius",
+        "hi": "IQ = 140; प्रतिभाशाली"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "IQ = (MA / CA) × 100 = (12 / 10) × 100 = 120, which falls in the Superior (120–129) range in Terman's classification.",
+      "hi": "IQ = (मानसिक आयु / वास्तविक आयु) × 100 = (12 / 10) × 100 = 120, जो टर्मन के वर्गीकरण में प्रखर/श्रेष्ठ बुद्धि (120–129) की श्रेणी में आता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-013",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which of the following is an example of Intrinsic Motivation in a Class 5 learner?",
+      "hi": "कक्षा 5 के शिक्षार्थी में निम्नलिखित में से कौन-सा आंतरिक अभिप्रेरणा (Intrinsic Motivation) का उदाहरण है?"
+    },
+    "options": {
+      "A": {
+        "en": "Completing a science scrapbook to win a gold star badge from the principal",
+        "hi": "प्रधानाचार्य से गोल्ड स्टार बैज जीतने के लिए विज्ञान स्क्रैपबुक पूरा करना"
+      },
+      "B": {
+        "en": "Solving extra puzzle worksheets because figuring out patterns feels enjoyable and satisfying",
+        "hi": "अतिरिक्त पहेली कार्यपत्रक हल करना क्योंकि पैटर्न सुलझाना आनंददायक और संतोषजनक लगता है"
+      },
+      "C": {
+        "en": "Memorizing multiplication tables solely to avoid staying back after school",
+        "hi": "केवल स्कूल के बाद रुकने से बचने के लिए पहाड़े याद करना"
+      },
+      "D": {
+        "en": "Participating in an art competition only for the cash prize",
+        "hi": "केवल नकद पुरस्कार के लिए कला प्रतियोगिता में भाग लेना"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Intrinsic motivation arises from internal curiosity, personal enjoyment, and mastery satisfaction rather than external rewards or fear of punishment.",
+      "hi": "आंतरिक अभिप्रेरणा बाह्य पुरस्कारों या दंड के भय के बजाय आंतरिक जिज्ञासा, व्यक्तिगत आनंद और दक्षता की संतुष्टि से उत्पन्न होती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-014",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Assertion (A): In Albert Bandura's Social Learning Theory, a child can acquire a new behavior simply by observing a model without immediately performing the behavior or receiving direct reinforcement.\nReason (R): Bandura distinguished between the acquisition of a behavioral response (governed by attention and retention) and its overt performance (influenced by vicarious reinforcement and motivation).\nChoose the correct option:",
+      "hi": "अभिकथन (A): अल्बर्ट बंडूरा के सामाजिक अधिगम सिद्धांत में, एक बच्चा बिना तुरंत व्यवहार किए या प्रत्यक्ष पुनर्बलन प्राप्त किए केवल एक प्रतिरूप (मॉडल) का अवलोकन करके नया व्यवहार सीख सकता है।\nकारण (R): बंडूरा ने व्यवहारिक अनुक्रिया के अर्जन (जो अवधान और धारण द्वारा नियंत्रित होता है) तथा उसके बाह्य निष्पादन (जो परोक्ष पुनर्बलन और अभिप्रेरणा से प्रभावित होता है) के बीच अंतर स्पष्ट किया।\nसही विकल्प चुनिए:"
+    },
+    "options": {
+      "A": {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "hi": "(A) और (R) दोनों सत्य हैं, और (R) (A) की सही व्याख्या है।"
+      },
+      "B": {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "hi": "(A) और (R) दोनों सत्य हैं, किंतु (R) (A) की सही व्याख्या नहीं है।"
+      },
+      "C": {
+        "en": "(A) is true, but (R) is false.",
+        "hi": "(A) सत्य है, किंतु (R) असत्य है।"
+      },
+      "D": {
+        "en": "(A) is false, but (R) is true.",
+        "hi": "(A) असत्य है, किंतु (R) सत्य है।"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Bandura's classic Bobo doll experiments proved latent/observational acquisition occurs via attention and retention, while reproduction and motivation govern whether the child actually performs it.",
+      "hi": "बंडूरा के प्रसिद्ध बोबो डॉल प्रयोगों ने सिद्ध किया कि अवलोकनात्मक अर्जन अवधान और धारण के माध्यम से होता है, जबकि पुनरुत्पादन और अभिप्रेरणा यह निर्धारित करते हैं कि बच्चा उसका प्रत्यक्ष प्रदर्शन करेगा या नहीं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-015",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "According to National Curriculum Framework (NCF) 2005, the primary role of a teacher in a constructivist classroom is that of a:",
+      "hi": "राष्ट्रीय पाठ्यचर्या की रूपरेखा (NCF) 2005 के अनुसार, रचनावादी कक्षा में शिक्षक की प्राथमिक भूमिका क्या होती है?"
+    },
+    "options": {
+      "A": {
+        "en": "Strict disciplinarian who enforces silence",
+        "hi": "कठोर अनुशासक जो मौन बनाए रखता है"
+      },
+      "B": {
+        "en": "Facilitator who guides learners to construct their own knowledge",
+        "hi": "सुगमकर्ता (फैसिलिटेटर) जो शिक्षार्थियों को स्वयं ज्ञान का निर्माण करने में मार्गदर्शन देता है"
+      },
+      "C": {
+        "en": "Sole authority who dictates textbook answers for memorization",
+        "hi": "एकमात्र प्राधिकारी जो कंठस्थ करने हेतु पाठ्यपुस्तक के उत्तर लिखवाता है"
+      },
+      "D": {
+        "en": "Evaluator focused exclusively on summative rankings",
+        "hi": "केवल योगात्मक रैंकिंग पर केंद्रित मूल्यांकनकर्ता"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "NCF-2005 shifts pedagogy from rote transmission to child-centered constructivism where the teacher acts as a facilitator.",
+      "hi": "NCF-2005 शिक्षण को रटंत प्रणाली से हटाकर बाल-केंद्रित रचनावाद की ओर ले जाता है, जहाँ शिक्षक एक सुगमकर्ता के रूप में कार्य करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-016",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which defensive mechanism is operating when a student who fails a mathematics test blames the teacher's handwriting on the board and claims 'nobody uses algebra in real life anyway'?",
+      "hi": "जब गणित की परीक्षा में अनुत्तीर्ण होने वाला एक छात्र श्यामपट्ट पर शिक्षक की लिखावट को दोष देता है और दावा करता है कि 'वैसे भी वास्तविक जीवन में कोई बीजगणित का उपयोग नहीं करता', तो कौन-सी रक्षा युक्ति कार्य कर रही है?"
+    },
+    "options": {
+      "A": {
+        "en": "Sublimation",
+        "hi": "उदात्तीकरण"
+      },
+      "B": {
+        "en": "Rationalization",
+        "hi": "युक्तिकरण (तर्कसंगतीकरण)"
+      },
+      "C": {
+        "en": "Regression",
+        "hi": "प्रतिगमन"
+      },
+      "D": {
+        "en": "Projection",
+        "hi": "प्रक्षेपण"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Rationalization involves inventing socially acceptable, plausible excuses to justify failure or protect self-esteem ('sour grapes' attitude).",
+      "hi": "युक्तिकरण में असफलता को उचित ठहराने या आत्म-सम्मान की रक्षा करने के लिए सामाजिक रूप से स्वीकार्य बहाने गढ़ना शामिल है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-017",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Examine the following characteristics of Divergent Thinking (J.P. Guilford):\nI. Fluency — generating a large number of ideas or responses.\nII. Flexibility — shifting across different categories or perspectives.\nIII. Originality — producing statistically rare or novel ideas.\nIV. Elaboration — narrowing down options to a single textbook answer.\nWhich combination accurately describes Guilford's components of creativity?",
+      "hi": "अपसारी चिंतन (जे.पी. गिलफोर्ड) की निम्नलिखित विशेषताओं का परीक्षण कीजिए:\nI. प्रवाह (Fluency) — बड़ी संख्या में विचार या अनुक्रियाएँ उत्पन्न करना।\nII. लचीलापन (Flexibility) — विभिन्न श्रेणियों या दृष्टिकोणों में बदलाव करना।\nIII. मौलिकता (Originality) — सांख्यिकीय रूप से दुर्लभ या नवीन विचार प्रस्तुत करना।\nIV. विस्तारण (Elaboration) — विकल्पों को समेटकर एक ही पाठ्यपुस्तकीय उत्तर तक सीमित करना।\nकौन-सा संयोजन गिलफोर्ड के सृजनात्मकता घटकों का सटीक वर्णन करता है?"
+    },
+    "options": {
+      "A": {
+        "en": "I, II and III only",
+        "hi": "केवल I, II और III"
+      },
+      "B": {
+        "en": "I, II and IV only",
+        "hi": "केवल I, II और IV"
+      },
+      "C": {
+        "en": "II, III and IV only",
+        "hi": "केवल II, III और IV"
+      },
+      "D": {
+        "en": "I, II, III and IV",
+        "hi": "I, II, III और IV"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Fluency, Flexibility, and Originality are genuine dimensions of Guilford's divergent thinking; Elaboration means adding rich detail to an idea, whereas narrowing to one answer defines convergent thinking.",
+      "hi": "प्रवाह, लचीलापन और मौलिकता गिलफोर्ड के अपसारी चिंतन के वास्तविक आयाम हैं; विस्तारण का अर्थ विचार में सूक्ष्म विवरण जोड़ना है, जबकि एक उत्तर तक सीमित करना अभिसारी चिंतन को परिभाषित करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-018",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Who propounded the 'Trial and Error' theory of learning?",
+      "hi": "अधिगम के 'प्रयत्न एवं भूल' (Trial and Error) सिद्धांत का प्रतिपादन किसने किया?"
+    },
+    "options": {
+      "A": {
+        "en": "E.L. Thorndike",
+        "hi": "ई.एल. थॉर्नडाइक"
+      },
+      "B": {
+        "en": "Kurt Lewin",
+        "hi": "कर्ट लेविन"
+      },
+      "C": {
+        "en": "Jerome Bruner",
+        "hi": "जेरोम ब्रूनर"
+      },
+      "D": {
+        "en": "Carl Rogers",
+        "hi": "कार्ल रोजर्स"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Edward Lee Thorndike formulated the Trial and Error (Connectionism) theory of learning along with primary laws of readiness, exercise, and effect.",
+      "hi": "एडवर्ड ली थॉर्नडाइक ने तत्परता, अभ्यास और प्रभाव के मुख्य नियमों के साथ अधिगम के प्रयत्न एवं भूल (संबंधवाद) सिद्धांत का प्रतिपादन किया।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-019",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In Carl Jung's personality typology, a person who is reflective, prefers solitary reading or deep one-on-one conversations, and recharges energy internally is classified as an:",
+      "hi": "कार्ल जुंग के व्यक्तित्व वर्गीकरण में, जो व्यक्ति चिंतनशील होता है, एकांत पठन या गहन व्यक्तिगत संवाद पसंद करता है, और आंतरिक रूप से ऊर्जा प्राप्त करता है, उसे किस रूप में वर्गीकृत किया जाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Extrovert",
+        "hi": "बहिर्मुखी"
+      },
+      "B": {
+        "en": "Introvert",
+        "hi": "अंतर्मुखी"
+      },
+      "C": {
+        "en": "Choleric type",
+        "hi": "पित्तप्रधान प्रकार"
+      },
+      "D": {
+        "en": "Endomorph",
+        "hi": "एंडोमॉर्फ"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Carl Jung introduced the Introvert–Extrovert dimension; introverts orient psychic energy inward toward thoughts and reflection.",
+      "hi": "कार्ल जुंग ने अंतर्मुखी-बहिर्मुखी आयाम प्रस्तुत किया; अंतर्मुखी व्यक्ति अपनी मानसिक ऊर्जा को विचारों और आत्म-चिंतन की ओर केंद्रित रखते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-020",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "When prior training in riding a bicycle helps a learner balance faster while learning to ride a scooter, this phenomenon is called:",
+      "hi": "जब साइकिल चलाने का पूर्व प्रशिक्षण शिक्षार्थी को स्कूटर चलाना सीखते समय तेजी से संतुलन बनाने में सहायता करता है, तो इस घटना को कहा जाता है:"
+    },
+    "options": {
+      "A": {
+        "en": "Negative transfer of learning",
+        "hi": "अधिगम का नकारात्मक स्थानांतरण"
+      },
+      "B": {
+        "en": "Positive transfer of learning",
+        "hi": "अधिगम का सकारात्मक स्थानांतरण"
+      },
+      "C": {
+        "en": "Zero transfer of learning",
+        "hi": "अधिगम का शून्य स्थानांतरण"
+      },
+      "D": {
+        "en": "Bilateral transfer only",
+        "hi": "केवल द्विपार्श्विक स्थानांतरण"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Positive transfer occurs when learning or skill acquired in one situation facilitates learning in a subsequent situation.",
+      "hi": "सकारात्मक स्थानांतरण तब होता है जब एक परिस्थिति में अर्जित कौशल या अधिगम अगली परिस्थिति में सीखने को सुगम बनाता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-021",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which psychologist emphasized 'Discovery Learning' and proposed the Enactive, Iconic, and Symbolic modes of cognitive representation?",
+      "hi": "किस मनोवैज्ञानिक ने 'खोज अधिगम' (Discovery Learning) पर बल दिया और संज्ञानात्मक प्रतिनिधित्व के क्रियात्मक, प्रतिबिंबात्मक तथा संकेतात्मक रूपों का प्रस्ताव रखा?"
+    },
+    "options": {
+      "A": {
+        "en": "Jerome Bruner",
+        "hi": "जेरोम ब्रूनर"
+      },
+      "B": {
+        "en": "Sigmund Freud",
+        "hi": "सिगमंड फ्रायड"
+      },
+      "C": {
+        "en": "Clark Hull",
+        "hi": "क्लार्क हल"
+      },
+      "D": {
+        "en": "E.C. Tolman",
+        "hi": "ई.सी. टोलमैन"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Jerome Bruner proposed Discovery Learning, the Spiral Curriculum, and three modes of representation: Enactive, Iconic, and Symbolic.",
+      "hi": "जेरोम ब्रूनर ने खोज अधिगम, सर्पिल पाठ्यचर्या (Spiral Curriculum) और प्रतिनिधित्व के तीन रूपों—क्रियात्मक, प्रतिबिंबात्मक एवं संकेतात्मक—का प्रतिपादन किया।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-022",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Read the classroom situation carefully:\nMs. Kavita notices a sudden plateau in her Class 4 students' handwriting speed and accuracy after three weeks of continuous drills. Instead of increasing repetitive homework, she changes the activity to peer-reviewed story postcards and adjusts grip posture.\nWhich set of psychological concepts best explains both the problem and her intervention?\n1. Learning Plateau caused by monotony and fatigue\n2. Change in instructional method to overcome plateau\n3. Classical extinction of motor habits\nSelect the correct code:",
+      "hi": "कक्षा की परिस्थिति को ध्यानपूर्वक पढ़िए:\nसुश्री कविता देखती हैं कि तीन सप्ताह के निरंतर अभ्यास के बाद कक्षा 4 के छात्रों की हस्तलेखन गति और शुद्धता में अचानक पठार (स्थिरता) आ गया है। दोहराव वाला गृहकार्य बढ़ाने के बजाय, वह गतिविधि को सहपाठी-समीक्षित कहानी पोस्टकार्ड में बदल देती हैं और कलम पकड़ने की मुद्रा में सुधार कराती हैं।\nमनोवैज्ञानिक अवधारणाओं का कौन-सा समूह समस्या और उनके हस्तक्षेप दोनों की सर्वश्रेष्ठ व्याख्या करता है?\n1. एकरसता और थकान के कारण उत्पन्न अधिगम पठार\n2. पठार को दूर करने हेतु शिक्षण विधि में परिवर्तन\n3. गत्यात्मक आदतों का शास्त्रीय विलोपन\nसही कूट चुनिए:"
+    },
+    "options": {
+      "A": {
+        "en": "1 and 2 only",
+        "hi": "केवल 1 और 2"
+      },
+      "B": {
+        "en": "2 and 3 only",
+        "hi": "केवल 2 और 3"
+      },
+      "C": {
+        "en": "1 and 3 only",
+        "hi": "केवल 1 और 3"
+      },
+      "D": {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "A learning plateau represents a flat period of zero apparent progress often triggered by fatigue, monotony, or faulty technique, and is overcome by varying methods and correcting posture/technique.",
+      "hi": "अधिगम पठार शून्य प्रत्यक्ष प्रगति की स्थिर अवधि को दर्शाता है जो प्रायः थकान, एकरसता या दोषपूर्ण तकनीक से उत्पन्न होती है, और इसे शिक्षण विधि बदलने तथा तकनीक सुधारने से दूर किया जाता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-023",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the primary purpose of Formative Assessment in primary classes?",
+      "hi": "प्राथमिक कक्षाओं में रचनात्मक आकलन (Formative Assessment) का प्राथमिक उद्देश्य क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "Ranking students from first to last at the end of the academic session",
+        "hi": "शैक्षणिक सत्र के अंत में छात्रों को प्रथम से अंतिम स्थान तक रैंक देना"
+      },
+      "B": {
+        "en": "Monitoring ongoing learning progress to provide timely feedback and remedial support",
+        "hi": "समय पर प्रतिपुष्टि और उपचारात्मक सहयोग प्रदान करने हेतु निरंतर अधिगम प्रगति की निगरानी करना"
+      },
+      "C": {
+        "en": "Determining promotion or detention of students in Class 5",
+        "hi": "कक्षा 5 में छात्रों की पदोन्नति या अवरोधन निर्धारित करना"
+      },
+      "D": {
+        "en": "Comparing schools across districts for administrative inspection",
+        "hi": "प्रशासनिक निरीक्षण हेतु जिलों के विद्यालयों की तुलना करना"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Formative assessment is 'Assessment for Learning' conducted during instruction to diagnose gaps and guide teaching-learning adjustments.",
+      "hi": "रचनात्मक आकलन 'अधिगम के लिए आकलन' है जो शिक्षण के दौरान कमियों का निदान करने और शिक्षण-अधिगम में सुधार लाने हेतु किया जाता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-024",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "According to Abraham Maslow's Hierarchy of Needs, which category of needs must generally be satisfied before a child can fully focus on Esteem and Self-Actualization needs in school?",
+      "hi": "अब्राहम मास्लो के आवश्यकता पदानुक्रम सिद्धांत के अनुसार, विद्यालय में बच्चे के सम्मान और आत्म-सिद्धि की आवश्यकताओं पर पूरी तरह ध्यान केंद्रित करने से पहले सामान्यतः किस श्रेणी की आवश्यकताओं की पूर्ति आवश्यक है?"
+    },
+    "options": {
+      "A": {
+        "en": "Aesthetic and Transcendence needs",
+        "hi": "सौंदर्यपरक एवं परा-आत्मिक आवश्यकताएँ"
+      },
+      "B": {
+        "en": "Physiological and Safety needs",
+        "hi": "शारीरिक एवं सुरक्षा संबंधी आवश्यकताएँ"
+      },
+      "C": {
+        "en": "Cognitive curiosity needs only",
+        "hi": "केवल संज्ञानात्मक जिज्ञासा आवश्यकताएँ"
+      },
+      "D": {
+        "en": "Meta-motivational needs",
+        "hi": "अधि-अभिप्रेरणात्मक आवश्यकताएँ"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "In Maslow's pyramid, foundational deficiency needs—Physiological (food, water, rest) and Safety (physical and emotional security)—precede belongingness, esteem, and self-actualization.",
+      "hi": "मास्लो के पिरामिड में आधारभूत अभाव आवश्यकताएँ—शारीरिक (भोजन, जल, विश्राम) और सुरक्षा (शारीरिक एवं भावनात्मक सुरक्षा)—संबद्धता, सम्मान और आत्म-सिद्धि से पहले आती हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-025",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Compare Piaget's and Vygotsky's views on 'Private Speech' (a child talking aloud to themselves while solving a puzzle):\nI. Piaget termed it 'egocentric speech' and considered it a sign of cognitive immaturity that fades as socialized speech develops.\nII. Vygotsky viewed it as self-directed verbal thought essential for self-regulation and planning, which later internalizes into inner speech.\nIII. Both theorists agreed that teachers should strictly forbid private speech in primary classrooms.\nWhich of the above statements are valid?",
+      "hi": "'निजी वाक्' (पहेली हल करते समय बच्चे का स्वयं से जोर-जोर से बात करना) पर पियाजे और वायगोत्स्की के दृष्टिकोणों की तुलना कीजिए:\nI. पियाजे ने इसे 'अहंकेंद्रित वाक्' कहा और इसे संज्ञानात्मक अपरिपक्वता का संकेत माना जो सामाजिक वाक् विकसित होने पर समाप्त हो जाता है।\nII. वायगोत्स्की ने इसे आत्म-नियमन और नियोजन के लिए आवश्यक स्व-निर्देशित मौखिक चिंतन माना, जो बाद में आंतरिक वाक् में अंतर्निहित हो जाता है।\nIII. दोनों सिद्धांतकार इस बात पर सहमत थे कि शिक्षकों को प्राथमिक कक्षाओं में निजी वाक् पर सख्ती से रोक लगानी चाहिए।\nउपर्युक्त में से कौन-से कथन मान्य हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Piaget viewed self-talk as egocentric and diminishing with age, whereas Vygotsky saw private speech as vital cognitive scaffolding for self-regulation. Vygotsky encouraged rather than forbade it.",
+      "hi": "पियाजे ने आत्म-वार्ता को अहंकेंद्रित और आयु के साथ घटने वाला माना, जबकि वायगोत्स्की ने निजी वाक् को आत्म-नियमन हेतु महत्वपूर्ण संज्ञानात्मक उपकरण माना और इसे प्रोत्साहित किया।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-026",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which of the following is a projective technique of personality assessment?",
+      "hi": "निम्नलिखित में से कौन-सी व्यक्तित्व आकलन की एक प्रक्षेपी (Projective) तकनीक है?"
+    },
+    "options": {
+      "A": {
+        "en": "Rorschach Inkblot Test",
+        "hi": "रोर्शा स्याही-धब्बा परीक्षण"
+      },
+      "B": {
+        "en": "Minnesota Multiphasic Personality Inventory (MMPI)",
+        "hi": "मिनेसोटा मल्टीफैजिक पर्सनैलिटी इन्वेंटरी (MMPI)"
+      },
+      "C": {
+        "en": "Classroom observation checklist",
+        "hi": "कक्षा अवलोकन चेकलिस्ट"
+      },
+      "D": {
+        "en": "Biographical interview",
+        "hi": "जीवनीपरक साक्षात्कार"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "The Rorschach Inkblot Test (developed by Hermann Rorschach) presents ambiguous inkblots onto which individuals project unconscious thoughts and personality traits.",
+      "hi": "रोर्शा स्याही-धब्बा परीक्षण (हर्मन रोर्शा द्वारा विकसित) अस्पष्ट स्याही के धब्बे प्रस्तुत करता है जिन पर व्यक्ति अपने अचेतन विचारों और व्यक्तित्व गुणों को प्रक्षेपित करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-027",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "Who is regarded as the father of the 'Kindergarten' system of early childhood education?",
+      "hi": "प्रारंभिक बाल्यावस्था शिक्षा की 'किंडरगार्टन' प्रणाली का जनक किसे माना जाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Friedrich Froebel",
+        "hi": "फ्रेडरिक फ्रोबेल"
+      },
+      "B": {
+        "en": "Maria Montessori",
+        "hi": "मारिया मोंटेसरी"
+      },
+      "C": {
+        "en": "John Dewey",
+        "hi": "जॉन डीवी"
+      },
+      "D": {
+        "en": "Johann Herbart",
+        "hi": "जोहान हरबार्ट"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "German pedagogue Friedrich Froebel founded the Kindergarten ('children's garden') method emphasizing play, gifts, and creative self-activity.",
+      "hi": "जर्मन शिक्षाशास्त्री फ्रेडरिक फ्रोबेल ने खेल, उपहारों और रचनात्मक स्व-गतिविधि पर बल देने वाली किंडरगार्टन ('बच्चों का बगीचा') प्रणाली की स्थापना की।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-028",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Teaching Maxim) with List-II (Classroom Application):\nList-I:\n1. Known to Unknown\n2. Concrete to Abstract\n3. Whole to Part\n4. Particular to General\nList-II:\na. Showing real seasonal fruits before introducing the botanical concept of seeds\nb. Presenting a complete tree first before analyzing roots, stem, and leaves\nc. Observing several specific triangles whose angles sum to 180° before stating the angle-sum theorem\nd. Linking local market transactions to formal profit-and-loss formulas",
+      "hi": "सूची-I (शिक्षण सूत्र) को सूची-II (कक्षा अनुप्रयोग) से सुमेलित कीजिए:\nसूची-I:\n1. ज्ञात से अज्ञात की ओर\n2. मूर्त से अमूर्त की ओर\n3. पूर्ण से अंश की ओर\n4. विशिष्ट से सामान्य की ओर\nसूची-II:\na. बीज की वनस्पति अवधारणा से पहले वास्तविक मौसमी फल दिखाना\nb. जड़, तना और पत्तियों का विश्लेषण करने से पहले पूरा वृक्ष दिखाना\nc. कोण-योग प्रमेय बताने से पहले कई विशिष्ट त्रिभुजों के कोणों का योग 180° होना देखना\nd. स्थानीय बाजार के लेन-देन को औपचारिक लाभ-हानि सूत्रों से जोड़ना"
+    },
+    "options": {
+      "A": {
+        "en": "1-d, 2-a, 3-b, 4-c",
+        "hi": "1-d, 2-a, 3-b, 4-c"
+      },
+      "B": {
+        "en": "1-a, 2-d, 3-b, 4-c",
+        "hi": "1-a, 2-d, 3-b, 4-c"
+      },
+      "C": {
+        "en": "1-d, 2-b, 3-a, 4-c",
+        "hi": "1-d, 2-b, 3-a, 4-c"
+      },
+      "D": {
+        "en": "1-c, 2-a, 3-b, 4-d",
+        "hi": "1-c, 2-a, 3-b, 4-d"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Known to Unknown connects familiar market experience to formulas (1-d); Concrete to Abstract uses tangible fruits (2-a); Whole to Part shows the whole tree first (3-b); Particular to General uses inductive examples (4-c).",
+      "hi": "ज्ञात से अज्ञात परिचित बाजार अनुभव को सूत्रों से जोड़ता है (1-d); मूर्त से अमूर्त वास्तविक फलों का उपयोग करता है (2-a); पूर्ण से अंश पहले पूरा वृक्ष दिखाता है (3-b); विशिष्ट से सामान्य आगमनात्मक उदाहरणों से नियम निकालता है (4-c)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-029",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "medium",
+    "question": {
+      "en": "In William Kilpatrick's Project Method of teaching, what is the correct sequence of steps?",
+      "hi": "विलियम किलपैट्रिक की शिक्षण की प्रायोजना (प्रोजेक्ट) विधि में चरणों का सही क्रम क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "Providing situation -> Choosing & purposing -> Planning -> Executing -> Evaluating -> Recording",
+        "hi": "परिस्थिति प्रदान करना -> चयन एवं उद्देश्य निर्धारण -> नियोजन -> क्रियान्वयन -> मूल्यांकन -> अभिलेखन"
+      },
+      "B": {
+        "en": "Evaluating -> Planning -> Providing situation -> Executing -> Recording -> Choosing",
+        "hi": "मूल्यांकन -> नियोजन -> परिस्थिति प्रदान करना -> क्रियान्वयन -> अभिलेखन -> चयन"
+      },
+      "C": {
+        "en": "Planning -> Executing -> Choosing -> Providing situation -> Recording -> Evaluating",
+        "hi": "नियोजन -> क्रियान्वयन -> चयन -> परिस्थिति प्रदान करना -> अभिलेखन -> मूल्यांकन"
+      },
+      "D": {
+        "en": "Recording -> Providing situation -> Planning -> Evaluating -> Executing -> Choosing",
+        "hi": "अभिलेखन -> परिस्थिति प्रदान करना -> नियोजन -> मूल्यांकन -> क्रियान्वयन -> चयन"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Kilpatrick's six-step Project Method proceeds logically: Providing a situation, Choosing and purposing, Planning, Executing, Evaluating, and Recording.",
+      "hi": "किलपैट्रिक की छह-चरणीय प्रायोजना विधि तार्किक क्रम में आगे बढ़ती है: परिस्थिति प्रदान करना, चयन एवं उद्देश्य निर्धारण, नियोजन, क्रियान्वयन, मूल्यांकन तथा अभिलेखन।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-030",
+    "category": "Child Development and Pedagogy",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which period of human development is commonly referred to by psychologists as the 'Gang Age' or 'Elementary School Age'?",
+      "hi": "मनोवैज्ञानिकों द्वारा मानव विकास की किस अवधि को सामान्यतः 'गैंग आयु' (टोली की आयु) या 'प्रारंभिक विद्यालय आयु' कहा जाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Infancy (0–2 years)",
+        "hi": "शैशवावस्था (0–2 वर्ष)"
+      },
+      "B": {
+        "en": "Early Childhood (2–6 years)",
+        "hi": "पूर्व बाल्यावस्था (2–6 वर्ष)"
+      },
+      "C": {
+        "en": "Later Childhood (6–12 years)",
+        "hi": "उत्तर बाल्यावस्था (6–12 वर्ष)"
+      },
+      "D": {
+        "en": "Adolescence (12–18 years)",
+        "hi": "किशोरावस्था (12–18 वर्ष)"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Later childhood (6–12 years) corresponds to primary schooling and strong peer-group ('gang') loyalty and cooperative play.",
+      "hi": "उत्तर बाल्यावस्था (6–12 वर्ष) प्राथमिक विद्यालयी शिक्षा तथा प्रबल समवयस्क समूह ('टोली') निष्ठा एवं सहकारी खेल से संबंधित है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-031",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "निम्नलिखित गद्यांश को पढ़कर प्रश्न संख्या 31 से 35 तक के उत्तर दीजिए:\n\n\"प्रकृति और मानव का संबंध अनादि काल से सह-अस्तित्व पर आधारित रहा है। जब तक मनुष्य ने प्रकृति को अपनी जननी मानकर उसका सम्मान किया, तब तक नदियाँ निर्मल रहीं, वन सघन रहे और ऋतुचक्र संतुलित बना रहा। किंतु आधुनिक युग की अंधी भौतिक लिप्सा ने उपभोग को ही विकास का पर्याय मान लिया है। वनों की अनियंत्रित कटाई, औद्योगिक अपशिष्टों का नदियों में विसर्जन और प्लास्टिक के अतिशय प्रयोग ने पारिस्थितिक संतुलन को गंभीर संकट में डाल दिया है। आज आवश्यकता इस बात की है कि हम 'सतत विकास' के मार्ग को अपनाएँ, जहाँ प्रगति के साथ-साथ भावी पीढ़ियों के लिए स्वच्छ वायु, जल और जैव विविधता सुरक्षित रह सके।\"\n\nगद्यांश के अनुसार, मानव और प्रकृति का प्राचीन संबंध किस पर आधारित था?",
+      "hi": "निम्नलिखित गद्यांश को पढ़कर प्रश्न संख्या 31 से 35 तक के उत्तर दीजिए:\n\n\"प्रकृति और मानव का संबंध अनादि काल से सह-अस्तित्व पर आधारित रहा है। जब तक मनुष्य ने प्रकृति को अपनी जननी मानकर उसका सम्मान किया, तब तक नदियाँ निर्मल रहीं, वन सघन रहे और ऋतुचक्र संतुलित बना रहा। किंतु आधुनिक युग की अंधी भौतिक लिप्सा ने उपभोग को ही विकास का पर्याय मान लिया है। वनों की अनियंत्रित कटाई, औद्योगिक अपशिष्टों का नदियों में विसर्जन और प्लास्टिक के अतिशय प्रयोग ने पारिस्थितिक संतुलन को गंभीर संकट में डाल दिया है। आज आवश्यकता इस बात की है कि हम 'सतत विकास' के मार्ग को अपनाएँ, जहाँ प्रगति के साथ-साथ भावी पीढ़ियों के लिए स्वच्छ वायु, जल और जैव विविधता सुरक्षित रह सके।\"\n\nगद्यांश के अनुसार, मानव और प्रकृति का प्राचीन संबंध किस पर आधारित था?"
+    },
+    "options": {
+      "A": {
+        "en": "अंधी भौतिक लिप्सा पर",
+        "hi": "अंधी भौतिक लिप्सा पर"
+      },
+      "B": {
+        "en": "सह-अस्तित्व और सम्मान पर",
+        "hi": "सह-अस्तित्व और सम्मान पर"
+      },
+      "C": {
+        "en": "औद्योगिक विस्तार पर",
+        "hi": "औद्योगिक विस्तार पर"
+      },
+      "D": {
+        "en": "उपभोगवादी संस्कृति पर",
+        "hi": "उपभोगवादी संस्कृति पर"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "गद्यांश की प्रथम पंक्ति में स्पष्ट है कि प्रकृति और मानव का संबंध अनादि काल से सह-अस्तित्व और सम्मान पर आधारित रहा है।",
+      "hi": "गद्यांश की प्रथम पंक्ति में स्पष्ट है कि प्रकृति और मानव का संबंध अनादि काल से सह-अस्तित्व और सम्मान पर आधारित रहा है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-032",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "गद्यांश में प्रयुक्त 'जननी' शब्द का उपयुक्त पर्यायवाची कौन-सा है?",
+      "hi": "गद्यांश में प्रयुक्त 'जननी' शब्द का उपयुक्त पर्यायवाची कौन-सा है?"
+    },
+    "options": {
+      "A": {
+        "en": "भगिनी",
+        "hi": "भगिनी"
+      },
+      "B": {
+        "en": "माता",
+        "hi": "माता"
+      },
+      "C": {
+        "en": "दुहिता",
+        "hi": "दुहिता"
+      },
+      "D": {
+        "en": "भार्या",
+        "hi": "भार्या"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'जननी' का अर्थ जन्म देने वाली अर्थात् 'माता' होता है। भगिनी (बहन), दुहिता (पुत्री) और भार्या (पत्नी) भिन्न अर्थ रखते हैं।",
+      "hi": "'जननी' का अर्थ जन्म देने वाली अर्थात् 'माता' होता है। भगिनी (बहन), दुहिता (पुत्री) और भार्या (पत्नी) भिन्न अर्थ रखते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-033",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'अनादि' शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?",
+      "hi": "'अनादि' शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?"
+    },
+    "options": {
+      "A": {
+        "en": "अ",
+        "hi": "अ"
+      },
+      "B": {
+        "en": "अन्",
+        "hi": "अन्"
+      },
+      "C": {
+        "en": "अना",
+        "hi": "अना"
+      },
+      "D": {
+        "en": "आदि",
+        "hi": "आदि"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'अनादि' का विच्छेद 'अन् + आदि' होता है, अतः इसमें 'अन्' उपसर्ग है।",
+      "hi": "'अनादि' का विच्छेद 'अन् + आदि' होता है, अतः इसमें 'अन्' उपसर्ग है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-034",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "गद्यांश के अनुसार आधुनिक युग ने किसे विकास का पर्याय मान लिया है?",
+      "hi": "गद्यांश के अनुसार आधुनिक युग ने किसे विकास का पर्याय मान लिया है?"
+    },
+    "options": {
+      "A": {
+        "en": "जैव विविधता संरक्षण को",
+        "hi": "जैव विविधता संरक्षण को"
+      },
+      "B": {
+        "en": "उपभोग को",
+        "hi": "उपभोग को"
+      },
+      "C": {
+        "en": "ऋतुचक्र संतुलन को",
+        "hi": "ऋतुचक्र संतुलन को"
+      },
+      "D": {
+        "en": "वृक्षारोपण को",
+        "hi": "वृक्षारोपण को"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "गद्यांश में उल्लेख है कि आधुनिक युग की अंधी भौतिक लिप्सा ने 'उपभोग' को ही विकास का पर्याय मान लिया है।",
+      "hi": "गद्यांश में उल्लेख है कि आधुनिक युग की अंधी भौतिक लिप्सा ने 'उपभोग' को ही विकास का पर्याय मान लिया है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-035",
+    "category": "Language I - Hindi",
+    "difficulty": "hard",
+    "question": {
+      "en": "गद्यांश में वर्णित 'सतत विकास' (Sustainable Development) का मुख्य आशय क्या है?",
+      "hi": "गद्यांश में वर्णित 'सतत विकास' (Sustainable Development) का मुख्य आशय क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "प्रकृति का दोहन रोककर समस्त औद्योगिक उत्पादन बंद कर देना",
+        "hi": "प्रकृति का दोहन रोककर समस्त औद्योगिक उत्पादन बंद कर देना"
+      },
+      "B": {
+        "en": "वर्तमान प्रगति के साथ-साथ भावी पीढ़ियों के लिए प्राकृतिक संसाधनों को सुरक्षित रखना",
+        "hi": "वर्तमान प्रगति के साथ-साथ भावी पीढ़ियों के लिए प्राकृतिक संसाधनों को सुरक्षित रखना"
+      },
+      "C": {
+        "en": "केवल शहरी क्षेत्रों में स्वच्छ वायु की व्यवस्था करना",
+        "hi": "केवल शहरी क्षेत्रों में स्वच्छ वायु की व्यवस्था करना"
+      },
+      "D": {
+        "en": "प्राचीन कृषि पद्धति पर पूर्णतः लौट जाना",
+        "hi": "प्राचीन कृषि पद्धति पर पूर्णतः लौट जाना"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "गद्यांश के अंतिम वाक्य के अनुसार सतत विकास का आशय प्रगति के साथ-साथ भावी पीढ़ियों के लिए स्वच्छ वायु, जल और जैव विविधता को सुरक्षित रखना है।",
+      "hi": "गद्यांश के अंतिम वाक्य के अनुसार सतत विकास का आशय प्रगति के साथ-साथ भावी पीढ़ियों के लिए स्वच्छ वायु, जल और जैव विविधता को सुरक्षित रखना है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-036",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "निम्नलिखित काव्यांश को पढ़कर प्रश्न संख्या 36 से 38 तक के उत्तर दीजिए:\n\n\"नर हो, न निराश करो मन को,\nकुछ काम करो, कुछ काम करो,\nजग में रह कर कुछ नाम करो।\nयह जन्म हुआ किस अर्थ अहो,\nसमझो जिसमें यह व्यर्थ न हो,\nकुछ तो उपयुक्त करो तन को,\nनर हो, न निराश करो मन को।\"\n\nउपर्युक्त पंक्तियों में कवि किस भाव को जाग्रत करने का संदेश दे रहा है?",
+      "hi": "निम्नलिखित काव्यांश को पढ़कर प्रश्न संख्या 36 से 38 तक के उत्तर दीजिए:\n\n\"नर हो, न निराश करो मन को,\nकुछ काम करो, कुछ काम करो,\nजग में रह कर कुछ नाम करो।\nयह जन्म हुआ किस अर्थ अहो,\nसमझो जिसमें यह व्यर्थ न हो,\nकुछ तो उपयुक्त करो तन को,\nनर हो, न निराश करो मन को।\"\n\nउपर्युक्त पंक्तियों में कवि किस भाव को जाग्रत करने का संदेश दे रहा है?"
+    },
+    "options": {
+      "A": {
+        "en": "वैराग्य और संन्यास",
+        "hi": "वैराग्य और संन्यास"
+      },
+      "B": {
+        "en": "कर्मशीलता और आशावाद",
+        "hi": "कर्मशीलता और आशावाद"
+      },
+      "C": {
+        "en": "भाग्यवादिता और आलस्य",
+        "hi": "भाग्यवादिता और आलस्य"
+      },
+      "D": {
+        "en": "क्रोध और प्रतिशोध",
+        "hi": "क्रोध और प्रतिशोध"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "कवि मनुष्य को निराशा त्यागकर कर्म करने और संसार में सार्थक पहचान बनाने की कर्मशील व आशावादी प्रेरणा दे रहा है।",
+      "hi": "कवि मनुष्य को निराशा त्यागकर कर्म करने और संसार में सार्थक पहचान बनाने की कर्मशील व आशावादी प्रेरणा दे रहा है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-037",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "पद्यांश में 'जग' शब्द का क्या अर्थ है?",
+      "hi": "पद्यांश में 'जग' शब्द का क्या अर्थ है?"
+    },
+    "options": {
+      "A": {
+        "en": "पात्र",
+        "hi": "पात्र"
+      },
+      "B": {
+        "en": "संसार",
+        "hi": "संसार"
+      },
+      "C": {
+        "en": "जागरण",
+        "hi": "जागरण"
+      },
+      "D": {
+        "en": "यज्ञ",
+        "hi": "यज्ञ"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "यहाँ 'जग' का अर्थ 'संसार' या 'विश्व' है।",
+      "hi": "यहाँ 'जग' का अर्थ 'संसार' या 'विश्व' है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-038",
+    "category": "Language I - Hindi",
+    "difficulty": "hard",
+    "question": {
+      "en": "'कुछ काम करो, कुछ काम करो' पंक्ति में किस अलंकार की छटा विद्यमान है?",
+      "hi": "'कुछ काम करो, कुछ काम करो' पंक्ति में किस अलंकार की छटा विद्यमान है?"
+    },
+    "options": {
+      "A": {
+        "en": "श्लेष अलंकार",
+        "hi": "श्लेष अलंकार"
+      },
+      "B": {
+        "en": "पुनरुक्ति प्रकाश अलंकार",
+        "hi": "पुनरुक्ति प्रकाश अलंकार"
+      },
+      "C": {
+        "en": "उत्प्रेक्षा अलंकार",
+        "hi": "उत्प्रेक्षा अलंकार"
+      },
+      "D": {
+        "en": "संदेह अलंकार",
+        "hi": "संदेह अलंकार"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "जब भाव को प्रभावी बनाने के लिए एक ही शब्द या वाक्यांश की समान अर्थ में आवृत्ति होती है, तो वहाँ 'पुनरुक्ति प्रकाश अलंकार' होता है।",
+      "hi": "जब भाव को प्रभावी बनाने के लिए एक ही शब्द या वाक्यांश की समान अर्थ में आवृत्ति होती है, तो वहाँ 'पुनरुक्ति प्रकाश अलंकार' होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-039",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "हिंदी वर्णमाला में 'त्' वर्ग के व्यंजनों का उच्चारण स्थान क्या है?",
+      "hi": "हिंदी वर्णमाला में 'त्' वर्ग के व्यंजनों का उच्चारण स्थान क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "कंठ",
+        "hi": "कंठ"
+      },
+      "B": {
+        "en": "तालु",
+        "hi": "तालु"
+      },
+      "C": {
+        "en": "मूर्धा",
+        "hi": "मूर्धा"
+      },
+      "D": {
+        "en": "दंत",
+        "hi": "दंत"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "'त, थ, द, ध, न' दंत्य व्यंजन हैं क्योंकि इनके उच्चारण में जिह्वा का अग्र भाग ऊपरी दाँतों को स्पर्श करता है।",
+      "hi": "'त, थ, द, ध, न' दंत्य व्यंजन हैं क्योंकि इनके उच्चारण में जिह्वा का अग्र भाग ऊपरी दाँतों को स्पर्श करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-040",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'सदैव' शब्द में कौन-सी संधि है?",
+      "hi": "'सदैव' शब्द में कौन-सी संधि है?"
+    },
+    "options": {
+      "A": {
+        "en": "गुण संधि",
+        "hi": "गुण संधि"
+      },
+      "B": {
+        "en": "वृद्धि संधि",
+        "hi": "वृद्धि संधि"
+      },
+      "C": {
+        "en": "यण संधि",
+        "hi": "यण संधि"
+      },
+      "D": {
+        "en": "अयादि संधि",
+        "hi": "अयादि संधि"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'सदा + एव = सदैव' में 'आ + ए = ऐ' होने के कारण वृद्धि स्वर संधि है।",
+      "hi": "'सदा + एव = सदैव' में 'आ + ए = ऐ' होने के कारण वृद्धि स्वर संधि है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-041",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'नीलकमल' शब्द में कौन-सा समास है?",
+      "hi": "'नीलकमल' शब्द में कौन-सा समास है?"
+    },
+    "options": {
+      "A": {
+        "en": "द्वंद्व समास",
+        "hi": "द्वंद्व समास"
+      },
+      "B": {
+        "en": "कर्मधारय समास",
+        "hi": "कर्मधारय समास"
+      },
+      "C": {
+        "en": "अव्ययीभाव समास",
+        "hi": "अव्ययीभाव समास"
+      },
+      "D": {
+        "en": "द्विगु समास",
+        "hi": "द्विगु समास"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'नीला है जो कमल'—यहाँ विशेषण-विशेष्य संबंध होने के कारण कर्मधारय समास है।",
+      "hi": "'नीला है जो कमल'—यहाँ विशेषण-विशेष्य संबंध होने के कारण कर्मधारय समास है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-042",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "निम्नलिखित में से कौन-सा शब्द 'तत्सम' है?",
+      "hi": "निम्नलिखित में से कौन-सा शब्द 'तत्सम' है?"
+    },
+    "options": {
+      "A": {
+        "en": "आग",
+        "hi": "आग"
+      },
+      "B": {
+        "en": "अग्नि",
+        "hi": "अग्नि"
+      },
+      "C": {
+        "en": "खेत",
+        "hi": "खेत"
+      },
+      "D": {
+        "en": "दाँत",
+        "hi": "दाँत"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'अग्नि' संस्कृत का मूल शब्द (तत्सम) है, जिसका तद्भव रूप 'आग' होता है।",
+      "hi": "'अग्नि' संस्कृत का मूल शब्द (तत्सम) है, जिसका तद्भव रूप 'आग' होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-043",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'कनक-कनक ते सौ गुनी, मादकता अधिकाय। वा खाए बौराय जग, या पाए बौराय।'—इस दोहे में कौन-सा अलंकार है?",
+      "hi": "'कनक-कनक ते सौ गुनी, मादकता अधिकाय। वा खाए बौराय जग, या पाए बौराय।'—इस दोहे में कौन-सा अलंकार है?"
+    },
+    "options": {
+      "A": {
+        "en": "यमक अलंकार",
+        "hi": "यमक अलंकार"
+      },
+      "B": {
+        "en": "उपमा अलंकार",
+        "hi": "उपमा अलंकार"
+      },
+      "C": {
+        "en": "रूपक अलंकार",
+        "hi": "रूपक अलंकार"
+      },
+      "D": {
+        "en": "अतिशयोक्ति अलंकार",
+        "hi": "अतिशयोक्ति अलंकार"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "यहाँ 'कनक' शब्द दो बार प्रयुक्त हुआ है और दोनों बार इसके भिन्न अर्थ (धतूरा तथा सोना) हैं, अतः यमक अलंकार है।",
+      "hi": "यहाँ 'कनक' शब्द दो बार प्रयुक्त हुआ है और दोनों बार इसके भिन्न अर्थ (धतूरा तथा सोना) हैं, अतः यमक अलंकार है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-044",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "रस सिद्धांत के अनुसार 'शांत रस' का स्थायी भाव क्या है?",
+      "hi": "रस सिद्धांत के अनुसार 'शांत रस' का स्थायी भाव क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "निर्वेद",
+        "hi": "निर्वेद"
+      },
+      "B": {
+        "en": "जुगुप्सा",
+        "hi": "जुगुप्सा"
+      },
+      "C": {
+        "en": "विस्मय",
+        "hi": "विस्मय"
+      },
+      "D": {
+        "en": "उत्साह",
+        "hi": "उत्साह"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "शांत रस का स्थायी भाव 'निर्वेद' (वैराग्य/शम) है। जुगुप्सा वीभत्स का, विस्मय अद्भुत का तथा उत्साह वीर रस का स्थायी भाव है।",
+      "hi": "शांत रस का स्थायी भाव 'निर्वेद' (वैराग्य/शम) है। जुगुप्सा वीभत्स का, विस्मय अद्भुत का तथा उत्साह वीर रस का स्थायी भाव है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-045",
+    "category": "Language I - Hindi",
+    "difficulty": "hard",
+    "question": {
+      "en": "दोहा छंद के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. यह एक अर्धसम मात्रिक छंद है।\nII. इसके पहले और तीसरे चरण में 13-13 मात्राएँ होती हैं।\nIII. इसके दूसरे और चौथे चरण में 11-11 मात्राएँ होती हैं।\nसही विकल्प का चयन कीजिए:",
+      "hi": "दोहा छंद के विषय में निम्नलिखित कथनों पर विचार कीजिए:\nI. यह एक अर्धसम मात्रिक छंद है।\nII. इसके पहले और तीसरे चरण में 13-13 मात्राएँ होती हैं।\nIII. इसके दूसरे और चौथे चरण में 11-11 मात्राएँ होती हैं।\nसही विकल्प का चयन कीजिए:"
+    },
+    "options": {
+      "A": {
+        "en": "केवल I और II",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "केवल II और III",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "केवल I और III",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II और III सभी",
+        "hi": "I, II और III सभी"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "दोहा अर्धसम मात्रिक छंद है जिसके विषम चरणों (प्रथम व तृतीय) में 13-13 तथा सम चरणों (द्वितीय व चतुर्थ) में 11-11 मात्राएँ होती हैं।",
+      "hi": "दोहा अर्धसम मात्रिक छंद है जिसके विषम चरणों (प्रथम व तृतीय) में 13-13 तथा सम चरणों (द्वितीय व चतुर्थ) में 11-11 मात्राएँ होती हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-046",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'जो ईश्वर में विश्वास रखता हो'—वाक्यांश के लिए एक सार्थक शब्द क्या होगा?",
+      "hi": "'जो ईश्वर में विश्वास रखता हो'—वाक्यांश के लिए एक सार्थक शब्द क्या होगा?"
+    },
+    "options": {
+      "A": {
+        "en": "नास्तिक",
+        "hi": "नास्तिक"
+      },
+      "B": {
+        "en": "आस्तिक",
+        "hi": "आस्तिक"
+      },
+      "C": {
+        "en": "आस्तिक्य",
+        "hi": "आस्तिक्य"
+      },
+      "D": {
+        "en": "निरीश्वरवादी",
+        "hi": "निरीश्वरवादी"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "ईश्वर में आस्था रखने वाले को 'आस्तिक' तथा न रखने वाले को 'नास्तिक' कहते हैं।",
+      "hi": "ईश्वर में आस्था रखने वाले को 'आस्तिक' तथा न रखने वाले को 'नास्तिक' कहते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-047",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "'अंधे की लकड़ी' मुहावरे का सही अर्थ क्या है?",
+      "hi": "'अंधे की लकड़ी' मुहावरे का सही अर्थ क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "बहुत कमजोर होना",
+        "hi": "बहुत कमजोर होना"
+      },
+      "B": {
+        "en": "एकमात्र सहारा होना",
+        "hi": "एकमात्र सहारा होना"
+      },
+      "C": {
+        "en": "रास्ता भटक जाना",
+        "hi": "रास्ता भटक जाना"
+      },
+      "D": {
+        "en": "मूर्ख व्यक्ति",
+        "hi": "मूर्ख व्यक्ति"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'अंधे की लकड़ी' मुहावरे का प्रचलित अर्थ 'एकमात्र सहारा होना' है।",
+      "hi": "'अंधे की लकड़ी' मुहावरे का प्रचलित अर्थ 'एकमात्र सहारा होना' है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-048",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "निम्नलिखित में से वर्तनी की दृष्टि से शुद्ध शब्द कौन-सा है?",
+      "hi": "निम्नलिखित में से वर्तनी की दृष्टि से शुद्ध शब्द कौन-सा है?"
+    },
+    "options": {
+      "A": {
+        "en": "कवयित्री",
+        "hi": "कवयित्री"
+      },
+      "B": {
+        "en": "कवियित्री",
+        "hi": "कवियित्री"
+      },
+      "C": {
+        "en": "कविइत्री",
+        "hi": "कविइत्री"
+      },
+      "D": {
+        "en": "कवयत्री",
+        "hi": "कवयत्री"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "वर्तनी की दृष्टि से 'कवयित्री' पूर्णतः शुद्ध रूप है।",
+      "hi": "वर्तनी की दृष्टि से 'कवयित्री' पूर्णतः शुद्ध रूप है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-049",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'उसने परिश्रम तो बहुत किया, किंतु सफलता नहीं मिली।'—रचना के आधार पर यह किस प्रकार का वाक्य है?",
+      "hi": "'उसने परिश्रम तो बहुत किया, किंतु सफलता नहीं मिली।'—रचना के आधार पर यह किस प्रकार का वाक्य है?"
+    },
+    "options": {
+      "A": {
+        "en": "सरल वाक्य",
+        "hi": "सरल वाक्य"
+      },
+      "B": {
+        "en": "संयुक्त वाक्य",
+        "hi": "संयुक्त वाक्य"
+      },
+      "C": {
+        "en": "मिश्र वाक्य",
+        "hi": "मिश्र वाक्य"
+      },
+      "D": {
+        "en": "आज्ञावाचक वाक्य",
+        "hi": "आज्ञावाचक वाक्य"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "दो स्वतंत्र उपवाक्य 'किंतु' समानाधिकरण योजक से जुड़े होने के कारण यह संयुक्त वाक्य है।",
+      "hi": "दो स्वतंत्र उपवाक्य 'किंतु' समानाधिकरण योजक से जुड़े होने के कारण यह संयुक्त वाक्य है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-050",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "'कामायनी' महाकाव्य के रचयिता कौन हैं?",
+      "hi": "'कामायनी' महाकाव्य के रचयिता कौन हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "सूर्यकांत त्रिपाठी 'निराला'",
+        "hi": "सूर्यकांत त्रिपाठी 'निराला'"
+      },
+      "B": {
+        "en": "जयशंकर प्रसाद",
+        "hi": "जयशंकर प्रसाद"
+      },
+      "C": {
+        "en": "महादेवी वर्मा",
+        "hi": "महादेवी वर्मा"
+      },
+      "D": {
+        "en": "सुमित्रानंदन पंत",
+        "hi": "सुमित्रानंदन पंत"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'कामायनी' छायावादी युग के प्रमुख कवि जयशंकर प्रसाद की कालजयी महाकाव्यात्मक कृति है।",
+      "hi": "'कामायनी' छायावादी युग के प्रमुख कवि जयशंकर प्रसाद की कालजयी महाकाव्यात्मक कृति है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-051",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "प्राथमिक स्तर पर भाषा शिक्षण का सर्वप्रमुख उद्देश्य क्या होना चाहिए?",
+      "hi": "प्राथमिक स्तर पर भाषा शिक्षण का सर्वप्रमुख उद्देश्य क्या होना चाहिए?"
+    },
+    "options": {
+      "A": {
+        "en": "व्याकरण के समस्त नियमों को कंठस्थ कराना",
+        "hi": "व्याकरण के समस्त नियमों को कंठस्थ कराना"
+      },
+      "B": {
+        "en": "विभिन्न संदर्भों में अपनी बात प्रभावी ढंग से कहने और समझने की क्षमता विकसित करना",
+        "hi": "विभिन्न संदर्भों में अपनी बात प्रभावी ढंग से कहने और समझने की क्षमता विकसित करना"
+      },
+      "C": {
+        "en": "केवल कठिन शब्दों का श्रुतलेख कराना",
+        "hi": "केवल कठिन शब्दों का श्रुतलेख कराना"
+      },
+      "D": {
+        "en": "साहित्यिक आलोचना की प्रवृत्ति विकसित करना",
+        "hi": "साहित्यिक आलोचना की प्रवृत्ति विकसित करना"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "प्राथमिक स्तर पर भाषा शिक्षण का मुख्य लक्ष्य बच्चों में संप्रेषण कौशल और विभिन्न संदर्भों में भाषा के सहज प्रयोग की दक्षता विकसित करना है।",
+      "hi": "प्राथमिक स्तर पर भाषा शिक्षण का मुख्य लक्ष्य बच्चों में संप्रेषण कौशल और विभिन्न संदर्भों में भाषा के सहज प्रयोग की दक्षता विकसित करना है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-052",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "भाषाई कौशलों (सुनना, बोलना, पढ़ना, लिखना) का स्वाभाविक मनोवैज्ञानिक क्रम क्या है?",
+      "hi": "भाषाई कौशलों (सुनना, बोलना, पढ़ना, लिखना) का स्वाभाविक मनोवैज्ञानिक क्रम क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "पढ़ना, लिखना, सुनना, बोलना",
+        "hi": "पढ़ना, लिखना, सुनना, बोलना"
+      },
+      "B": {
+        "en": "सुनना, बोलना, पढ़ना, लिखना",
+        "hi": "सुनना, बोलना, पढ़ना, लिखना"
+      },
+      "C": {
+        "en": "बोलना, सुनना, लिखना, पढ़ना",
+        "hi": "बोलना, सुनना, लिखना, पढ़ना"
+      },
+      "D": {
+        "en": "लिखना, पढ़ना, बोलना, सुनना",
+        "hi": "लिखना, पढ़ना, बोलना, सुनना"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "भाषा अर्जन का स्वाभाविक क्रम श्रवण (सुनना), वाचन (बोलना), पठन (पढ़ना) और लेखन (लिखना) है।",
+      "hi": "भाषा अर्जन का स्वाभाविक क्रम श्रवण (सुनना), वाचन (बोलना), पठन (पढ़ना) और लेखन (लिखना) है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-053",
+    "category": "Language I - Hindi",
+    "difficulty": "hard",
+    "question": {
+      "en": "सुमेलित कीजिए (सूची-I: विराम चिह्न व सूची-II: संकेत):\n1. हंसपद (त्रुटिबोधक)\n2. अर्धविराम\n3. योजक चिह्न\n4. विस्मयादिबोधक\nकूट:\na. (;)\nb. (^)\nc. (!)\nd. (-)",
+      "hi": "सुमेलित कीजिए (सूची-I: विराम चिह्न व सूची-II: संकेत):\n1. हंसपद (त्रुटिबोधक)\n2. अर्धविराम\n3. योजक चिह्न\n4. विस्मयादिबोधक\nकूट:\na. (;)\nb. (^)\nc. (!)\nd. (-)"
+    },
+    "options": {
+      "A": {
+        "en": "1-b, 2-a, 3-d, 4-c",
+        "hi": "1-b, 2-a, 3-d, 4-c"
+      },
+      "B": {
+        "en": "1-a, 2-b, 3-d, 4-c",
+        "hi": "1-a, 2-b, 3-d, 4-c"
+      },
+      "C": {
+        "en": "1-b, 2-d, 3-a, 4-c",
+        "hi": "1-b, 2-d, 3-a, 4-c"
+      },
+      "D": {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "हंसपद (^), अर्धविराम (;), योजक चिह्न (-) तथा विस्मयादिबोधक चिह्न (!) होता है।",
+      "hi": "हंसपद (^), अर्धविराम (;), योजक चिह्न (-) तथा विस्मयादिबोधक चिह्न (!) होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-054",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'घोड़ा तेज दौड़ता है।'—इस वाक्य में 'तेज' शब्द व्याकरण की दृष्टि से क्या है?",
+      "hi": "'घोड़ा तेज दौड़ता है।'—इस वाक्य में 'तेज' शब्द व्याकरण की दृष्टि से क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "विशेषण",
+        "hi": "विशेषण"
+      },
+      "B": {
+        "en": "क्रिया-विशेषण",
+        "hi": "क्रिया-विशेषण"
+      },
+      "C": {
+        "en": "सर्वनाम",
+        "hi": "सर्वनाम"
+      },
+      "D": {
+        "en": "संबंधबोधक",
+        "hi": "संबंधबोधक"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'तेज' शब्द 'दौड़ता है' क्रिया की रीति/विशेषता बता रहा है, अतः यह रीतिवाचक क्रिया-विशेषण है।",
+      "hi": "'तेज' शब्द 'दौड़ता है' क्रिया की रीति/विशेषता बता रहा है, अतः यह रीतिवाचक क्रिया-विशेषण है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-055",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "'आँख' का पर्यायवाची शब्द निम्नलिखित में से कौन-सा नहीं है?",
+      "hi": "'आँख' का पर्यायवाची शब्द निम्नलिखित में से कौन-सा नहीं है?"
+    },
+    "options": {
+      "A": {
+        "en": "चक्षु",
+        "hi": "चक्षु"
+      },
+      "B": {
+        "en": "लोचन",
+        "hi": "लोचन"
+      },
+      "C": {
+        "en": "अक्षि",
+        "hi": "अक्षि"
+      },
+      "D": {
+        "en": "वसन",
+        "hi": "वसन"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "चक्षु, लोचन और अक्षि 'आँख' के पर्यायवाची हैं, जबकि 'वसन' का अर्थ वस्त्र/कपड़ा होता है।",
+      "hi": "चक्षु, लोचन और अक्षि 'आँख' के पर्यायवाची हैं, जबकि 'वसन' का अर्थ वस्त्र/कपड़ा होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-056",
+    "category": "Language I - Hindi",
+    "difficulty": "hard",
+    "question": {
+      "en": "उपचारात्मक शिक्षण (Remedial Teaching) के संबंध में कौन-सा कथन सर्वाधिक उपयुक्त है?",
+      "hi": "उपचारात्मक शिक्षण (Remedial Teaching) के संबंध में कौन-सा कथन सर्वाधिक उपयुक्त है?"
+    },
+    "options": {
+      "A": {
+        "en": "यह बिना निदानात्मक परीक्षण के सभी छात्रों को एक साथ दिया जाता है",
+        "hi": "यह बिना निदानात्मक परीक्षण के सभी छात्रों को एक साथ दिया जाता है"
+      },
+      "B": {
+        "en": "यह निदानात्मक परीक्षण द्वारा पहचानी गई अधिगम कठिनाइयों को दूर करने हेतु लक्षित शिक्षण है",
+        "hi": "यह निदानात्मक परीक्षण द्वारा पहचानी गई अधिगम कठिनाइयों को दूर करने हेतु लक्षित शिक्षण है"
+      },
+      "C": {
+        "en": "यह केवल वार्षिक परीक्षा के बाद अगले सत्र में किया जाता है",
+        "hi": "यह केवल वार्षिक परीक्षा के बाद अगले सत्र में किया जाता है"
+      },
+      "D": {
+        "en": "इसका उद्देश्य मेधावी छात्रों को अलग समूह में रखना है",
+        "hi": "इसका उद्देश्य मेधावी छात्रों को अलग समूह में रखना है"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "उपचारात्मक शिक्षण सदैव निदानात्मक परीक्षण के पश्चात छात्रों की विशिष्ट भाषाई त्रुटियों और कठिनाइयों के निराकरण हेतु किया जाता है।",
+      "hi": "उपचारात्मक शिक्षण सदैव निदानात्मक परीक्षण के पश्चात छात्रों की विशिष्ट भाषाई त्रुटियों और कठिनाइयों के निराकरण हेतु किया जाता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-057",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "'अतिवृष्टि' शब्द का सही विलोम शब्द क्या है?",
+      "hi": "'अतिवृष्टि' शब्द का सही विलोम शब्द क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "अनावृष्टि",
+        "hi": "अनावृष्टि"
+      },
+      "B": {
+        "en": "अल्पवृष्टि",
+        "hi": "अल्पवृष्टि"
+      },
+      "C": {
+        "en": "सुवृष्टि",
+        "hi": "सुवृष्टि"
+      },
+      "D": {
+        "en": "वर्षाहीन",
+        "hi": "वर्षाहीन"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "'अतिवृष्टि' (अत्यधिक वर्षा) का सटीक विलोम 'अनावृष्टि' (वर्षा का अभाव) होता है।",
+      "hi": "'अतिवृष्टि' (अत्यधिक वर्षा) का सटीक विलोम 'अनावृष्टि' (वर्षा का अभाव) होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-058",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'लड़ाकू' शब्द में कौन-सा प्रत्यय जुड़ा हुआ है?",
+      "hi": "'लड़ाकू' शब्द में कौन-सा प्रत्यय जुड़ा हुआ है?"
+    },
+    "options": {
+      "A": {
+        "en": "आकू",
+        "hi": "आकू"
+      },
+      "B": {
+        "en": "अक",
+        "hi": "अक"
+      },
+      "C": {
+        "en": "कू",
+        "hi": "कू"
+      },
+      "D": {
+        "en": "ऊ",
+        "hi": "ऊ"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "'लड़ + आकू = लड़ाकू'—यहाँ 'लड़' धातु में 'आकू' कृत प्रत्यय जुड़ा है।",
+      "hi": "'लड़ + आकू = लड़ाकू'—यहाँ 'लड़' धातु में 'आकू' कृत प्रत्यय जुड़ा है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-059",
+    "category": "Language I - Hindi",
+    "difficulty": "medium",
+    "question": {
+      "en": "'पेड़ से पत्ता गिरा।'—इस वाक्य में 'पेड़ से' में कौन-सा कारक प्रयुक्त हुआ है?",
+      "hi": "'पेड़ से पत्ता गिरा।'—इस वाक्य में 'पेड़ से' में कौन-सा कारक प्रयुक्त हुआ है?"
+    },
+    "options": {
+      "A": {
+        "en": "करण कारक",
+        "hi": "करण कारक"
+      },
+      "B": {
+        "en": "अपादान कारक",
+        "hi": "अपादान कारक"
+      },
+      "C": {
+        "en": "संप्रदान कारक",
+        "hi": "संप्रदान कारक"
+      },
+      "D": {
+        "en": "अधिकरण कारक",
+        "hi": "अधिकरण कारक"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "जहाँ किसी वस्तु के अलग होने का भाव प्रकट हो, वहाँ 'अपादान कारक' (से अलग होना) होता है।",
+      "hi": "जहाँ किसी वस्तु के अलग होने का भाव प्रकट हो, वहाँ 'अपादान कारक' (से अलग होना) होता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-060",
+    "category": "Language I - Hindi",
+    "difficulty": "easy",
+    "question": {
+      "en": "हिंदी भाषा की लिपि कौन-सी है?",
+      "hi": "हिंदी भाषा की लिपि कौन-सी है?"
+    },
+    "options": {
+      "A": {
+        "en": "गुरुमुखी",
+        "hi": "गुरुमुखी"
+      },
+      "B": {
+        "en": "देवनागरी",
+        "hi": "देवनागरी"
+      },
+      "C": {
+        "en": "ब्राह्मी",
+        "hi": "ब्राह्मी"
+      },
+      "D": {
+        "en": "रोमन",
+        "hi": "रोमन"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "भारतीय संविधान के अनुच्छेद 343(1) के अनुसार संघ की राजभाषा हिंदी और लिपि देवनागरी है।",
+      "hi": "भारतीय संविधान के अनुच्छेद 343(1) के अनुसार संघ की राजभाषा हिंदी और लिपि देवनागरी है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-061",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Read the passage below and answer Questions 61 to 66:\n\n\"Bees are among the most industrious creatures on Earth, playing an indispensable role in global agriculture and ecological stability. As they forage from blossom to blossom for nectar and pollen, bees inadvertently transfer pollen grains between flowers, enabling fertilization and seed production in nearly seventy-five percent of the world's flowering plants. Beyond producing honey and beeswax, these pollinators sustain fruit orchards, vegetable crops, and wild meadows. However, widespread pesticide usage, habitat fragmentation, and erratic climate patterns have triggered alarming declines in bee colonies worldwide. Protecting pollinator corridors and adopting organic farming practices are no longer optional measures; they are vital investments in humanity's own food security.\"\n\nAccording to the passage, how do bees facilitate fertilization in flowering plants?",
+      "hi": "Read the passage below and answer Questions 61 to 66:\n\n\"Bees are among the most industrious creatures on Earth, playing an indispensable role in global agriculture and ecological stability. As they forage from blossom to blossom for nectar and pollen, bees inadvertently transfer pollen grains between flowers, enabling fertilization and seed production in nearly seventy-five percent of the world's flowering plants. Beyond producing honey and beeswax, these pollinators sustain fruit orchards, vegetable crops, and wild meadows. However, widespread pesticide usage, habitat fragmentation, and erratic climate patterns have triggered alarming declines in bee colonies worldwide. Protecting pollinator corridors and adopting organic farming practices are no longer optional measures; they are vital investments in humanity's own food security.\"\n\nAccording to the passage, how do bees facilitate fertilization in flowering plants?"
+    },
+    "options": {
+      "A": {
+        "en": "By consuming harmful crop insects",
+        "hi": "By consuming harmful crop insects"
+      },
+      "B": {
+        "en": "By inadvertently transferring pollen grains while foraging for nectar and pollen",
+        "hi": "By inadvertently transferring pollen grains while foraging for nectar and pollen"
+      },
+      "C": {
+        "en": "By storing honey inside plant roots",
+        "hi": "By storing honey inside plant roots"
+      },
+      "D": {
+        "en": "By aerating agricultural soil",
+        "hi": "By aerating agricultural soil"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The passage explicitly states that bees transfer pollen grains between flowers while foraging for nectar and pollen, enabling fertilization.",
+      "hi": "The passage explicitly states that bees transfer pollen grains between flowers while foraging for nectar and pollen, enabling fertilization."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-062",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which of the following is NOT mentioned in the passage as a cause for the decline in bee colonies?",
+      "hi": "Which of the following is NOT mentioned in the passage as a cause for the decline in bee colonies?"
+    },
+    "options": {
+      "A": {
+        "en": "Widespread pesticide usage",
+        "hi": "Widespread pesticide usage"
+      },
+      "B": {
+        "en": "Habitat fragmentation",
+        "hi": "Habitat fragmentation"
+      },
+      "C": {
+        "en": "Erratic climate patterns",
+        "hi": "Erratic climate patterns"
+      },
+      "D": {
+        "en": "Excessive honey harvesting by beekeepers",
+        "hi": "Excessive honey harvesting by beekeepers"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "The passage cites pesticide usage, habitat fragmentation, and erratic climate patterns, but does not mention excessive honey harvesting.",
+      "hi": "The passage cites pesticide usage, habitat fragmentation, and erratic climate patterns, but does not mention excessive honey harvesting."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-063",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "In the context of the passage, the word 'indispensable' is closest in meaning to:",
+      "hi": "In the context of the passage, the word 'indispensable' is closest in meaning to:"
+    },
+    "options": {
+      "A": {
+        "en": "Essential",
+        "hi": "Essential"
+      },
+      "B": {
+        "en": "Temporary",
+        "hi": "Temporary"
+      },
+      "C": {
+        "en": "Negligible",
+        "hi": "Negligible"
+      },
+      "D": {
+        "en": "Ornamental",
+        "hi": "Ornamental"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "'Indispensable' means absolutely necessary or essential.",
+      "hi": "'Indispensable' means absolutely necessary or essential."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-064",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is the antonym of the word 'erratic' as used in the phrase 'erratic climate patterns'?",
+      "hi": "What is the antonym of the word 'erratic' as used in the phrase 'erratic climate patterns'?"
+    },
+    "options": {
+      "A": {
+        "en": "Unpredictable",
+        "hi": "Unpredictable"
+      },
+      "B": {
+        "en": "Consistent",
+        "hi": "Consistent"
+      },
+      "C": {
+        "en": "Violent",
+        "hi": "Violent"
+      },
+      "D": {
+        "en": "Sudden",
+        "hi": "Sudden"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Erratic' means irregular or unpredictable; its direct antonym is 'consistent' or 'regular'.",
+      "hi": "'Erratic' means irregular or unpredictable; its direct antonym is 'consistent' or 'regular'."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-065",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Approximately what percentage of the world's flowering plants rely on pollination facilitated by bees as per the passage?",
+      "hi": "Approximately what percentage of the world's flowering plants rely on pollination facilitated by bees as per the passage?"
+    },
+    "options": {
+      "A": {
+        "en": "Twenty-five percent",
+        "hi": "Twenty-five percent"
+      },
+      "B": {
+        "en": "Fifty percent",
+        "hi": "Fifty percent"
+      },
+      "C": {
+        "en": "Nearly seventy-five percent",
+        "hi": "Nearly seventy-five percent"
+      },
+      "D": {
+        "en": "One hundred percent",
+        "hi": "One hundred percent"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "The passage states 'nearly seventy-five percent of the world's flowering plants'.",
+      "hi": "The passage states 'nearly seventy-five percent of the world's flowering plants'."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-066",
+    "category": "Language II - English",
+    "difficulty": "hard",
+    "question": {
+      "en": "What is the central message conveyed by the author in the concluding sentence of the passage?",
+      "hi": "What is the central message conveyed by the author in the concluding sentence of the passage?"
+    },
+    "options": {
+      "A": {
+        "en": "Honey production must be commercialized rapidly",
+        "hi": "Honey production must be commercialized rapidly"
+      },
+      "B": {
+        "en": "Safeguarding bee habitats and eco-friendly farming is crucial for human food security",
+        "hi": "Safeguarding bee habitats and eco-friendly farming is crucial for human food security"
+      },
+      "C": {
+        "en": "Flowering plants can survive without insect pollinators",
+        "hi": "Flowering plants can survive without insect pollinators"
+      },
+      "D": {
+        "en": "Pesticides should only be used in fruit orchards",
+        "hi": "Pesticides should only be used in fruit orchards"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The final sentence emphasizes that protecting pollinator corridors and organic farming are vital investments in humanity's food security.",
+      "hi": "The final sentence emphasizes that protecting pollinator corridors and organic farming are vital investments in humanity's food security."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-067",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Identify the part of speech of the word 'softly' in the sentence: 'She spoke softly so as not to wake the sleeping infant.'",
+      "hi": "Identify the part of speech of the word 'softly' in the sentence: 'She spoke softly so as not to wake the sleeping infant.'"
+    },
+    "options": {
+      "A": {
+        "en": "Adjective",
+        "hi": "Adjective"
+      },
+      "B": {
+        "en": "Adverb",
+        "hi": "Adverb"
+      },
+      "C": {
+        "en": "Preposition",
+        "hi": "Preposition"
+      },
+      "D": {
+        "en": "Conjunction",
+        "hi": "Conjunction"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Softly' modifies the verb 'spoke' by describing how she spoke, making it an adverb of manner.",
+      "hi": "'Softly' modifies the verb 'spoke' by describing how she spoke, making it an adverb of manner."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-068",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Choose the correct article to complete the sentence: 'He is _____ honest officer who always stands by his principles.'",
+      "hi": "Choose the correct article to complete the sentence: 'He is _____ honest officer who always stands by his principles.'"
+    },
+    "options": {
+      "A": {
+        "en": "a",
+        "hi": "a"
+      },
+      "B": {
+        "en": "an",
+        "hi": "an"
+      },
+      "C": {
+        "en": "the",
+        "hi": "the"
+      },
+      "D": {
+        "en": "no article",
+        "hi": "no article"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Honest' begins with a silent 'h' and a vowel sound (/ɒ/), so the indefinite article 'an' is used.",
+      "hi": "'Honest' begins with a silent 'h' and a vowel sound (/ɒ/), so the indefinite article 'an' is used."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-069",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Select the correct passive voice form of the sentence: 'The primary teacher praised the diligent students.'",
+      "hi": "Select the correct passive voice form of the sentence: 'The primary teacher praised the diligent students.'"
+    },
+    "options": {
+      "A": {
+        "en": "The diligent students are praised by the primary teacher.",
+        "hi": "The diligent students are praised by the primary teacher."
+      },
+      "B": {
+        "en": "The diligent students were praised by the primary teacher.",
+        "hi": "The diligent students were praised by the primary teacher."
+      },
+      "C": {
+        "en": "The diligent students had been praised by the primary teacher.",
+        "hi": "The diligent students had been praised by the primary teacher."
+      },
+      "D": {
+        "en": "The diligent students were being praised by the primary teacher.",
+        "hi": "The diligent students were being praised by the primary teacher."
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Simple past active ('praised') converts to simple past passive ('were praised') with the plural subject 'the diligent students'.",
+      "hi": "Simple past active ('praised') converts to simple past passive ('were praised') with the plural subject 'the diligent students'."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-070",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Convert the following sentence into Indirect Speech: Ritu said to her brother, \"I have finished my homework.\"",
+      "hi": "Convert the following sentence into Indirect Speech: Ritu said to her brother, \"I have finished my homework.\""
+    },
+    "options": {
+      "A": {
+        "en": "Ritu told her brother that she has finished her homework.",
+        "hi": "Ritu told her brother that she has finished her homework."
+      },
+      "B": {
+        "en": "Ritu told her brother that she had finished her homework.",
+        "hi": "Ritu told her brother that she had finished her homework."
+      },
+      "C": {
+        "en": "Ritu said her brother that I had finished my homework.",
+        "hi": "Ritu said her brother that I had finished my homework."
+      },
+      "D": {
+        "en": "Ritu told her brother that she finished her homework.",
+        "hi": "Ritu told her brother that she finished her homework."
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Present perfect ('have finished') shifts to past perfect ('had finished') when the reporting verb ('said to' -> 'told') is in the past tense.",
+      "hi": "Present perfect ('have finished') shifts to past perfect ('had finished') when the reporting verb ('said to' -> 'told') is in the past tense."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-071",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Fill in the blank with the appropriate verb form: 'Neither the captain nor the players _____ present at the morning assembly.'",
+      "hi": "Fill in the blank with the appropriate verb form: 'Neither the captain nor the players _____ present at the morning assembly.'"
+    },
+    "options": {
+      "A": {
+        "en": "was",
+        "hi": "was"
+      },
+      "B": {
+        "en": "were",
+        "hi": "were"
+      },
+      "C": {
+        "en": "is",
+        "hi": "is"
+      },
+      "D": {
+        "en": "has been",
+        "hi": "has been"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "With 'neither...nor', the verb agrees with the nearer subject ('players', plural), requiring 'were'.",
+      "hi": "With 'neither...nor', the verb agrees with the nearer subject ('players', plural), requiring 'were'."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-072",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Choose the correct question tag for the statement: 'You haven't submitted your assignment yet, _____?'",
+      "hi": "Choose the correct question tag for the statement: 'You haven't submitted your assignment yet, _____?'"
+    },
+    "options": {
+      "A": {
+        "en": "haven't you",
+        "hi": "haven't you"
+      },
+      "B": {
+        "en": "have you",
+        "hi": "have you"
+      },
+      "C": {
+        "en": "didn't you",
+        "hi": "didn't you"
+      },
+      "D": {
+        "en": "do you",
+        "hi": "do you"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "A negative main clause ('haven't submitted') takes an affirmative question tag using the same auxiliary ('have you?').",
+      "hi": "A negative main clause ('haven't submitted') takes an affirmative question tag using the same auxiliary ('have you?')."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-073",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Select the correct preposition: 'The cat jumped _____ the wall and disappeared into the garden.'",
+      "hi": "Select the correct preposition: 'The cat jumped _____ the wall and disappeared into the garden.'"
+    },
+    "options": {
+      "A": {
+        "en": "over",
+        "hi": "over"
+      },
+      "B": {
+        "en": "among",
+        "hi": "among"
+      },
+      "C": {
+        "en": "between",
+        "hi": "between"
+      },
+      "D": {
+        "en": "since",
+        "hi": "since"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "'Over' indicates movement across and above an obstacle like a wall.",
+      "hi": "'Over' indicates movement across and above an obstacle like a wall."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-074",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "What does the idiom 'to burn the midnight oil' mean?",
+      "hi": "What does the idiom 'to burn the midnight oil' mean?"
+    },
+    "options": {
+      "A": {
+        "en": "To waste electricity unnecessarily",
+        "hi": "To waste electricity unnecessarily"
+      },
+      "B": {
+        "en": "To study or work late into the night",
+        "hi": "To study or work late into the night"
+      },
+      "C": {
+        "en": "To start a fire accidentally",
+        "hi": "To start a fire accidentally"
+      },
+      "D": {
+        "en": "To travel at midnight",
+        "hi": "To travel at midnight"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'To burn the midnight oil' means to read, study, or work late at night.",
+      "hi": "'To burn the midnight oil' means to read, study, or work late at night."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-075",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Choose the correctly spelled word:",
+      "hi": "Choose the correctly spelled word:"
+    },
+    "options": {
+      "A": {
+        "en": "Accomodation",
+        "hi": "Accomodation"
+      },
+      "B": {
+        "en": "Accommodation",
+        "hi": "Accommodation"
+      },
+      "C": {
+        "en": "Acommodation",
+        "hi": "Acommodation"
+      },
+      "D": {
+        "en": "Accommadation",
+        "hi": "Accommadation"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Accommodation' is spelled with double 'c' and double 'm'.",
+      "hi": "'Accommodation' is spelled with double 'c' and double 'm'."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-076",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Identify the figure of speech in the line: 'The wind whispered secrets through the tall pine trees.'",
+      "hi": "Identify the figure of speech in the line: 'The wind whispered secrets through the tall pine trees.'"
+    },
+    "options": {
+      "A": {
+        "en": "Simile",
+        "hi": "Simile"
+      },
+      "B": {
+        "en": "Personification",
+        "hi": "Personification"
+      },
+      "C": {
+        "en": "Hyperbole",
+        "hi": "Hyperbole"
+      },
+      "D": {
+        "en": "Oxymoron",
+        "hi": "Oxymoron"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Attributing human actions ('whispered secrets') to an inanimate force ('the wind') is personification.",
+      "hi": "Attributing human actions ('whispered secrets') to an inanimate force ('the wind') is personification."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-077",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Select the one-word substitution for: 'A person who looks at the bright side of things.'",
+      "hi": "Select the one-word substitution for: 'A person who looks at the bright side of things.'"
+    },
+    "options": {
+      "A": {
+        "en": "Pessimist",
+        "hi": "Pessimist"
+      },
+      "B": {
+        "en": "Optimist",
+        "hi": "Optimist"
+      },
+      "C": {
+        "en": "Altruist",
+        "hi": "Altruist"
+      },
+      "D": {
+        "en": "Stoic",
+        "hi": "Stoic"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "An 'optimist' is someone hopeful and confident about the future who looks at the bright side of things.",
+      "hi": "An 'optimist' is someone hopeful and confident about the future who looks at the bright side of things."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-078",
+    "category": "Language II - English",
+    "difficulty": "hard",
+    "question": {
+      "en": "Choose the grammatically correct conditional sentence:",
+      "hi": "Choose the grammatically correct conditional sentence:"
+    },
+    "options": {
+      "A": {
+        "en": "If I was a bird, I will fly across the ocean.",
+        "hi": "If I was a bird, I will fly across the ocean."
+      },
+      "B": {
+        "en": "If I were a bird, I would fly across the ocean.",
+        "hi": "If I were a bird, I would fly across the ocean."
+      },
+      "C": {
+        "en": "If I am a bird, I would have flown across the ocean.",
+        "hi": "If I am a bird, I would have flown across the ocean."
+      },
+      "D": {
+        "en": "If I had been a bird, I will fly across the ocean.",
+        "hi": "If I had been a bird, I will fly across the ocean."
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Second conditional hypothetical wishes use the subjunctive 'were' in the if-clause paired with 'would + base verb' in the main clause.",
+      "hi": "Second conditional hypothetical wishes use the subjunctive 'were' in the if-clause paired with 'would + base verb' in the main clause."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-079",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Identify the type of gender of the noun 'Teacher' in English grammar:",
+      "hi": "Identify the type of gender of the noun 'Teacher' in English grammar:"
+    },
+    "options": {
+      "A": {
+        "en": "Masculine Gender",
+        "hi": "Masculine Gender"
+      },
+      "B": {
+        "en": "Feminine Gender",
+        "hi": "Feminine Gender"
+      },
+      "C": {
+        "en": "Common Gender",
+        "hi": "Common Gender"
+      },
+      "D": {
+        "en": "Neuter Gender",
+        "hi": "Neuter Gender"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "'Teacher' can refer to either a male or a female person, hence it belongs to Common Gender.",
+      "hi": "'Teacher' can refer to either a male or a female person, hence it belongs to Common Gender."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-080",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which tense is used in the sentence: 'They have been living in Prayagraj since 2018.'?",
+      "hi": "Which tense is used in the sentence: 'They have been living in Prayagraj since 2018.'?"
+    },
+    "options": {
+      "A": {
+        "en": "Present Continuous Tense",
+        "hi": "Present Continuous Tense"
+      },
+      "B": {
+        "en": "Present Perfect Continuous Tense",
+        "hi": "Present Perfect Continuous Tense"
+      },
+      "C": {
+        "en": "Past Perfect Tense",
+        "hi": "Past Perfect Tense"
+      },
+      "D": {
+        "en": "Future Continuous Tense",
+        "hi": "Future Continuous Tense"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Have been + V-ing' with 'since 2018' denotes the Present Perfect Continuous Tense.",
+      "hi": "'Have been + V-ing' with 'since 2018' denotes the Present Perfect Continuous Tense."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-081",
+    "category": "Language II - English",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Phrasal Verb) with List-II (Meaning):\n1. Call off\n2. Look into\n3. Put up with\n4. Give up\nCodes:\na. Tolerate patiently\nb. Cancel\nc. Investigate\nd. Abandon or quit",
+      "hi": "Match List-I (Phrasal Verb) with List-II (Meaning):\n1. Call off\n2. Look into\n3. Put up with\n4. Give up\nCodes:\na. Tolerate patiently\nb. Cancel\nc. Investigate\nd. Abandon or quit"
+    },
+    "options": {
+      "A": {
+        "en": "1-b, 2-c, 3-a, 4-d",
+        "hi": "1-b, 2-c, 3-a, 4-d"
+      },
+      "B": {
+        "en": "1-c, 2-b, 3-a, 4-d",
+        "hi": "1-c, 2-b, 3-a, 4-d"
+      },
+      "C": {
+        "en": "1-b, 2-a, 3-c, 4-d",
+        "hi": "1-b, 2-a, 3-c, 4-d"
+      },
+      "D": {
+        "en": "1-d, 2-c, 3-a, 4-b",
+        "hi": "1-d, 2-c, 3-a, 4-b"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "'Call off' = cancel; 'Look into' = investigate; 'Put up with' = tolerate; 'Give up' = quit/abandon.",
+      "hi": "'Call off' = cancel; 'Look into' = investigate; 'Put up with' = tolerate; 'Give up' = quit/abandon."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-082",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "In English Language Teaching (ELT), what does 'Skimming' refer to while reading a text?",
+      "hi": "In English Language Teaching (ELT), what does 'Skimming' refer to while reading a text?"
+    },
+    "options": {
+      "A": {
+        "en": "Reading slowly to memorize every grammatical rule",
+        "hi": "Reading slowly to memorize every grammatical rule"
+      },
+      "B": {
+        "en": "Reading quickly to grasp the general gist or main idea of a passage",
+        "hi": "Reading quickly to grasp the general gist or main idea of a passage"
+      },
+      "C": {
+        "en": "Searching exclusively for a specific date or phone number",
+        "hi": "Searching exclusively for a specific date or phone number"
+      },
+      "D": {
+        "en": "Reading aloud to practice pronunciation",
+        "hi": "Reading aloud to practice pronunciation"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Skimming is rapid reading for overall gist/main ideas, whereas scanning looks for specific data points.",
+      "hi": "Skimming is rapid reading for overall gist/main ideas, whereas scanning looks for specific data points."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-083",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "According to Stephen Krashen's Monitor Model, which process involves subconsciously picking up a second language through natural, meaningful communication rather than formal rule study?",
+      "hi": "According to Stephen Krashen's Monitor Model, which process involves subconsciously picking up a second language through natural, meaningful communication rather than formal rule study?"
+    },
+    "options": {
+      "A": {
+        "en": "Language Learning",
+        "hi": "Language Learning"
+      },
+      "B": {
+        "en": "Language Acquisition",
+        "hi": "Language Acquisition"
+      },
+      "C": {
+        "en": "Grammar-Translation",
+        "hi": "Grammar-Translation"
+      },
+      "D": {
+        "en": "Rote Memorization",
+        "hi": "Rote Memorization"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Krashen distinguishes subconscious 'Acquisition' (natural communicative immersion) from conscious 'Learning' (formal grammar instruction).",
+      "hi": "Krashen distinguishes subconscious 'Acquisition' (natural communicative immersion) from conscious 'Learning' (formal grammar instruction)."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-084",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "A Class 3 teacher uses storybooks with colourful illustrations, labelled classroom objects, and word walls to immerse children in written English. This pedagogical environment is known as a:",
+      "hi": "A Class 3 teacher uses storybooks with colourful illustrations, labelled classroom objects, and word walls to immerse children in written English. This pedagogical environment is known as a:"
+    },
+    "options": {
+      "A": {
+        "en": "Print-rich environment",
+        "hi": "Print-rich environment"
+      },
+      "B": {
+        "en": "Teacher-centered lecture hall",
+        "hi": "Teacher-centered lecture hall"
+      },
+      "C": {
+        "en": "Summative testing laboratory",
+        "hi": "Summative testing laboratory"
+      },
+      "D": {
+        "en": "Silent reading chamber",
+        "hi": "Silent reading chamber"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "A print-rich environment surrounds early learners with meaningful written text, labels, charts, and books to foster natural literacy.",
+      "hi": "A print-rich environment surrounds early learners with meaningful written text, labels, charts, and books to foster natural literacy."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-085",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which method of teaching English completely avoids the use of the learner's mother tongue and associates words directly with objects and actions?",
+      "hi": "Which method of teaching English completely avoids the use of the learner's mother tongue and associates words directly with objects and actions?"
+    },
+    "options": {
+      "A": {
+        "en": "Grammar-Translation Method",
+        "hi": "Grammar-Translation Method"
+      },
+      "B": {
+        "en": "Direct Method",
+        "hi": "Direct Method"
+      },
+      "C": {
+        "en": "Bilingual Method",
+        "hi": "Bilingual Method"
+      },
+      "D": {
+        "en": "Dr. West's New Method",
+        "hi": "Dr. West's New Method"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The Direct Method establishes a direct bond between experience/object and expression in English without translation into the mother tongue.",
+      "hi": "The Direct Method establishes a direct bond between experience/object and expression in English without translation into the mother tongue."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-086",
+    "category": "Language II - English",
+    "difficulty": "hard",
+    "question": {
+      "en": "Consider the following statements regarding Remedial Teaching in English at the primary level:\nI. It follows diagnostic evaluation to identify specific phonetic, reading, or syntactic gaps.\nII. It uses individualized, multisensory activities tailored to learners' needs.\nIII. It consists of repeating the exact same lecture at a louder volume.\nWhich statements are correct?",
+      "hi": "Consider the following statements regarding Remedial Teaching in English at the primary level:\nI. It follows diagnostic evaluation to identify specific phonetic, reading, or syntactic gaps.\nII. It uses individualized, multisensory activities tailored to learners' needs.\nIII. It consists of repeating the exact same lecture at a louder volume.\nWhich statements are correct?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "I and II only"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "II and III only"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "I and III only"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II and III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Remedial teaching relies on diagnostic findings and tailored multisensory strategies (I and II), never merely repeating the same ineffective lecture.",
+      "hi": "Remedial teaching relies on diagnostic findings and tailored multisensory strategies (I and II), never merely repeating the same ineffective lecture."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-087",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Choose the correct plural form of the noun 'Phenomenon':",
+      "hi": "Choose the correct plural form of the noun 'Phenomenon':"
+    },
+    "options": {
+      "A": {
+        "en": "Phenomenons",
+        "hi": "Phenomenons"
+      },
+      "B": {
+        "en": "Phenomena",
+        "hi": "Phenomena"
+      },
+      "C": {
+        "en": "Phenomenas",
+        "hi": "Phenomenas"
+      },
+      "D": {
+        "en": "Phenomeni",
+        "hi": "Phenomeni"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Phenomenon' (Greek origin) forms its standard plural as 'Phenomena'.",
+      "hi": "'Phenomenon' (Greek origin) forms its standard plural as 'Phenomena'."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-088",
+    "category": "Language II - English",
+    "difficulty": "easy",
+    "question": {
+      "en": "Select the appropriate conjunction: 'Work hard _____ you should fail.'",
+      "hi": "Select the appropriate conjunction: 'Work hard _____ you should fail.'"
+    },
+    "options": {
+      "A": {
+        "en": "lest",
+        "hi": "lest"
+      },
+      "B": {
+        "en": "unless",
+        "hi": "unless"
+      },
+      "C": {
+        "en": "although",
+        "hi": "although"
+      },
+      "D": {
+        "en": "because",
+        "hi": "because"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "The conjunction 'lest' expresses negative purpose ('for fear that') and is followed by 'should'.",
+      "hi": "The conjunction 'lest' expresses negative purpose ('for fear that') and is followed by 'should'."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-089",
+    "category": "Language II - English",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following words is a Collective Noun?",
+      "hi": "Which of the following words is a Collective Noun?"
+    },
+    "options": {
+      "A": {
+        "en": "Honesty",
+        "hi": "Honesty"
+      },
+      "B": {
+        "en": "Flock",
+        "hi": "Flock"
+      },
+      "C": {
+        "en": "Gold",
+        "hi": "Gold"
+      },
+      "D": {
+        "en": "Wisdom",
+        "hi": "Wisdom"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Flock' denotes a group of birds or sheep taken as a single whole, making it a collective noun.",
+      "hi": "'Flock' denotes a group of birds or sheep taken as a single whole, making it a collective noun."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-090",
+    "category": "Language II - English",
+    "difficulty": "hard",
+    "question": {
+      "en": "Identify the clause 'where he has hidden the key' in the sentence: 'I know where he has hidden the key.'",
+      "hi": "Identify the clause 'where he has hidden the key' in the sentence: 'I know where he has hidden the key.'"
+    },
+    "options": {
+      "A": {
+        "en": "Adjective Clause",
+        "hi": "Adjective Clause"
+      },
+      "B": {
+        "en": "Noun Clause",
+        "hi": "Noun Clause"
+      },
+      "C": {
+        "en": "Adverb Clause of Place",
+        "hi": "Adverb Clause of Place"
+      },
+      "D": {
+        "en": "Principal Clause",
+        "hi": "Principal Clause"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "'Where he has hidden the key' acts as the direct object of the transitive verb 'know' (answering 'know what?'), so it is a Noun Clause.",
+      "hi": "'Where he has hidden the key' acts as the direct object of the transitive verb 'know' (answering 'know what?'), so it is a Noun Clause."
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-091",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "Find the difference between the place value and the face value of 7 in the number 5,47,829.",
+      "hi": "संख्या 5,47,829 में 7 के स्थानीय मान और जातीय मान के बीच अंतर ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "6,993",
+        "hi": "6,993"
+      },
+      "B": {
+        "en": "7,000",
+        "hi": "7,000"
+      },
+      "C": {
+        "en": "6,930",
+        "hi": "6,930"
+      },
+      "D": {
+        "en": "7,007",
+        "hi": "7,007"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Place value of 7 = 7,000; Face value of 7 = 7. Difference = 7,000 - 7 = 6,993.",
+      "hi": "7 का स्थानीय मान = 7,000; 7 का जातीय मान = 7। अंतर = 7,000 - 7 = 6,993।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-092",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "The HCF and LCM of two numbers are 12 and 240 respectively. If one of the numbers is 48, what is the other number?",
+      "hi": "दो संख्याओं का महत्तम समापवर्तक (HCF) और लघुत्तम समापवर्त्य (LCM) क्रमशः 12 और 240 है। यदि उनमें से एक संख्या 48 है, तो दूसरी संख्या क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "40",
+        "hi": "40"
+      },
+      "B": {
+        "en": "60",
+        "hi": "60"
+      },
+      "C": {
+        "en": "72",
+        "hi": "72"
+      },
+      "D": {
+        "en": "80",
+        "hi": "80"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Product of two numbers = HCF × LCM => 48 × Other = 12 × 240 => Other = 2880 / 48 = 60.",
+      "hi": "दो संख्याओं का गुणनफल = HCF × LCM => 48 × दूसरी संख्या = 12 × 240 => दूसरी संख्या = 2880 / 48 = 60।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-093",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which is the smallest prime number?",
+      "hi": "सबसे छोटी अभाज्य संख्या कौन-सी है?"
+    },
+    "options": {
+      "A": {
+        "en": "0",
+        "hi": "0"
+      },
+      "B": {
+        "en": "1",
+        "hi": "1"
+      },
+      "C": {
+        "en": "2",
+        "hi": "2"
+      },
+      "D": {
+        "en": "3",
+        "hi": "3"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "2 is the smallest prime number and the only even prime number; 1 is neither prime nor composite.",
+      "hi": "2 सबसे छोटी अभाज्य संख्या और एकमात्र सम अभाज्य संख्या है; 1 न तो भाज्य है और न ही अभाज्य।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-094",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "Simplify: 18 ÷ [6 + {12 - (9 - 4)}]",
+      "hi": "सरल कीजिए: 18 ÷ [6 + {12 - (9 - 4)}]"
+    },
+    "options": {
+      "A": {
+        "en": "18/13",
+        "hi": "18/13"
+      },
+      "B": {
+        "en": "2",
+        "hi": "2"
+      },
+      "C": {
+        "en": "3",
+        "hi": "3"
+      },
+      "D": {
+        "en": "18/11",
+        "hi": "18/11"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "9 - 4 = 5; 12 - 5 = 7; 6 + 7 = 13; 18 ÷ 13 = 18/13.",
+      "hi": "9 - 4 = 5; 12 - 5 = 7; 6 + 7 = 13; 18 ÷ 13 = 18/13।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-095",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "Arrange the fractions 3/4, 5/6, 7/9, and 11/12 in ascending order:",
+      "hi": "भिन्नों 3/4, 5/6, 7/9 और 11/12 को आरोही क्रम में व्यवस्थित कीजिए:"
+    },
+    "options": {
+      "A": {
+        "en": "3/4 < 7/9 < 5/6 < 11/12",
+        "hi": "3/4 < 7/9 < 5/6 < 11/12"
+      },
+      "B": {
+        "en": "7/9 < 3/4 < 5/6 < 11/12",
+        "hi": "7/9 < 3/4 < 5/6 < 11/12"
+      },
+      "C": {
+        "en": "3/4 < 5/6 < 7/9 < 11/12",
+        "hi": "3/4 < 5/6 < 7/9 < 11/12"
+      },
+      "D": {
+        "en": "11/12 < 5/6 < 7/9 < 3/4",
+        "hi": "11/12 < 5/6 < 7/9 < 3/4"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Converting to denominator 36: 3/4 = 27/36, 7/9 = 28/36, 5/6 = 30/36, 11/12 = 33/36. Hence 3/4 < 7/9 < 5/6 < 11/12.",
+      "hi": "हर को 36 बनाने पर: 3/4 = 27/36, 7/9 = 28/36, 5/6 = 30/36, 11/12 = 33/36। अतः 3/4 < 7/9 < 5/6 < 11/12।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-096",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "If 40% of a number exceeds 25% of the same number by 54, what is the number?",
+      "hi": "यदि किसी संख्या का 40% उसी संख्या के 25% से 54 अधिक है, तो वह संख्या क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "320",
+        "hi": "320"
+      },
+      "B": {
+        "en": "360",
+        "hi": "360"
+      },
+      "C": {
+        "en": "400",
+        "hi": "400"
+      },
+      "D": {
+        "en": "450",
+        "hi": "450"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "(40% - 25%) of x = 15% of x = 54 => x = (54 × 100) / 15 = 360.",
+      "hi": "x का (40% - 25%) = x का 15% = 54 => x = (54 × 100) / 15 = 360।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-097",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "A shopkeeper marks an article 40% above its cost price and allows a discount of 20% on the marked price. If he earns a net profit of ₹144, find the cost price of the article.",
+      "hi": "एक दुकानदार किसी वस्तु का मूल्य उसके क्रय मूल्य से 40% अधिक अंकित करता है और अंकित मूल्य पर 20% की छूट देता है। यदि उसे ₹144 का शुद्ध लाभ होता है, तो वस्तु का क्रय मूल्य ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "₹1,000",
+        "hi": "₹1,000"
+      },
+      "B": {
+        "en": "₹1,200",
+        "hi": "₹1,200"
+      },
+      "C": {
+        "en": "₹1,440",
+        "hi": "₹1,440"
+      },
+      "D": {
+        "en": "₹1,500",
+        "hi": "₹1,500"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Let CP = 100. MP = 140. SP = 140 × 0.80 = 112. Profit = 12%. Given 12% of CP = 144 => CP = (144 × 100)/12 = ₹1,200.",
+      "hi": "माना क्रय मूल्य (CP) = 100। अंकित मूल्य (MP) = 140। विक्रय मूल्य (SP) = 140 × 0.80 = 112। लाभ = 12%। 12% = ₹144 => CP = (144 × 100)/12 = ₹1,200।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-098",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "In how many years will a sum of ₹2,500 amount to ₹3,250 at 6% per annum simple interest?",
+      "hi": "6% वार्षिक साधारण ब्याज की दर से ₹2,500 की राशि कितने वर्षों में ₹3,250 हो जाएगी?"
+    },
+    "options": {
+      "A": {
+        "en": "4 years",
+        "hi": "4 वर्ष"
+      },
+      "B": {
+        "en": "5 years",
+        "hi": "5 वर्ष"
+      },
+      "C": {
+        "en": "6 years",
+        "hi": "6 वर्ष"
+      },
+      "D": {
+        "en": "7.5 years",
+        "hi": "7.5 वर्ष"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "SI = 3250 - 2500 = ₹750. Time = (SI × 100) / (P × R) = (750 × 100) / (2500 × 6) = 5 years.",
+      "hi": "साधारण ब्याज = 3250 - 2500 = ₹750। समय = (750 × 100) / (2500 × 6) = 5 वर्ष।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-099",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "Find the difference between the Compound Interest and Simple Interest on ₹8,000 for 2 years at 10% per annum compounded annually.",
+      "hi": "₹8,000 पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर ज्ञात कीजिए (ब्याज वार्षिक संयोजित है)।"
+    },
+    "options": {
+      "A": {
+        "en": "₹40",
+        "hi": "₹40"
+      },
+      "B": {
+        "en": "₹80",
+        "hi": "₹80"
+      },
+      "C": {
+        "en": "₹120",
+        "hi": "₹120"
+      },
+      "D": {
+        "en": "₹160",
+        "hi": "₹160"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Difference for 2 years = P × (R/100)² = 8000 × (10/100)² = 8000 × 0.01 = ₹80.",
+      "hi": "2 वर्षों के लिए अंतर = P × (R/100)² = 8000 × (10/100)² = 8000 × 0.01 = ₹80।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-100",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "If A : B = 2 : 3 and B : C = 4 : 5, what is A : B : C?",
+      "hi": "यदि A : B = 2 : 3 और B : C = 4 : 5 है, तो A : B : C क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "8 : 12 : 15",
+        "hi": "8 : 12 : 15"
+      },
+      "B": {
+        "en": "6 : 12 : 15",
+        "hi": "6 : 12 : 15"
+      },
+      "C": {
+        "en": "8 : 10 : 15",
+        "hi": "8 : 10 : 15"
+      },
+      "D": {
+        "en": "2 : 4 : 5",
+        "hi": "2 : 4 : 5"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Equalizing B to 12: A:B = 8:12 and B:C = 12:15 => A : B : C = 8 : 12 : 15.",
+      "hi": "B को 12 के बराबर करने पर: A:B = 8:12 और B:C = 12:15 => A : B : C = 8 : 12 : 15।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-101",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "The angles of a triangle are in the ratio 2 : 3 : 4. Find the measure of the largest angle.",
+      "hi": "एक त्रिभुज के कोण 2 : 3 : 4 के अनुपात में हैं। सबसे बड़े कोण का माप ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "40°",
+        "hi": "40°"
+      },
+      "B": {
+        "en": "60°",
+        "hi": "60°"
+      },
+      "C": {
+        "en": "80°",
+        "hi": "80°"
+      },
+      "D": {
+        "en": "90°",
+        "hi": "90°"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "2x + 3x + 4x = 180° => 9x = 180° => x = 20°. Largest angle = 4 × 20° = 80°.",
+      "hi": "2x + 3x + 4x = 180° => 9x = 180° => x = 20°। सबसे बड़ा कोण = 4 × 20° = 80°।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-102",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is the supplement of an angle whose complement is 32°?",
+      "hi": "उस कोण का संपूरक कोण क्या होगा जिसका कोटिपूरक कोण 32° है?"
+    },
+    "options": {
+      "A": {
+        "en": "58°",
+        "hi": "58°"
+      },
+      "B": {
+        "en": "122°",
+        "hi": "122°"
+      },
+      "C": {
+        "en": "148°",
+        "hi": "148°"
+      },
+      "D": {
+        "en": "68°",
+        "hi": "68°"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Angle = 90° - 32° = 58°. Supplement of 58° = 180° - 58° = 122°.",
+      "hi": "कोण = 90° - 32° = 58°। 58° का संपूरक कोण = 180° - 58° = 122°।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-103",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "The perimeter of a rectangular field is 140 m and the ratio of its length to breadth is 4 : 3. Find the area of the field.",
+      "hi": "एक आयताकार मैदान का परिमाप 140 मीटर है और इसकी लंबाई व चौड़ाई का अनुपात 4 : 3 है। मैदान का क्षेत्रफल ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "1,200 m²",
+        "hi": "1,200 वर्ग मीटर"
+      },
+      "B": {
+        "en": "2,400 m²",
+        "hi": "2,400 वर्ग मीटर"
+      },
+      "C": {
+        "en": "4,800 m²",
+        "hi": "4,800 वर्ग मीटर"
+      },
+      "D": {
+        "en": "1,400 m²",
+        "hi": "1,400 वर्ग मीटर"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "2(4x + 3x) = 140 => 14x = 140 => x = 10. Length = 40 m, Breadth = 30 m. Area = 40 × 30 = 1,200 m².",
+      "hi": "2(4x + 3x) = 140 => 14x = 140 => x = 10। लंबाई = 40 मी, चौड़ाई = 30 मी। क्षेत्रफल = 40 × 30 = 1,200 वर्ग मीटर।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-104",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "The circumference of a circular garden is 88 m. A path of uniform width 3.5 m runs outside around it. Find the area of the outer circle (take π = 22/7).",
+      "hi": "एक वृत्ताकार बगीचे की परिधि 88 मीटर है। इसके बाहर चारों ओर 3.5 मीटर एकसमान चौड़ाई का रास्ता है। बाहरी वृत्त का क्षेत्रफल ज्ञात कीजिए (π = 22/7 लीजिए)।"
+    },
+    "options": {
+      "A": {
+        "en": "616 m²",
+        "hi": "616 वर्ग मीटर"
+      },
+      "B": {
+        "en": "962.5 m²",
+        "hi": "962.5 वर्ग मीटर"
+      },
+      "C": {
+        "en": "346.5 m²",
+        "hi": "346.5 वर्ग मीटर"
+      },
+      "D": {
+        "en": "770 m²",
+        "hi": "770 वर्ग मीटर"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "2 × (22/7) × r = 88 => r = 14 m. Outer radius R = 14 + 3.5 = 17.5 m. Outer area = (22/7) × 17.5 × 17.5 = 962.5 m².",
+      "hi": "2 × (22/7) × r = 88 => r = 14 मी। बाहरी त्रिज्या R = 14 + 3.5 = 17.5 मी। बाहरी क्षेत्रफल = (22/7) × 17.5 × 17.5 = 962.5 वर्ग मीटर।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-105",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "How many lines of symmetry does an equilateral triangle have?",
+      "hi": "एक समबाहु त्रिभुज में सममिति की कितनी रेखाएँ होती हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "1",
+        "hi": "1"
+      },
+      "B": {
+        "en": "2",
+        "hi": "2"
+      },
+      "C": {
+        "en": "3",
+        "hi": "3"
+      },
+      "D": {
+        "en": "6",
+        "hi": "6"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "An equilateral triangle has 3 equal sides and 3 lines of symmetry along its three medians/altitudes.",
+      "hi": "एक समबाहु त्रिभुज की तीनों भुजाएँ बराबर होती हैं और इसकी तीनों माध्यिकाओं के अनुदिश 3 सममिति रेखाएँ होती हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-106",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "The average of 5 consecutive odd numbers is 27. What is the product of the first and the last number?",
+      "hi": "5 क्रमागत विषम संख्याओं का औसत 27 है। पहली और अंतिम संख्या का गुणनफल क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "713",
+        "hi": "713"
+      },
+      "B": {
+        "en": "725",
+        "hi": "725"
+      },
+      "C": {
+        "en": "675",
+        "hi": "675"
+      },
+      "D": {
+        "en": "729",
+        "hi": "729"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "The middle (3rd) number is 27, so the numbers are 23, 25, 27, 29, 31. Product = 23 × 31 = 713.",
+      "hi": "मध्य (तीसरी) संख्या 27 है, अतः संख्याएँ 23, 25, 27, 29, 31 हैं। गुणनफल = 23 × 31 = 713।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-107",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "A train 180 m long passes a telegraph pole in 9 seconds. How long will it take to cross a platform 220 m long at the same speed?",
+      "hi": "180 मीटर लंबी एक रेलगाड़ी एक टेलीग्राफ के खंभे को 9 सेकंड में पार करती है। उसी चाल से 220 मीटर लंबे प्लेटफॉर्म को पार करने में उसे कितना समय लगेगा?"
+    },
+    "options": {
+      "A": {
+        "en": "11 seconds",
+        "hi": "11 सेकंड"
+      },
+      "B": {
+        "en": "18 seconds",
+        "hi": "18 सेकंड"
+      },
+      "C": {
+        "en": "20 seconds",
+        "hi": "20 सेकंड"
+      },
+      "D": {
+        "en": "22 seconds",
+        "hi": "22 सेकंड"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Speed = 180 / 9 = 20 m/s. Total distance to cross platform = 180 + 220 = 400 m. Time = 400 / 20 = 20 seconds.",
+      "hi": "चाल = 180 / 9 = 20 मी/से। प्लेटफॉर्म पार करने हेतु कुल दूरी = 180 + 220 = 400 मी। समय = 400 / 20 = 20 सेकंड।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-108",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "A can complete a piece of work in 12 days and B can complete the same work in 18 days. In how many days will both complete the work together?",
+      "hi": "A किसी कार्य को 12 दिनों में पूरा कर सकता है और B उसी कार्य को 18 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?"
+    },
+    "options": {
+      "A": {
+        "en": "6.5 days",
+        "hi": "6.5 दिन"
+      },
+      "B": {
+        "en": "7.2 days",
+        "hi": "7.2 दिन"
+      },
+      "C": {
+        "en": "8 days",
+        "hi": "8 दिन"
+      },
+      "D": {
+        "en": "15 days",
+        "hi": "15 दिन"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Combined 1-day work = 1/12 + 1/18 = 5/36. Time = 36/5 = 7.2 days.",
+      "hi": "दोनों का 1 दिन का कार्य = 1/12 + 1/18 = 5/36। समय = 36/5 = 7.2 दिन।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-109",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "If x + 1/x = 5, what is the value of x² + 1/x²?",
+      "hi": "यदि x + 1/x = 5 है, तो x² + 1/x² का मान क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "23",
+        "hi": "23"
+      },
+      "B": {
+        "en": "25",
+        "hi": "25"
+      },
+      "C": {
+        "en": "27",
+        "hi": "27"
+      },
+      "D": {
+        "en": "21",
+        "hi": "21"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "(x + 1/x)² = x² + 1/x² + 2 => 25 - 2 = 23.",
+      "hi": "(x + 1/x)² = x² + 1/x² + 2 => 25 - 2 = 23।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-110",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "Find the median of the observations: 14, 21, 9, 18, 25, 11, 16.",
+      "hi": "प्रेक्षणों 14, 21, 9, 18, 25, 11, 16 की माध्यिका (Median) ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "16",
+        "hi": "16"
+      },
+      "B": {
+        "en": "18",
+        "hi": "18"
+      },
+      "C": {
+        "en": "14",
+        "hi": "14"
+      },
+      "D": {
+        "en": "21",
+        "hi": "21"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Arranging in ascending order: 9, 11, 14, 16, 18, 21, 25. The 4th (middle) term is 16.",
+      "hi": "आरोही क्रम में रखने पर: 9, 11, 14, 16, 18, 21, 25। चौथा (मध्य) पद 16 है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-111",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "If 15th August 2026 is a Saturday, what day of the week will 26th January 2027 be?",
+      "hi": "यदि 15 अगस्त 2026 को शनिवार है, तो 26 जनवरी 2027 को सप्ताह का कौन-सा दिन होगा?"
+    },
+    "options": {
+      "A": {
+        "en": "Monday",
+        "hi": "सोमवार"
+      },
+      "B": {
+        "en": "Tuesday",
+        "hi": "मंगलवार"
+      },
+      "C": {
+        "en": "Wednesday",
+        "hi": "बुधवार"
+      },
+      "D": {
+        "en": "Thursday",
+        "hi": "गुरुवार"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Remaining days in Aug = 16, Sep = 30, Oct = 31, Nov = 30, Dec = 31, Jan = 26. Total = 164 days. 164 mod 7 = 3 odd days. Saturday + 3 = Tuesday.",
+      "hi": "अगस्त के शेष दिन = 16, सितं = 30, अक्टू = 31, नवं = 30, दिसं = 31, जन = 26। कुल = 164 दिन। 164 ÷ 7 का शेषफल = 3 विषम दिन। शनिवार + 3 = मंगलवार।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-112",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "A solid metallic cube of edge 6 cm is melted and recast into smaller cubes each of edge 2 cm. Find the ratio of the total surface area of the original cube to the sum of the total surface areas of all the smaller cubes.",
+      "hi": "6 सेमी कोर वाले एक ठोस धात्विक घन को पिघलाकर 2 सेमी कोर वाले छोटे घनों में ढाला जाता है। मूल घन के कुल पृष्ठीय क्षेत्रफल और सभी छोटे घनों के कुल पृष्ठीय क्षेत्रफलों के योग का अनुपात ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "1 : 3",
+        "hi": "1 : 3"
+      },
+      "B": {
+        "en": "1 : 9",
+        "hi": "1 : 9"
+      },
+      "C": {
+        "en": "1 : 27",
+        "hi": "1 : 27"
+      },
+      "D": {
+        "en": "3 : 1",
+        "hi": "3 : 1"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Number of small cubes = 6³ / 2³ = 216 / 8 = 27. TSA of big cube = 6 × 6² = 216 cm². Sum of TSA of 27 small cubes = 27 × (6 × 2²) = 27 × 24 = 648 cm². Ratio = 216 : 648 = 1 : 3.",
+      "hi": "छोटे घनों की संख्या = 6³ / 2³ = 27। बड़े घन का कुल पृष्ठीय क्षेत्रफल = 6 × 36 = 216 सेमी²। 27 छोटे घनों का कुल पृष्ठीय क्षेत्रफल = 27 × 24 = 648 सेमी²। अनुपात = 216 : 648 = 1 : 3।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-113",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "Convert 4 hours 35 minutes 40 seconds completely into seconds.",
+      "hi": "4 घंटे 35 मिनट 40 सेकंड को पूर्णतः सेकंड में परिवर्तित कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "16,540 seconds",
+        "hi": "16,540 सेकंड"
+      },
+      "B": {
+        "en": "14,440 seconds",
+        "hi": "14,440 सेकंड"
+      },
+      "C": {
+        "en": "16,440 seconds",
+        "hi": "16,440 सेकंड"
+      },
+      "D": {
+        "en": "15,540 seconds",
+        "hi": "15,540 सेकंड"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "(4 × 3600) + (35 × 60) + 40 = 14,400 + 2,100 + 40 = 16,540 seconds.",
+      "hi": "(4 × 3600) + (35 × 60) + 40 = 14,400 + 2,100 + 40 = 16,540 सेकंड।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-114",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "If 3^(x - y) = 27 and 3^(x + y) = 243, then find the value of x² - y².",
+      "hi": "यदि 3^(x - y) = 27 और 3^(x + y) = 243 है, तो x² - y² का मान ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "12",
+        "hi": "12"
+      },
+      "B": {
+        "en": "15",
+        "hi": "15"
+      },
+      "C": {
+        "en": "16",
+        "hi": "16"
+      },
+      "D": {
+        "en": "8",
+        "hi": "8"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "x - y = 3 and x + y = 5. By algebraic identity, x² - y² = (x + y)(x - y) = 5 × 3 = 15.",
+      "hi": "x - y = 3 तथा x + y = 5। सर्वसमिका से x² - y² = (x + y)(x - y) = 5 × 3 = 15।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-115",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "A Class 2 student writes '4003' when asked to write 'Four hundred three' in numerals. What does this error indicate?",
+      "hi": "कक्षा 2 का एक छात्र 'चार सौ तीन' को अंकों में लिखने के लिए कहने पर '4003' लिखता है। यह त्रुटि क्या दर्शाती है?"
+    },
+    "options": {
+      "A": {
+        "en": "The child has not understood the concept of place value",
+        "hi": "बच्चे ने स्थानीय मान की अवधारणा को नहीं समझा है"
+      },
+      "B": {
+        "en": "The child is careless and needs punitive handwriting drills",
+        "hi": "बच्चा लापरवाह है और उसे दंडात्मक लेखन अभ्यास की आवश्यकता है"
+      },
+      "C": {
+        "en": "The child cannot recognize digits 0 to 9",
+        "hi": "बच्चा 0 से 9 तक के अंकों को पहचान नहीं सकता"
+      },
+      "D": {
+        "en": "The child has dyscalculia with geometric shapes",
+        "hi": "बच्चे को ज्यामितीय आकृतियों संबंधी डिस्कैल्कुलिया है"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Writing 4003 for 403 is a classic place-value misconception where the child writes 400 followed literally by 3.",
+      "hi": "403 के लिए 4003 लिखना एक सामान्य स्थानीय मान भ्रांति है जहाँ बच्चा 400 के बाद सीधे 3 लिख देता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-116",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "According to Van Hiele's model of geometric thinking, at which level do primary children recognize shapes holistically by their visual appearance (e.g., calling a rectangle a 'door') without analyzing their properties?",
+      "hi": "वैन हीले के ज्यामितीय चिंतन के प्रतिमान के अनुसार, किस स्तर पर प्राथमिक बच्चे आकृतियों के गुणों का विश्लेषण किए बिना उनकी दृश्य बनावट के आधार पर समग्र रूप से उन्हें पहचानते हैं (जैसे आयत को 'दरवाजा' कहना)?"
+    },
+    "options": {
+      "A": {
+        "en": "Level 0: Visualization",
+        "hi": "स्तर 0: चाक्षुषीकरण (दृश्यीकरण)"
+      },
+      "B": {
+        "en": "Level 1: Analysis",
+        "hi": "स्तर 1: विश्लेषण"
+      },
+      "C": {
+        "en": "Level 2: Informal Deduction",
+        "hi": "स्तर 2: अनौपचारिक निगमन"
+      },
+      "D": {
+        "en": "Level 3: Formal Deduction",
+        "hi": "स्तर 3: औपचारिक निगमन"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "At Van Hiele Level 0 (Visualization), shapes are judged by overall appearance rather than geometric attributes.",
+      "hi": "वैन हीले के स्तर 0 (चाक्षुषीकरण) पर आकृतियों की पहचान ज्यामितीय गुणों के बजाय समग्र दृश्य रूप के आधार पर की जाती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-117",
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which teaching-learning material (TLM) is most effective for teaching decimal fractions like 0.1 and 0.01 to Class 4 students?",
+      "hi": "कक्षा 4 के छात्रों को 0.1 और 0.01 जैसी दशमलव भिन्नों को पढ़ाने के लिए कौन-सी शिक्षण-अधिगम सामग्री (TLM) सर्वाधिक प्रभावी है?"
+    },
+    "options": {
+      "A": {
+        "en": "Graph paper / 10×10 grid sheet",
+        "hi": "ग्राफ पेपर / 10×10 ग्रिड शीट"
+      },
+      "B": {
+        "en": "Protractor",
+        "hi": "चाँदा (प्रोट्रैक्टर)"
+      },
+      "C": {
+        "en": "Compass box",
+        "hi": "परकार बॉक्स"
+      },
+      "D": {
+        "en": "Wall clock",
+        "hi": "दीवार घड़ी"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "A 10×10 grid visually represents 1 whole divided into 10 strips (tenths, 0.1) and 100 squares (hundredths, 0.01).",
+      "hi": "10×10 ग्रिड 1 पूर्ण इकाई को 10 पट्टियों (दशांश, 0.1) और 100 वर्गों (शतांश, 0.01) में विभाजित करके स्पष्ट रूप से दर्शाता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-118",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "Consider the following statements regarding the nature of Mathematics at the primary stage:\nI. Mathematics deals with abstraction and logical reasoning built upon concrete experiences.\nII. NCF-2005 emphasizes 'mathematization of the child's thought processes' over mechanical formula memorization.\nIII. Error analysis in mathematics helps teachers diagnose conceptual misconceptions rather than merely deducting marks.\nWhich of the statements given above are correct?",
+      "hi": "प्राथमिक स्तर पर गणित की प्रकृति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. गणित मूर्त अनुभवों पर निर्मित अमूर्तता और तार्किक चिंतन से संबंधित है।\nII. NCF-2005 यांत्रिक सूत्र रटने के बजाय 'बच्चे की विचार प्रक्रिया के गणितीकरण' पर बल देता है।\nIII. गणित में त्रुटि विश्लेषण शिक्षकों को केवल अंक काटने के बजाय अवधारणात्मक भ्रांतियों का निदान करने में मदद करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "All three statements reflect established principles of primary mathematics pedagogy under NCF-2005.",
+      "hi": "तीनों कथन NCF-2005 के अंतर्गत प्राथमिक गणित शिक्षणशास्त्र के स्थापित सिद्धांतों को दर्शाते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-119",
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is the sum of the first 20 natural numbers?",
+      "hi": "प्रथम 20 प्राकृतिक संख्याओं का योगफल क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "190",
+        "hi": "190"
+      },
+      "B": {
+        "en": "200",
+        "hi": "200"
+      },
+      "C": {
+        "en": "210",
+        "hi": "210"
+      },
+      "D": {
+        "en": "220",
+        "hi": "220"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Sum = n(n + 1)/2 = 20 × 21 / 2 = 210.",
+      "hi": "योगफल = n(n + 1)/2 = 20 × 21 / 2 = 210।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-120",
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "question": {
+      "en": "If 5^x = 125 and 2^y = 32, find the value of (x + y)² - (x - y)².",
+      "hi": "यदि 5^x = 125 और 2^y = 32 है, तो (x + y)² - (x - y)² का मान ज्ञात कीजिए।"
+    },
+    "options": {
+      "A": {
+        "en": "40",
+        "hi": "40"
+      },
+      "B": {
+        "en": "60",
+        "hi": "60"
+      },
+      "C": {
+        "en": "64",
+        "hi": "64"
+      },
+      "D": {
+        "en": "30",
+        "hi": "30"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "5^x = 5³ => x = 3; 2^y = 2⁵ => y = 5. Using (x + y)² - (x - y)² = 4xy = 4 × 3 × 5 = 60.",
+      "hi": "5^x = 5³ => x = 3; 2^y = 2⁵ => y = 5। (x + y)² - (x - y)² = 4xy = 4 × 3 × 5 = 60।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-121",
+    "category": "Environmental Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which gas constitutes the largest proportion of Earth's dry atmosphere?",
+      "hi": "पृथ्वी के शुष्क वायुमंडल में किस गैस का अनुपात सर्वाधिक है?"
+    },
+    "options": {
+      "A": {
+        "en": "Oxygen",
+        "hi": "ऑक्सीजन"
+      },
+      "B": {
+        "en": "Nitrogen",
+        "hi": "नाइट्रोजन"
+      },
+      "C": {
+        "en": "Carbon dioxide",
+        "hi": "कार्बन डाइऑक्साइड"
+      },
+      "D": {
+        "en": "Argon",
+        "hi": "आर्गन"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Nitrogen makes up approximately 78.08% of Earth's dry atmosphere, followed by Oxygen at ~20.95%.",
+      "hi": "पृथ्वी के शुष्क वायुमंडल में नाइट्रोजन लगभग 78.08% है, जिसके बाद ऑक्सीजन लगभग 20.95% है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-122",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "In a terrestrial grazing food chain (Grass -> Grasshopper -> Frog -> Snake -> Eagle), if 10,000 Joules of solar energy is captured by grass as biomass, how much energy is available to the Frog according to Lindeman's 10% Law?",
+      "hi": "एक स्थलीय चारण खाद्य श्रृंखला (घास -> टिड्डा -> मेंढक -> साँप -> बाज) में, यदि घास द्वारा जैवभार के रूप में 10,000 जूल ऊर्जा संचित की जाती है, तो लिंडमैन के 10% नियम के अनुसार मेंढक को कितनी ऊर्जा उपलब्ध होगी?"
+    },
+    "options": {
+      "A": {
+        "en": "1,000 Joules",
+        "hi": "1,000 जूल"
+      },
+      "B": {
+        "en": "100 Joules",
+        "hi": "100 जूल"
+      },
+      "C": {
+        "en": "10 Joules",
+        "hi": "10 जूल"
+      },
+      "D": {
+        "en": "1 Joule",
+        "hi": "1 जूल"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Grass (10,000 J) -> Grasshopper (1,000 J) -> Frog (100 J) -> Snake (10 J) -> Eagle (1 J).",
+      "hi": "घास (10,000 जूल) -> टिड्डा (1,000 जूल) -> मेंढक (100 जूल) -> साँप (10 जूल) -> बाज (1 जूल)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-123",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Vitamin) with List-II (Deficiency Disease):\n1. Vitamin A\n2. Vitamin B1 (Thiamine)\n3. Vitamin C\n4. Vitamin D\nList-II:\na. Scurvy\nb. Rickets\nc. Night Blindness (Nyctalopia)\nd. Beriberi",
+      "hi": "सूची-I (विटामिन) को सूची-II (कमी से होने वाला रोग) से सुमेलित कीजिए:\n1. विटामिन A\n2. विटामिन B1 (थायमिन)\n3. विटामिन C\n4. विटामिन D\nसूची-II:\na. स्कर्वी\nb. रिकेट्स (सूखा रोग)\nc. रतौंधी\nd. बेरी-बेरी"
+    },
+    "options": {
+      "A": {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      },
+      "B": {
+        "en": "1-d, 2-c, 3-a, 4-b",
+        "hi": "1-d, 2-c, 3-a, 4-b"
+      },
+      "C": {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      },
+      "D": {
+        "en": "1-b, 2-d, 3-a, 4-c",
+        "hi": "1-b, 2-d, 3-a, 4-c"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Vitamin A -> Night blindness; Vitamin B1 -> Beriberi; Vitamin C -> Scurvy; Vitamin D -> Rickets.",
+      "hi": "विटामिन A -> रतौंधी; विटामिन B1 -> बेरी-बेरी; विटामिन C -> स्कर्वी; विटामिन D -> रिकेट्स।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-124",
+    "category": "Environmental Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which is the only National Park located in Uttar Pradesh, famous for Swamp Deer (Barasingha) and Tigers?",
+      "hi": "उत्तर प्रदेश में स्थित एकमात्र राष्ट्रीय उद्यान कौन-सा है, जो बारहसिंगा और बाघों के लिए प्रसिद्ध है?"
+    },
+    "options": {
+      "A": {
+        "en": "Dudhwa National Park",
+        "hi": "दुधवा राष्ट्रीय उद्यान"
+      },
+      "B": {
+        "en": "Jim Corbett National Park",
+        "hi": "जिम कॉर्बेट राष्ट्रीय उद्यान"
+      },
+      "C": {
+        "en": "Kaziranga National Park",
+        "hi": "काजीरंगा राष्ट्रीय उद्यान"
+      },
+      "D": {
+        "en": "Valmiki National Park",
+        "hi": "वाल्मीकि राष्ट्रीय उद्यान"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Dudhwa National Park in Lakhimpur Kheri district is the sole National Park in Uttar Pradesh.",
+      "hi": "लखीमपुर खीरी जिले में स्थित दुधवा राष्ट्रीय उद्यान उत्तर प्रदेश का एकमात्र राष्ट्रीय उद्यान है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-125",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which river is known as the 'Sorrow of Bihar' due to its frequent course changes and devastating floods?",
+      "hi": "अपना मार्ग बार-बार बदलने और विनाशकारी बाढ़ के कारण किस नदी को 'बिहार का शोक' कहा जाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Kosi",
+        "hi": "कोसी"
+      },
+      "B": {
+        "en": "Son",
+        "hi": "सोन"
+      },
+      "C": {
+        "en": "Gandak",
+        "hi": "गंडक"
+      },
+      "D": {
+        "en": "Gomti",
+        "hi": "गोमती"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "The Kosi River carries heavy silt from Nepal and frequently shifts its braided channels across northern Bihar.",
+      "hi": "कोसी नदी नेपाल से भारी गाद लाती है और उत्तरी बिहार में बार-बार अपना मार्ग बदलती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-126",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Consider the following statements regarding Fundamental Rights under the Constitution of India:\nI. Right to Education (Article 21A) guarantees free and compulsory education to all children aged 6 to 14 years.\nII. Right to Property was deleted from the list of Fundamental Rights by the 44th Constitutional Amendment Act, 1978.\nIII. Article 32 was described by Dr. B.R. Ambedkar as the 'heart and soul' of the Constitution.\nWhich of the statements given above are correct?",
+      "hi": "भारत के संविधान के अंतर्गत मौलिक अधिकारों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. शिक्षा का अधिकार (अनुच्छेद 21A) 6 से 14 वर्ष की आयु के सभी बच्चों को निःशुल्क और अनिवार्य शिक्षा की गारंटी देता है।\nII. 44वें संविधान संशोधन अधिनियम, 1978 द्वारा संपत्ति के अधिकार को मौलिक अधिकारों की सूची से हटा दिया गया था।\nIII. डॉ. बी.आर. अम्बेडकर ने अनुच्छेद 32 को संविधान की 'आत्मा और हृदय' कहा था।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "D",
+    "explanation": {
+      "en": "All three constitutional facts (Article 21A, 44th Amendment 1978, and Article 32 Constitutional Remedies) are accurate.",
+      "hi": "तीनों संवैधानिक तथ्य (अनुच्छेद 21A, 44वाँ संशोधन 1978, तथा अनुच्छेद 32 संवैधानिक उपचारों का अधिकार) पूर्णतः सत्य हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-127",
+    "category": "Environmental Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "On which date is 'World Environment Day' celebrated globally every year?",
+      "hi": "प्रतिवर्ष विश्व भर में 'विश्व पर्यावरण दिवस' किस तिथि को मनाया जाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "22 April",
+        "hi": "22 अप्रैल"
+      },
+      "B": {
+        "en": "5 June",
+        "hi": "5 जून"
+      },
+      "C": {
+        "en": "16 September",
+        "hi": "16 सितंबर"
+      },
+      "D": {
+        "en": "2 February",
+        "hi": "2 फरवरी"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "World Environment Day is observed on 5 June (22 April is Earth Day, 16 Sept is Ozone Day, 2 Feb is Wetlands Day).",
+      "hi": "विश्व पर्यावरण दिवस 5 जून को मनाया जाता है (22 अप्रैल पृथ्वी दिवस, 16 सितंबर ओजोन दिवस, 2 फरवरी आर्द्रभूमि दिवस)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-128",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which layer of the atmosphere contains the ozone layer that absorbs harmful ultraviolet (UV) radiation from the Sun?",
+      "hi": "वायुमंडल की किस परत में ओजोन परत पाई जाती है जो सूर्य से आने वाली हानिकारक पराबैंगनी (UV) विकिरण को अवशोषित करती है?"
+    },
+    "options": {
+      "A": {
+        "en": "Troposphere",
+        "hi": "क्षोभमंडल"
+      },
+      "B": {
+        "en": "Stratosphere",
+        "hi": "समतापमंडल"
+      },
+      "C": {
+        "en": "Mesosphere",
+        "hi": "मध्यमंडल"
+      },
+      "D": {
+        "en": "Thermosphere",
+        "hi": "तापमंडल"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The stratospheric ozone layer (roughly 15–35 km altitude) shields terrestrial life from harmful solar UV-B radiation.",
+      "hi": "समतापमंडलीय ओजोन परत (लगभग 15–35 किमी ऊँचाई) स्थलीय जीवन को सूर्य की हानिकारक पराबैंगनी किरणों से बचाती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-129",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "The Chipko Movement of the 1970s, aimed at preventing commercial deforestation in the Himalayan region, was prominently led by:",
+      "hi": "1970 के दशक में हिमालयी क्षेत्र में व्यावसायिक वनों की कटाई को रोकने हेतु चलाए गए चिपको आंदोलन का प्रमुख नेतृत्व किसने किया था?"
+    },
+    "options": {
+      "A": {
+        "en": "Sunderlal Bahuguna and Gaura Devi",
+        "hi": "सुंदरलाल बहुगुणा और गौरा देवी"
+      },
+      "B": {
+        "en": "Medha Patkar",
+        "hi": "मेधा पाटकर"
+      },
+      "C": {
+        "en": "Salim Ali",
+        "hi": "सलीम अली"
+      },
+      "D": {
+        "en": "M.S. Swaminathan",
+        "hi": "एम.एस. स्वामीनाथन"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Sunderlal Bahuguna, Chandi Prasad Bhatt, and Gaura Devi led the Chipko forest conservation movement in Uttarakhand.",
+      "hi": "सुंदरलाल बहुगुणा, चंडी प्रसाद भट्ट और गौरा देवी ने उत्तराखंड में चिपको वन संरक्षण आंदोलन का नेतृत्व किया।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-130",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Assertion (A): In India, the Tropic of Cancer (23°30' N) passes through eight states, dividing the country into almost two equal climatic halves.\nReason (R): Uttar Pradesh is one of the eight Indian states through which the Tropic of Cancer passes.\nChoose the correct option:",
+      "hi": "अभिकथन (A): भारत में कर्क रेखा (23°30' उत्तरी अक्षांश) आठ राज्यों से होकर गुजरती है और देश को लगभग दो बराबर जलवायु भागों में विभाजित करती है।\nकारण (R): उत्तर प्रदेश उन आठ भारतीय राज्यों में से एक है जिनसे होकर कर्क रेखा गुजरती है।\nसही विकल्प चुनिए:"
+    },
+    "options": {
+      "A": {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "hi": "(A) और (R) दोनों सत्य हैं, और (R) (A) की सही व्याख्या है।"
+      },
+      "B": {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "hi": "(A) और (R) दोनों सत्य हैं, किंतु (R) (A) की सही व्याख्या नहीं है।"
+      },
+      "C": {
+        "en": "(A) is true, but (R) is false.",
+        "hi": "(A) सत्य है, किंतु (R) असत्य है।"
+      },
+      "D": {
+        "en": "(A) is false, but (R) is true.",
+        "hi": "(A) असत्य है, किंतु (R) सत्य है।"
+      }
+    },
+    "correct_option": "C",
+    "explanation": {
+      "en": "Tropic of Cancer passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram. It does NOT pass through Uttar Pradesh (82°30' E IST meridian passes near Mirzapur/Prayagraj in UP).",
+      "hi": "कर्क रेखा 8 राज्यों—गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम से गुजरती है, उत्तर प्रदेश से नहीं (उ.प्र. से 82°30' पूर्वी देशांतर मानक समय रेखा गुजरती है)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-131",
+    "category": "Environmental Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which insectivorous plant traps insects in modified pitcher-shaped leaves to fulfill its nitrogen requirement?",
+      "hi": "कौन-सा कीटभक्षी पौधा अपनी नाइट्रोजन की आवश्यकता को पूरा करने के लिए घड़े के आकार की रूपांतरित पत्तियों में कीटों को फँसाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Nepenthes (Pitcher Plant)",
+        "hi": "नेपेंथिस (घटपर्णी पौधा)"
+      },
+      "B": {
+        "en": "Cuscuta (Amarbel)",
+        "hi": "कस्कुटा (अमरबेल)"
+      },
+      "C": {
+        "en": "Rafflesia",
+        "hi": "रैफ्लेशिया"
+      },
+      "D": {
+        "en": "Opuntia (Cactus)",
+        "hi": "नागफनी"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Nepenthes grows in nitrogen-deficient soils (such as in Meghalaya) and supplements nitrogen by digesting trapped insects.",
+      "hi": "नेपेंथिस (घटपर्णी) नाइट्रोजन की कमी वाली मिट्टी (जैसे मेघालय) में उगता है और कीटों को पचाकर नाइट्रोजन की पूर्ति करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-132",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which classical dance form originated in Uttar Pradesh and is traditionally associated with storytelling ('Katha') in temples and royal courts?",
+      "hi": "किस शास्त्रीय नृत्य शैली की उत्पत्ति उत्तर प्रदेश में हुई और जो पारंपरिक रूप से मंदिरों एवं दरबारों में कथावाचन ('कथा') से जुड़ी है?"
+    },
+    "options": {
+      "A": {
+        "en": "Kathak",
+        "hi": "कथक"
+      },
+      "B": {
+        "en": "Kathakali",
+        "hi": "कथकली"
+      },
+      "C": {
+        "en": "Kuchipudi",
+        "hi": "कुचिपुड़ी"
+      },
+      "D": {
+        "en": "Sattriya",
+        "hi": "सत्त्रिया"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Kathak is the classical dance form of Uttar Pradesh (Lucknow and Banaras gharanas).",
+      "hi": "कथक उत्तर प्रदेश (लखनऊ और बनारस घराना) की प्रमुख शास्त्रीय नृत्य शैली है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-133",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Soil Type in India) with List-II (Key Characteristic):\n1. Alluvial Soil\n2. Black (Regur) Soil\n3. Laterite Soil\n4. Red Soil\nList-II:\na. High moisture retention; ideal for cotton cultivation\nb. Most widespread fertile soil deposited by Himalayan rivers\nc. Formed by intense leaching under high temperature and heavy rainfall\nd. Rich in iron oxide, giving a reddish colour",
+      "hi": "सूची-I (भारत में मृदा प्रकार) को सूची-II (मुख्य विशेषता) से सुमेलित कीजिए:\n1. जलोढ़ मृदा\n2. काली (रेगुर) मृदा\n3. लैटेराइट मृदा\n4. लाल मृदा\nसूची-II:\na. उच्च नमी धारण क्षमता; कपास की खेती के लिए आदर्श\nb. हिमालयी नदियों द्वारा निक्षेपित सर्वाधिक विस्तृत उपजाऊ मृदा\nc. उच्च तापमान और भारी वर्षा के तहत तीव्र निक्षालन से निर्मित\nd. लौह ऑक्साइड से समृद्ध, जिससे लाल रंग प्राप्त होता है"
+    },
+    "options": {
+      "A": {
+        "en": "1-b, 2-a, 3-c, 4-d",
+        "hi": "1-b, 2-a, 3-c, 4-d"
+      },
+      "B": {
+        "en": "1-a, 2-b, 3-c, 4-d",
+        "hi": "1-a, 2-b, 3-c, 4-d"
+      },
+      "C": {
+        "en": "1-b, 2-c, 3-a, 4-d",
+        "hi": "1-b, 2-c, 3-a, 4-d"
+      },
+      "D": {
+        "en": "1-d, 2-a, 3-c, 4-b",
+        "hi": "1-d, 2-a, 3-c, 4-b"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Alluvial = river-deposited fertile plains (1-b); Black/Regur = cotton soil (2-a); Laterite = leached tropical soil (3-c); Red = iron oxide colour (4-d).",
+      "hi": "जलोढ़ = नदियों द्वारा निक्षेपित उपजाऊ मैदान (1-b); काली/रेगुर = कपास मृदा (2-a); लैटेराइट = तीव्र निक्षालन से निर्मित (3-c); लाल = लौह ऑक्साइड युक्त (4-d)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-134",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which international environmental protocol is specifically aimed at phasing out ozone-depleting substances such as Chlorofluorocarbons (CFCs)?",
+      "hi": "कौन-सा अंतर्राष्ट्रीय पर्यावरणीय प्रोटोकॉल विशेष रूप से क्लोरोफ्लोरोकार्बन (CFCs) जैसे ओजोन-क्षयकारी पदार्थों को चरणबद्ध तरीके से समाप्त करने के उद्देश्य से बनाया गया है?"
+    },
+    "options": {
+      "A": {
+        "en": "Kyoto Protocol",
+        "hi": "क्योटो प्रोटोकॉल"
+      },
+      "B": {
+        "en": "Montreal Protocol",
+        "hi": "मॉन्ट्रियल प्रोटोकॉल"
+      },
+      "C": {
+        "en": "Nagoya Protocol",
+        "hi": "नागोया प्रोटोकॉल"
+      },
+      "D": {
+        "en": "Cartagena Protocol",
+        "hi": "कार्टाजेना प्रोटोकॉल"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The Montreal Protocol (1987) regulates the production and consumption of ozone-depleting substances.",
+      "hi": "मॉन्ट्रियल प्रोटोकॉल (1987) ओजोन-क्षयकारी पदार्थों के उत्पादन और उपभोग को नियंत्रित करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-135",
+    "category": "Environmental Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which planet in our Solar System is known as the 'Morning Star' or 'Evening Star' and is the hottest planet due to its dense carbon dioxide atmosphere?",
+      "hi": "हमारे सौरमंडल का कौन-सा ग्रह 'भोर का तारा' या 'साँझ का तारा' कहलाता है और अपने सघन कार्बन डाइऑक्साइड वायुमंडल के कारण सबसे गर्म ग्रह है?"
+    },
+    "options": {
+      "A": {
+        "en": "Mercury",
+        "hi": "बुध"
+      },
+      "B": {
+        "en": "Venus",
+        "hi": "शुक्र"
+      },
+      "C": {
+        "en": "Mars",
+        "hi": "मंगल"
+      },
+      "D": {
+        "en": "Jupiter",
+        "hi": "बृहस्पति"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Venus has a thick CO2 atmosphere causing a runaway greenhouse effect, making it hotter than Mercury.",
+      "hi": "शुक्र ग्रह का सघन CO2 वायुमंडल तीव्र ग्रीनहाउस प्रभाव उत्पन्न करता है, जिससे यह बुध से भी अधिक गर्म है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-136",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Under the 73rd Constitutional Amendment Act, 1992, what minimum percentage of total seats is reserved for women in Panchayati Raj Institutions?",
+      "hi": "73वें संविधान संशोधन अधिनियम, 1992 के अंतर्गत पंचायती राज संस्थाओं में महिलाओं के लिए कुल सीटों का न्यूनतम कितना प्रतिशत आरक्षित है?"
+    },
+    "options": {
+      "A": {
+        "en": "25%",
+        "hi": "25%"
+      },
+      "B": {
+        "en": "33% (One-third)",
+        "hi": "33% (एक-तिहाई)"
+      },
+      "C": {
+        "en": "40%",
+        "hi": "40%"
+      },
+      "D": {
+        "en": "50%",
+        "hi": "50%"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Article 243D mandates a minimum of one-third (33%) reservation for women across all tiers of Panchayati Raj (some states have raised it to 50%).",
+      "hi": "अनुच्छेद 243D पंचायती राज के सभी स्तरों पर महिलाओं के लिए न्यूनतम एक-तिहाई (33%) आरक्षण अनिवार्य करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-137",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Arrange the following landmarks of the Indian National Movement in chronological order from earliest to latest:\n1. Non-Cooperation Movement launch\n2. Dandi Salt March\n3. Quit India Resolution\n4. Jallianwala Bagh Massacre\nSelect the correct code:",
+      "hi": "भारतीय राष्ट्रीय आंदोलन की निम्नलिखित प्रमुख घटनाओं को कालानुक्रमिक क्रम (पहले से बाद में) में व्यवस्थित कीजिए:\n1. असहयोग आंदोलन का प्रारंभ\n2. दांडी नमक यात्रा\n3. भारत छोड़ो प्रस्ताव\n4. जलियाँवाला बाग हत्याकांड\nसही कूट चुनिए:"
+    },
+    "options": {
+      "A": {
+        "en": "4 - 1 - 2 - 3",
+        "hi": "4 - 1 - 2 - 3"
+      },
+      "B": {
+        "en": "1 - 4 - 2 - 3",
+        "hi": "1 - 4 - 2 - 3"
+      },
+      "C": {
+        "en": "4 - 2 - 1 - 3",
+        "hi": "4 - 2 - 1 - 3"
+      },
+      "D": {
+        "en": "1 - 2 - 4 - 3",
+        "hi": "1 - 2 - 4 - 3"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Jallianwala Bagh (April 1919) -> Non-Cooperation Movement (Aug 1920) -> Dandi March (March–April 1930) -> Quit India Resolution (Aug 1942).",
+      "hi": "जलियाँवाला बाग हत्याकांड (अप्रैल 1919) -> असहयोग आंदोलन (अगस्त 1920) -> दांडी यात्रा (मार्च-अप्रैल 1930) -> भारत छोड़ो प्रस्ताव (अगस्त 1942)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-138",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which disease is caused by the bite of an infected female Anopheles mosquito?",
+      "hi": "संक्रमित मादा एनोफिलीज मच्छर के काटने से कौन-सा रोग होता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Dengue",
+        "hi": "डेंगू"
+      },
+      "B": {
+        "en": "Malaria",
+        "hi": "मलेरिया"
+      },
+      "C": {
+        "en": "Chikungunya",
+        "hi": "चिकनगुनिया"
+      },
+      "D": {
+        "en": "Cholera",
+        "hi": "हैजा"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "Malaria (caused by Plasmodium protozoa) is transmitted by the female Anopheles mosquito, whereas Aedes aegypti transmits Dengue and Chikungunya.",
+      "hi": "मलेरिया (प्लाज्मोडियम प्रोटोजोआ जनित) मादा एनोफिलीज मच्छर से फैलता है, जबकि एडीज इजिप्टी डेंगू और चिकनगुनिया फैलाता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-139",
+    "category": "Environmental Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which animal is the State Animal of Uttar Pradesh?",
+      "hi": "उत्तर प्रदेश का राजकीय पशु कौन-सा है?"
+    },
+    "options": {
+      "A": {
+        "en": "Swamp Deer (Barasingha)",
+        "hi": "बारहसिंगा"
+      },
+      "B": {
+        "en": "Bengal Tiger",
+        "hi": "बंगाल टाइगर"
+      },
+      "C": {
+        "en": "Indian Elephant",
+        "hi": "भारतीय हाथी"
+      },
+      "D": {
+        "en": "One-horned Rhinoceros",
+        "hi": "एक सींग वाला गैंडा"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "The Swamp Deer (Barasingha) is the State Animal of Uttar Pradesh; Sarus Crane is the State Bird.",
+      "hi": "बारहसिंगा उत्तर प्रदेश का राजकीय पशु है; सारस क्रेन राजकीय पक्षी है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-140",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Consider the following statements regarding 'Eutrophication' in freshwater lakes:\nI. It is caused by excessive enrichment of water bodies with nitrates and phosphates from agricultural runoff and sewage.\nII. It triggers dense algal blooms that block sunlight to submerged aquatic plants.\nIII. Decomposition of dead algae increases Dissolved Oxygen (DO) levels, helping fish thrive.\nWhich of the statements given above are correct?",
+      "hi": "मीठे पानी की झीलों में 'सुपोषण' (Eutrophication) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. यह कृषि अपवाह और सीवेज से प्राप्त नाइट्रेट तथा फॉस्फेट द्वारा जल निकायों के अत्यधिक पोषक संवर्धन के कारण होता है।\nII. इससे सघन शैवाल प्रस्फुटन (एल्गल ब्लूम) होता है जो जलमग्न जलीय पौधों तक सूर्य का प्रकाश रोक देता है।\nIII. मृत शैवाल के अपघटन से घुलित ऑक्सीजन (DO) का स्तर बढ़ जाता है, जिससे मछलियों को पनपने में मदद मिलती है।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Statements I and II are correct. Statement III is false because bacterial decomposition of dead algae sharply depletes Dissolved Oxygen (increasing BOD), causing mass fish mortality.",
+      "hi": "कथन I और II सही हैं। कथन III गलत है क्योंकि मृत शैवाल का जीवाणु अपघटन घुलित ऑक्सीजन (DO) को तेजी से कम कर देता है, जिससे मछलियों की मृत्यु हो जाती है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-141",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "In the NCERT primary EVS curriculum (Classes 3–5), which of the following is one of the six broad thematic areas rather than a separate compartmentalized subject?",
+      "hi": "NCERT प्राथमिक पर्यावरण अध्ययन (कक्षा 3–5) पाठ्यचर्या में, निम्नलिखित में से कौन-सा एक अलग खंडित विषय होने के बजाय छह व्यापक विषयगत क्षेत्रों (थीम) में से एक है?"
+    },
+    "options": {
+      "A": {
+        "en": "Family and Friends",
+        "hi": "परिवार और मित्र"
+      },
+      "B": {
+        "en": "Organic Chemistry",
+        "hi": "कार्बनिक रसायन विज्ञान"
+      },
+      "C": {
+        "en": "World Political History",
+        "hi": "विश्व राजनीतिक इतिहास"
+      },
+      "D": {
+        "en": "Macroeconomics",
+        "hi": "समष्टि अर्थशास्त्र"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "The six NCERT primary EVS themes are: Family & Friends, Food, Shelter, Water, Travel, and Things We Make and Do.",
+      "hi": "NCERT प्राथमिक EVS के छह मुख्य थीम हैं: परिवार और मित्र, भोजन, आश्रय, पानी, यात्रा, तथा हम चीजें कैसे बनाते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-142",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which traditional rainwater harvesting structure is commonly found in Rajasthan and Gujarat with stepped wells leading down to stored groundwater?",
+      "hi": "राजस्थान और गुजरात में सामान्यतः पाई जाने वाली कौन-सी पारंपरिक वर्षा जल संचयन संरचना है जिसमें संचित भूजल तक जाने के लिए सीढ़ियाँ बनी होती हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "Baoli (Stepwell)",
+        "hi": "बावड़ी (सीढ़ीदार कुआँ)"
+      },
+      "B": {
+        "en": "Bamboo drip pipe",
+        "hi": "बाँस ड्रिप पाइप"
+      },
+      "C": {
+        "en": "Zabo pond",
+        "hi": "जाबो तालाब"
+      },
+      "D": {
+        "en": "Kuhl canal",
+        "hi": "कुल्ह नहर"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Baolis (stepwells) are traditional community rainwater storage and conservation structures in arid/semi-arid western India.",
+      "hi": "बावड़ियाँ शुष्क और अर्ध-शुष्क पश्चिमी भारत में वर्षा जल भंडारण एवं संरक्षण की पारंपरिक सामुदायिक संरचनाएँ हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-143",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Match List-I (Indian Wildlife Sanctuary / Reserve) with List-II (State):\n1. Chandraprabha Wildlife Sanctuary\n2. Silent Valley National Park\n3. Gir National Park\n4. Dachigam National Park\nList-II:\na. Gujarat\nb. Jammu & Kashmir\nc. Uttar Pradesh\nd. Kerala",
+      "hi": "सूची-I (भारतीय वन्यजीव अभयारण्य / उद्यान) को सूची-II (राज्य/केंद्र शासित प्रदेश) से सुमेलित कीजिए:\n1. चंद्रप्रभा वन्यजीव अभयारण्य\n2. साइलेंट वैली राष्ट्रीय उद्यान\n3. गिर राष्ट्रीय उद्यान\n4. दाचीगाम राष्ट्रीय उद्यान\nसूची-II:\na. गुजरात\nb. जम्मू एवं कश्मीर\nc. उत्तर प्रदेश\nd. केरल"
+    },
+    "options": {
+      "A": {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      },
+      "B": {
+        "en": "1-a, 2-d, 3-c, 4-b",
+        "hi": "1-a, 2-d, 3-c, 4-b"
+      },
+      "C": {
+        "en": "1-c, 2-b, 3-a, 4-d",
+        "hi": "1-c, 2-b, 3-a, 4-d"
+      },
+      "D": {
+        "en": "1-d, 2-c, 3-a, 4-b",
+        "hi": "1-d, 2-c, 3-a, 4-b"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Chandraprabha (Chandauli, UP), Silent Valley (Kerala), Gir (Asiatic lions, Gujarat), Dachigam (Hangul deer, J&K).",
+      "hi": "चंद्रप्रभा (चंदौली, उ.प्र.), साइलेंट वैली (केरल), गिर (एशियाई शेर, गुजरात), दाचीगाम (हंगुल, जम्मू-कश्मीर)।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-144",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Read the following statements about 'Biomagnification' in an aquatic ecosystem:\nI. Non-biodegradable toxicants like DDT and mercury increase in concentration at each successive trophic level.\nII. Fish-eating birds at the apex of the food chain suffer severe calcium metabolism disruption and thinning of eggshells.\nIII. Phytoplankton at the base of the pyramid contain the highest concentration of DDT per unit body mass.\nWhich statements are valid?",
+      "hi": "जलीय पारिस्थितिकी तंत्र में 'जैव-आवर्धन' (Biomagnification) के बारे में निम्नलिखित कथनों को पढ़िए:\nI. DDT और पारा जैसे अजैव-निम्नीकरणीय विषाक्त पदार्थों की सांद्रता प्रत्येक क्रमिक पोषी स्तर पर बढ़ती जाती है।\nII. खाद्य श्रृंखला के शीर्ष पर स्थित मछली खाने वाले पक्षियों में कैल्शियम चयापचय बाधित होता है और अंडे के छिलके पतले हो जाते हैं।\nIII. पिरामिड के आधार पर स्थित पादपप्लवक (फाइटोप्लांकटन) में प्रति इकाई शरीर द्रव्यमान DDT की सांद्रता सर्वाधिक होती है।\nकौन-से कथन मान्य हैं?"
+    },
+    "options": {
+      "A": {
+        "en": "I and II only",
+        "hi": "केवल I और II"
+      },
+      "B": {
+        "en": "II and III only",
+        "hi": "केवल II और III"
+      },
+      "C": {
+        "en": "I and III only",
+        "hi": "केवल I और III"
+      },
+      "D": {
+        "en": "I, II and III",
+        "hi": "I, II और III"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "In biomagnification, toxin concentration magnifies upward from lowest in phytoplankton to highest in top predators (birds), making III false.",
+      "hi": "जैव-आवर्धन में विषाक्त पदार्थों की सांद्रता पादपप्लवक में सबसे कम और शीर्ष परभक्षी पक्षियों में सर्वाधिक होती है, अतः कथन III असत्य है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-145",
+    "category": "Environmental Studies",
+    "difficulty": "easy",
+    "question": {
+      "en": "Why is Environmental Studies (EVS) taught as an integrated subject rather than separate Science and Social Science textbooks in Classes 3 to 5?",
+      "hi": "कक्षा 3 से 5 में पर्यावरण अध्ययन (EVS) को अलग-अलग विज्ञान और सामाजिक विज्ञान की पाठ्यपुस्तकों के बजाय एकीकृत विषय के रूप में क्यों पढ़ाया जाता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Because primary children view their surroundings holistically rather than in compartmentalized disciplines",
+        "hi": "क्योंकि प्राथमिक बच्चे अपने परिवेश को खंडित विषयों के बजाय समग्र रूप से देखते हैं"
+      },
+      "B": {
+        "en": "To reduce the number of teachers recruited in schools",
+        "hi": "विद्यालयों में भर्ती होने वाले शिक्षकों की संख्या कम करने के लिए"
+      },
+      "C": {
+        "en": "Because science concepts are not taught before Class 8",
+        "hi": "क्योंकि कक्षा 8 से पहले विज्ञान की अवधारणाएँ नहीं पढ़ाई जातीं"
+      },
+      "D": {
+        "en": "To eliminate project work and field visits",
+        "hi": "परियोजना कार्य और क्षेत्र भ्रमण को समाप्त करने के लिए"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Young learners perceive their immediate world holistically, so NCF-2005 integrates Science, Social Studies, and Environmental Education into EVS.",
+      "hi": "छोटे शिक्षार्थी अपने आसपास की दुनिया को समग्र रूप से देखते हैं, इसलिए NCF-2005 विज्ञान, सामाजिक अध्ययन और पर्यावरण शिक्षा को EVS में एकीकृत करता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-146",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "A Class 4 EVS teacher plans a field trip to a local pottery workshop and asks children to observe clay preparation, potter's wheel motion, and kiln firing. What is the primary pedagogical value of this activity?",
+      "hi": "कक्षा 4 की एक EVS शिक्षिका स्थानीय कुम्हार कार्यशाला के क्षेत्र भ्रमण की योजना बनाती हैं और बच्चों से मिट्टी तैयार करने, चाक की गति और भट्टी में पकाने का अवलोकन करने को कहती हैं। इस गतिविधि का प्राथमिक शैक्षणिक मूल्य क्या है?"
+    },
+    "options": {
+      "A": {
+        "en": "Providing direct experiential learning and connecting classroom knowledge with community artisans",
+        "hi": "प्रत्यक्ष अनुभवात्मक अधिगम प्रदान करना और कक्षा के ज्ञान को सामुदायिक कारीगरों से जोड़ना"
+      },
+      "B": {
+        "en": "Keeping students away from textbooks for a day",
+        "hi": "छात्रों को एक दिन के लिए पाठ्यपुस्तकों से दूर रखना"
+      },
+      "C": {
+        "en": "Testing students' memorization of pottery history dates",
+        "hi": "मिट्टी के बर्तनों के ऐतिहासिक तिथियों की स्मृति का परीक्षण करना"
+      },
+      "D": {
+        "en": "Replacing all written assessments with clay modeling",
+        "hi": "सभी लिखित आकलनों को मिट्टी के मॉडल बनाने से प्रतिस्थापित करना"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Field visits build first-hand observation skills, experiential understanding, and respect for local crafts and community livelihoods.",
+      "hi": "क्षेत्र भ्रमण प्रत्यक्ष अवलोकन कौशल, अनुभवात्मक समझ तथा स्थानीय शिल्प एवं सामुदायिक आजीविका के प्रति सम्मान विकसित करते हैं।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-147",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which of the following are appropriate indicators for assessing learning in primary EVS?\n1. Observation and reporting\n2. Discussion and expression\n3. Questioning and experimentation\n4. Rote recall of encyclopedia definitions\nSelect the correct combination:",
+      "hi": "प्राथमिक EVS में अधिगम के आकलन के लिए निम्नलिखित में से कौन-से उपयुक्त संकेतक हैं?\n1. अवलोकन और रिपोर्टिंग\n2. चर्चा और अभिव्यक्ति\n3. प्रश्न पूछना और प्रयोग करना\n4. विश्वकोश की परिभाषाओं को रटना\nसही संयोजन चुनिए:"
+    },
+    "options": {
+      "A": {
+        "en": "1, 2 and 3 only",
+        "hi": "केवल 1, 2 और 3"
+      },
+      "B": {
+        "en": "1, 2 and 4 only",
+        "hi": "केवल 1, 2 और 4"
+      },
+      "C": {
+        "en": "2, 3 and 4 only",
+        "hi": "केवल 2, 3 और 4"
+      },
+      "D": {
+        "en": "1, 2, 3 and 4",
+        "hi": "1, 2, 3 और 4"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "NCERT's EVS assessment framework emphasizes process skills—observation, reporting, discussion, expression, questioning, and experimentation—over rote recall.",
+      "hi": "NCERT का EVS आकलन ढाँचा रटने के बजाय प्रक्रिया कौशलों—अवलोकन, रिपोर्टिंग, चर्चा, अभिव्यक्ति, प्रश्न पूछने और प्रयोग करने—पर बल देता है।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-148",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which Constitutional Amendment lowered the voting age in India from 21 years to 18 years?",
+      "hi": "किस संविधान संशोधन द्वारा भारत में मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी गई?"
+    },
+    "options": {
+      "A": {
+        "en": "42nd Amendment Act",
+        "hi": "42वाँ संशोधन अधिनियम"
+      },
+      "B": {
+        "en": "61st Amendment Act",
+        "hi": "61वाँ संशोधन अधिनियम"
+      },
+      "C": {
+        "en": "73rd Amendment Act",
+        "hi": "73वाँ संशोधन अधिनियम"
+      },
+      "D": {
+        "en": "86th Amendment Act",
+        "hi": "86वाँ संशोधन अधिनियम"
+      }
+    },
+    "correct_option": "B",
+    "explanation": {
+      "en": "The 61st Constitutional Amendment Act, 1988 (effective 1989) amended Article 326 to lower the voting age from 21 to 18.",
+      "hi": "61वें संविधान संशोधन अधिनियम, 1988 (1989 से प्रभावी) ने अनुच्छेद 326 में संशोधन करके मतदान की आयु 21 से घटाकर 18 वर्ष कर दी।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-149",
+    "category": "Environmental Studies",
+    "difficulty": "hard",
+    "question": {
+      "en": "If the local time at Greenwich (0° Prime Meridian) is 12:00 Noon, what will be the Indian Standard Time (IST) based on 82°30' East longitude?",
+      "hi": "यदि ग्रीनविच (0° प्रधान याम्योत्तर) पर स्थानीय समय दोपहर 12:00 बजे है, तो 82°30' पूर्वी देशांतर पर आधारित भारतीय मानक समय (IST) क्या होगा?"
+    },
+    "options": {
+      "A": {
+        "en": "5:30 PM",
+        "hi": "शाम 5:30 बजे"
+      },
+      "B": {
+        "en": "6:30 AM",
+        "hi": "सुबह 6:30 बजे"
+      },
+      "C": {
+        "en": "5:00 PM",
+        "hi": "शाम 5:00 बजे"
+      },
+      "D": {
+        "en": "4:30 PM",
+        "hi": "शाम 4:30 बजे"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Each degree of longitude equals 4 minutes. 82.5° × 4 min = 330 minutes = 5 hours 30 minutes ahead of GMT => 12:00 Noon + 5:30 = 5:30 PM.",
+      "hi": "प्रत्येक देशांतर डिग्री 4 मिनट के बराबर होती है। 82.5° × 4 मिनट = 330 मिनट = 5 घंटे 30 मिनट आगे => दोपहर 12:00 + 5:30 = शाम 5:30 बजे।"
+    },
+    "status": "published"
+  },
+  {
+    "question_id": "UPTET-P1-150",
+    "category": "Environmental Studies",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of the following is a biodegradable waste material that can be converted into nutrient-rich compost through vermicomposting?",
+      "hi": "निम्नलिखित में से कौन-सा एक जैव-निम्नीकरणीय अपशिष्ट पदार्थ है जिसे वर्मीकंपोस्टिंग द्वारा पोषक तत्वों से भरपूर खाद में परिवर्तित किया जा सकता है?"
+    },
+    "options": {
+      "A": {
+        "en": "Vegetable peels and dry leaves",
+        "hi": "सब्जियों के छिलके और सूखी पत्तियाँ"
+      },
+      "B": {
+        "en": "PVC plastic pipes",
+        "hi": "पीवीसी प्लास्टिक पाइप"
+      },
+      "C": {
+        "en": "Aluminium foil",
+        "hi": "एल्युमीनियम फॉयल"
+      },
+      "D": {
+        "en": "Broken glass bottles",
+        "hi": "टूटी हुई काँच की बोतलें"
+      }
+    },
+    "correct_option": "A",
+    "explanation": {
+      "en": "Organic kitchen scraps like vegetable peels and dry garden leaves decompose naturally via earthworms in vermicomposting.",
+      "hi": "सब्जियों के छिलके और बगीचे की सूखी पत्तियाँ जैसे जैविक कचरे केंचुओं द्वारा वर्मीकंपोस्टिंग में प्राकृतिक रूप से अपघटित होकर खाद बन जाते हैं।"
+    },
+    "status": "published"
+  }
+]
